@@ -1,8 +1,62 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T15:31:20.498Z",
+  "generatedAt": "2026-11-28T22:12:32.843Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000b72de8627dae0",
+      "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
+      "link": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
+      "desc": "From Interstellar to Star Trek, here are the best Black Friday Blu-ray deals available on Amazon right now.",
+      "pubDate": "Sat, 28 Nov 2026 20:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00033b7332559260",
+      "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
+      "link": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
+      "desc": "Space+ has launched its first members-only contest with two Dwarflab Dwarf Mini smart telescopes up for grabs. Get amazing photos of the night sky wherever you go!",
+      "pubDate": "Sat, 28 Nov 2026 17:35:14 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0013d7c7af819e9b",
+      "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
+      "link": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
+      "desc": "Black Friday may be over but you can still snap up major drone savings before Cyber Monday hits. And with the U.S. drone import ban impacting stock levels, you'll want to grab these drone deals before they're gone.",
+      "pubDate": "Sat, 28 Nov 2026 15:52:43 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "001be9ff8191c680",
       "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
@@ -9229,63 +9283,6 @@
       "title": "Redrock: Spectroscopic Classification and Redshift Fitting for the Dark Energy Spectroscopic Instrument",
       "link": "https://arxiv.org/abs/2611.23636",
       "desc": "arXiv:2611.23636v1 Announce Type: new \nAbstract: Redrock is a software package for spectroscopic classification and redshift fitting, designed to use the full information from spectroperfectionism outputs: flux-calibrated spectra, uncorrelated errors, and a per-spectrum resolution matrix encoding th",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001a9b6412d85177",
-      "title": "Seeing through the fog: astrophysical priors and the evidence for new physics in pulsar timing arrays",
-      "link": "https://arxiv.org/abs/2611.23371",
-      "desc": "arXiv:2611.23371v1 Announce Type: new \nAbstract: Pulsar timing arrays (PTAs) have found evidence for a gravitational wave background at nHz frequencies. Inspiralling supermassive black hole binaries (SMBHBs) likely contribute to at least part of the signal, but there may be additional cosmological s",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000741703ed964a9",
-      "title": "SN 2025wiu: A Slowly Evolving Type Ib Supernova with an Extraordinary Post-maximum Bump",
-      "link": "https://arxiv.org/abs/2611.24204",
-      "desc": "arXiv:2611.24204v1 Announce Type: new \nAbstract: Stripped-envelope supernovae (SESNe) originate from massive progenitors that have lost most or all of their outer envelopes prior to core collapse. Recent advances in optical time-domain surveys have revealed a growing population of peculiar SESNe wit",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001186dfee9b175c",
-      "title": "Solid-state formation of H$_2$CS and CH$_3$SH in molecular clouds: Carbon-initiated reactions with atomic and molecular hydrogen",
-      "link": "https://arxiv.org/abs/2611.24508",
-      "desc": "arXiv:2611.24508v1 Announce Type: new \nAbstract: The solid-state formation pathways of thioformaldehyde (H$_2$CS) and methanethiol (CH$_3$SH) in dense molecular clouds remain poorly constrained. We investigate carbon-initiated reactions in hydrogen sulfide (H$_2$S) ice in the presence of atomic or m",
       "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {

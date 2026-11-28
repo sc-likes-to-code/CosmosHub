@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-28T15:31:09.892Z",
-  "lastRunId": "run-1795879866817-gp8qj0",
+  "lastUpdated": "2026-11-28T22:12:24.788Z",
+  "lastRunId": "run-1795903942593-zcpvq9",
   "stats": {
-    "totalStories": 2062,
-    "lastRunAdded": 7
+    "totalStories": 2065,
+    "lastRunAdded": 3
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"dcba7c92ce806d29428a1e4aeaa815cb\"",
-    "https://www.universetoday.com/feed": "W/\"6b0ae82d-74f7\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"dcba7c92ce806d29428a1e4aeaa815cb\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"8296c659eaeee3a882611c5f01c38b9b\"",
+    "https://www.universetoday.com/feed": "W/\"6b0b4a87-74f7\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"8296c659eaeee3a882611c5f01c38b9b\"",
     "http://arxiv.org/rss/astro-ph": "db1178cb6604b7085e7cb9aabdf975e9ef15b0fd90cb46901e3d0c4a12b66943",
     "https://spacenews.com/feed/": "W/\"4be3d8897dd3bbccb97417a2662c2a30\"",
     "https://www.astronomy.com/feed/": "W/\"afaf52c1178a5af8f85c113cf8cfc554\"",
-    "https://spacepolicyonline.com/feed/": "\"853ab250471cbd95463a714735794579\""
+    "https://spacepolicyonline.com/feed/": "\"13f2f2d7322dd4225653a6c556569b11\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -24759,6 +24759,42 @@
       "archivedDate": "2026-11-28",
       "collection": "evening",
       "archivedAt": "2026-11-28T15:31:09.892Z"
+    },
+    "000b72de8627dae0": {
+      "id": "000b72de8627dae0",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
+      "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 28 Nov 2026 20:00:00 +0000",
+      "archivedDate": "2026-11-28",
+      "collection": "evening",
+      "archivedAt": "2026-11-28T22:12:24.788Z"
+    },
+    "00033b7332559260": {
+      "id": "00033b7332559260",
+      "canonicalUrl": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
+      "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 28 Nov 2026 17:35:14 +0000",
+      "archivedDate": "2026-11-28",
+      "collection": "evening",
+      "archivedAt": "2026-11-28T22:12:24.788Z"
+    },
+    "0013d7c7af819e9b": {
+      "id": "0013d7c7af819e9b",
+      "canonicalUrl": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
+      "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Sat, 28 Nov 2026 15:52:43 +0000",
+      "archivedDate": "2026-11-28",
+      "collection": "evening",
+      "archivedAt": "2026-11-28T22:12:24.788Z"
     }
   }
 }
