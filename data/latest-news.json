@@ -1,8 +1,100 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T15:31:14.270Z",
+  "generatedAt": "2026-11-29T22:14:05.231Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00152aa04f1fa72f",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
+      "desc": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carry",
+      "pubDate": "Sun, 29 Nov 2026 20:17:39 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00179fc9d8313d0e",
+      "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
+      "link": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
+      "desc": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and it's just $221 this Cyber Monday but you'll have to hurry.",
+      "pubDate": "Sun, 29 Nov 2026 20:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0019b6e8fa5c3015",
+      "title": "What’s Happening in Space Policy November 29-December 5, 2026",
+      "link": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026",
+      "desc": "Here is SpacePolicyOnline.com’s list of space policy events for the week of November 29-December 5, 2026 and any insight we can offer about them. The House and Senate are in […]",
+      "pubDate": "Sun, 29 Nov 2026 18:38:06 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "000f828d76cf9dcb",
+      "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
+      "link": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
+      "desc": "From investment telescopes that will last you years and are fully customizable to perfectly portable beginner telescopes, these are the best telescopes we've ever tested, now on offer over Black Friday and Cyber Monday",
+      "pubDate": "Sun, 29 Nov 2026 18:30:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0017a48db337528f",
+      "title": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
+      "link": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday",
+      "desc": "Could Avengers: Doomsday give us live-action Marvel Zombies? I'm hoping against hope and with this $4.99 Disney+ / Hulu Black Friday deal you can explore a whole multiverse of MCU weirdness.",
+      "pubDate": "Sun, 29 Nov 2026 17:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "00091ff8aca23f57",
       "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
@@ -131,9 +223,9 @@
     },
     {
       "id": "00129f4e32b3b1e6",
-      "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
+      "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
-      "desc": "A SpaceX Falcon 9 rocket will launch Northrop Grumman's robotic Cygnus XL to the International Space Station today (Nov. 29), and you can watch the action live.",
+      "desc": "A SpaceX Falcon 9 rocket launched Northrop Grumman's robotic Cygnus XL freighter today (Nov. 29), sending more than 5 tons of cargo to the International Space Station.",
       "pubDate": "Sun, 29 Nov 2026 11:00:00 +0000",
       "category": "Missions & Exploration",
       "source": {
@@ -180,6 +272,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "001959cc92b45251",
+      "title": "A distant galaxy may host two supermassive black holes merging into one",
+      "link": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+      "desc": "Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward the new center and end up in a binary system, orbiting each other. Astronomers have found possible evid",
+      "pubDate": "Sun, 29 Nov 2026 13:20:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -3790,25 +3901,6 @@
       }
     },
     {
-      "id": "0011ff7834d4ffba",
-      "title": "NASA’s Northrop Grumman CRS-25 Mission Overview",
-      "link": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview",
-      "desc": "NASA’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25, will deliver about 11,000 pounds of science and supplies to the International Space Station. The mission will be the third flight of the company’s Cygnus XL, the larger, more cargo-capable version of the com",
-      "pubDate": "Tue, 24 Nov 2026 19:09:16 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "00129f352638feb8",
       "title": "1st-ever detection of a dying star's 'final nuclear heartbeat' challenges what we know about our sun's eventual death",
       "link": "https://www.space.com/astronomy/stars/1st-ever-detection-of-a-dying-stars-final-nuclear-heartbeat-challenges-what-we-know-about-our-suns-eventual-death",
@@ -6191,25 +6283,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "0009b795c57abc46",
-      "title": "What’s Happening in Space Policy November 22-29, 2026",
-      "link": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-22-29-2026",
-      "desc": "Here is SpacePolicyOnline.com’s list of space policy events for the week plus a day of November 22-29, 2026 and any insight we can offer about them. The House and Senate […]",
-      "pubDate": "Sun, 22 Nov 2026 21:50:55 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
         ]
       }
     },
@@ -9192,82 +9265,6 @@
       "title": "Fuzzy Dark Matter as a diffractive barrier: Wave-optics Signatures of Ultralight Fields on Lensed Gravitational Waves",
       "link": "https://arxiv.org/abs/2611.23580",
       "desc": "arXiv:2611.23580v1 Announce Type: new \nAbstract: Gravitational waves (GWs) propagate through the universe from sources at high redshift, experiencing the gravitational fields of the intervening matter distribution. Halos composed of ultralight dark matter (ULDM) contain strong density fluctuations, ",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000a6f0f8e6ece75",
-      "title": "Gaia's promise to detect compact-object binaries II: Predictions for dormant neutron star binaries in DR4 and beyond",
-      "link": "https://arxiv.org/abs/2611.23372",
-      "desc": "arXiv:2611.23372v1 Announce Type: new \nAbstract: With the fourth data release (DR4) from Gaia imminent, we predict neutron star (NS) binaries with luminous companions (LCs) expected to be detectable in DR4 and the final data release (DR5). We create realistic synthetic populations of NS--LC binaries",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001bb5a6f68d4bb6",
-      "title": "Inverse Reconstruction of Two-Field Potentials for a DESI-Motivated Phantom-Divide Transition",
-      "link": "https://arxiv.org/abs/2611.23906",
-      "desc": "arXiv:2611.23906v1 Announce Type: new \nAbstract: A phantom-divide transition favored by recent cosmological observations poses an inverse problem: which field potentials realize the inferred expansion history, and what features are uniquely fixed by it? We reconstruct local potentials for a canonica",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000e26a7aa5020cb",
-      "title": "Isotropic diffuse gamma-ray flux limits from Carpet-3 experiment data using neural networks with domain adaptation",
-      "link": "https://arxiv.org/abs/2611.23389",
-      "desc": "arXiv:2611.23389v1 Announce Type: new \nAbstract: Diffuse gamma rays above 100 TeV probe PeV cosmic rays and astrophysical neutrino sources. Their strong attenuation on background radiation makes the observed flux sensitive to the location of the emission and to possible modifications of photon propa",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00055b3b87413c97",
-      "title": "JEPA for astronomy: multi-survey spectral alignment puts stellar parameters on the leading principal axes",
-      "link": "https://arxiv.org/abs/2611.23492",
-      "desc": "arXiv:2611.23492v1 Announce Type: new \nAbstract: Spectra from different surveys carry different systematics and are not calibrated against one another. Multi-survey foundation models for stellar spectra are then built by aligning embeddings of the same star observed across surveys. Most in astronomy",
       "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {

@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-29T15:31:05.747Z",
-  "lastRunId": "run-1795966263271-y75ief",
+  "lastUpdated": "2026-11-29T22:13:56.800Z",
+  "lastRunId": "run-1795990434223-g3u57s",
   "stats": {
-    "totalStories": 2083,
-    "lastRunAdded": 9
+    "totalStories": 2089,
+    "lastRunAdded": 6
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"525a35790ac22991ca0db701fb46249e\"",
-    "https://www.universetoday.com/feed": "W/\"6b0c39b9-71e5\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"525a35790ac22991ca0db701fb46249e\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"875c3e221d10a49b45a06454cacb3e63\"",
+    "https://www.universetoday.com/feed": "W/\"6b0c9bf1-71e5\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"875c3e221d10a49b45a06454cacb3e63\"",
     "http://arxiv.org/rss/astro-ph": "f7805dd75e453e08b520714db2881b5eb10ce02ae8ba19cf04f67eec48bf4a88",
-    "https://spacenews.com/feed/": "W/\"57025c306d0bd08ae707ac9d7020adbf\"",
+    "https://spacenews.com/feed/": "W/\"9e01c0cc0c1fb35dc2e5f0b7625cce04\"",
     "https://www.astronomy.com/feed/": "W/\"200ba3ee2cc8ae62d4b2a27f5a271fab\"",
-    "https://spacepolicyonline.com/feed/": "\"13f2f2d7322dd4225653a6c556569b11\""
+    "https://spacepolicyonline.com/feed/": "\"8ae63964ffb13f80105a034694a31194\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -25011,6 +25011,78 @@
       "archivedDate": "2026-11-29",
       "collection": "evening",
       "archivedAt": "2026-11-29T15:31:05.747Z"
+    },
+    "00152aa04f1fa72f": {
+      "id": "00152aa04f1fa72f",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Sun, 29 Nov 2026 20:17:39 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T22:13:56.800Z"
+    },
+    "00179fc9d8313d0e": {
+      "id": "00179fc9d8313d0e",
+      "canonicalUrl": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
+      "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 29 Nov 2026 20:00:00 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T22:13:56.800Z"
+    },
+    "0019b6e8fa5c3015": {
+      "id": "0019b6e8fa5c3015",
+      "canonicalUrl": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026",
+      "title": "What’s Happening in Space Policy November 29-December 5, 2026",
+      "source": "SpacePolicyOnline",
+      "sourceKey": "spacepolicyonline",
+      "category": "Space Industry & Policy",
+      "pubDate": "Sun, 29 Nov 2026 18:38:06 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T22:13:56.800Z"
+    },
+    "000f828d76cf9dcb": {
+      "id": "000f828d76cf9dcb",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
+      "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Sun, 29 Nov 2026 18:30:00 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T22:13:56.800Z"
+    },
+    "0017a48db337528f": {
+      "id": "0017a48db337528f",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday",
+      "title": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Sun, 29 Nov 2026 17:00:00 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T22:13:56.800Z"
+    },
+    "001959cc92b45251": {
+      "id": "001959cc92b45251",
+      "canonicalUrl": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+      "title": "A distant galaxy may host two supermassive black holes merging into one",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 29 Nov 2026 13:20:01 EST",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T22:13:56.800Z"
     }
   }
 }
