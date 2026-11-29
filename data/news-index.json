@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-28T22:12:24.788Z",
-  "lastRunId": "run-1795903942593-zcpvq9",
+  "lastUpdated": "2026-11-29T03:31:09.410Z",
+  "lastRunId": "run-1795923066826-cvcsa6",
   "stats": {
-    "totalStories": 2065,
-    "lastRunAdded": 3
+    "totalStories": 2069,
+    "lastRunAdded": 4
   },
   "etags": {
     "https://www.nasa.gov/news-release/feed/": "W/\"8296c659eaeee3a882611c5f01c38b9b\"",
-    "https://www.universetoday.com/feed": "W/\"6b0b4a87-74f7\"",
+    "https://www.universetoday.com/feed": "W/\"6b0b9984-723d\"",
     "https://blogs.nasa.gov/stationreport/feed/": "W/\"8296c659eaeee3a882611c5f01c38b9b\"",
     "http://arxiv.org/rss/astro-ph": "db1178cb6604b7085e7cb9aabdf975e9ef15b0fd90cb46901e3d0c4a12b66943",
-    "https://spacenews.com/feed/": "W/\"4be3d8897dd3bbccb97417a2662c2a30\"",
+    "https://spacenews.com/feed/": "W/\"57025c306d0bd08ae707ac9d7020adbf\"",
     "https://www.astronomy.com/feed/": "W/\"afaf52c1178a5af8f85c113cf8cfc554\"",
     "https://spacepolicyonline.com/feed/": "\"13f2f2d7322dd4225653a6c556569b11\""
   },
@@ -24795,6 +24795,54 @@
       "archivedDate": "2026-11-28",
       "collection": "evening",
       "archivedAt": "2026-11-28T22:12:24.788Z"
+    },
+    "001c36f66bb894e1": {
+      "id": "001c36f66bb894e1",
+      "canonicalUrl": "https://www.universetoday.com/articles/new-model-suggests-earth-class-planet-lurks-beyond-pluto",
+      "title": "New Model Suggests Earth-Class Planet Lurks Beyond Pluto",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 29 Nov 2026 03:14:56 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "morning",
+      "archivedAt": "2026-11-29T03:31:09.410Z"
+    },
+    "0006f08913f4cfd0": {
+      "id": "0006f08913f4cfd0",
+      "canonicalUrl": "https://www.universetoday.com/articles/the-outer-solar-system-may-have-provided-earths-core-carbon",
+      "title": "The Outer Solar System May Have Provided Earth's \"Core Carbon\"",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 29 Nov 2026 02:22:18 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "morning",
+      "archivedAt": "2026-11-29T03:31:09.410Z"
+    },
+    "00150a9a58b5c404": {
+      "id": "00150a9a58b5c404",
+      "canonicalUrl": "https://www.universetoday.com/articles/exploding-microscopic-black-holes-warmed-young-universe",
+      "title": "Exploding Microscopic Black Holes Warmed Young Universe",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 29 Nov 2026 00:22:47 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "morning",
+      "archivedAt": "2026-11-29T03:31:09.410Z"
+    },
+    "001322403d38fc83": {
+      "id": "001322403d38fc83",
+      "canonicalUrl": "https://phys.org/news/2026-11-lunar-craters-free-shields-moon.html",
+      "title": "Using lunar craters as free radiation shields for moon base nuclear reactors",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Wed, 25 Nov 2026 14:50:01 EST",
+      "archivedDate": "2026-11-29",
+      "collection": "morning",
+      "archivedAt": "2026-11-29T03:31:09.410Z"
     }
   }
 }

@@ -1,8 +1,62 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T22:12:32.843Z",
+  "generatedAt": "2026-11-29T03:31:19.595Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001c36f66bb894e1",
+      "title": "New Model Suggests Earth-Class Planet Lurks Beyond Pluto",
+      "link": "https://www.universetoday.com/articles/new-model-suggests-earth-class-planet-lurks-beyond-pluto",
+      "desc": "The longstanding hypothesis that “Planet Nine” exists in the far reaches of the solar system beyond the orbit of Neptune has torn apart the scientific community. This is based on formation and evolution models of the solar system beyond 50 astronomical units (AU), which is considered the outer edge ",
+      "pubDate": "Sun, 29 Nov 2026 03:14:56 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0006f08913f4cfd0",
+      "title": "The Outer Solar System May Have Provided Earth's \"Core Carbon\"",
+      "link": "https://www.universetoday.com/articles/the-outer-solar-system-may-have-provided-earths-core-carbon",
+      "desc": "A research team that includes Yale cosmochemist Damanveer Grewal makes the first observational estimate of the isotopic composition of carbon in Earth’s core.",
+      "pubDate": "Sun, 29 Nov 2026 02:22:18 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00150a9a58b5c404",
+      "title": "Exploding Microscopic Black Holes Warmed Young Universe",
+      "link": "https://www.universetoday.com/articles/exploding-microscopic-black-holes-warmed-young-universe",
+      "desc": "Understanding the origin and evolution of black holes is quite endeavor, including how they form, behave, what they’re made of, what happens when they collide, and even what happens if you fall into one. But now imagine trying to understand black holes of the early universe, known as primordial blac",
+      "pubDate": "Sun, 29 Nov 2026 00:22:47 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000b72de8627dae0",
       "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
@@ -9226,63 +9280,6 @@
       "title": "Probing the Turbulent Magnetised Interstellar Medium of the Small Magellanic Cloud through Depolarisation with POSSUM Observations",
       "link": "https://arxiv.org/abs/2611.24121",
       "desc": "arXiv:2611.24121v1 Announce Type: new \nAbstract: The interstellar medium (ISM) of the Small Magellanic Cloud (SMC) provides a unique laboratory for studying magnetised gas in a low-metallicity, tidally disturbed environment. We investigate this magnetised turbulent medium using broad-band polarimetr",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000101fa992a95dc",
-      "title": "Radio emission from a local Little Red Dot: a challenge to the ionized cocoon scenario",
-      "link": "https://arxiv.org/abs/2611.24387",
-      "desc": "arXiv:2611.24387v1 Announce Type: new \nAbstract: Several scenarios have been proposed to explain the properties of Little Red Dots (LRDs), invoking either heavy obscuration by dense neutral gas, super-Eddington accretion, or an ionized gas cocoon that produces electron scattering. Radio observations",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0012c530f96f9015",
-      "title": "Reconstructing the mass-redshift distribution of supermassive black holes using multiband gravitational-wave observations",
-      "link": "https://arxiv.org/abs/2611.24281",
-      "desc": "arXiv:2611.24281v1 Announce Type: new \nAbstract: The formation and evolution of supermassive black holes (SMBHs) remain major open questions in astrophysics. Astrophysical models of SMBHs invoke black-hole (BH) seeds formed at high redshift, which subsequently grow through gas accretion and mergers.",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0011f2313cf3dc09",
-      "title": "Redrock: Spectroscopic Classification and Redshift Fitting for the Dark Energy Spectroscopic Instrument",
-      "link": "https://arxiv.org/abs/2611.23636",
-      "desc": "arXiv:2611.23636v1 Announce Type: new \nAbstract: Redrock is a software package for spectroscopic classification and redshift fitting, designed to use the full information from spectroperfectionism outputs: flux-calibrated spectra, uncorrelated errors, and a per-spectrum resolution matrix encoding th",
       "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
