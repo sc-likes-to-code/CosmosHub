@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-29T12:25:03.553Z",
-  "lastRunId": "run-1795955101149-myk2uj",
+  "lastUpdated": "2026-11-29T15:31:05.747Z",
+  "lastRunId": "run-1795966263271-y75ief",
   "stats": {
-    "totalStories": 2074,
-    "lastRunAdded": 5
+    "totalStories": 2083,
+    "lastRunAdded": 9
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"9ee423415e10547691c18e66916aa09c\"",
-    "https://www.universetoday.com/feed": "W/\"6b0c15c6-71e5\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"9ee423415e10547691c18e66916aa09c\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"525a35790ac22991ca0db701fb46249e\"",
+    "https://www.universetoday.com/feed": "W/\"6b0c39b9-71e5\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"525a35790ac22991ca0db701fb46249e\"",
     "http://arxiv.org/rss/astro-ph": "f7805dd75e453e08b520714db2881b5eb10ce02ae8ba19cf04f67eec48bf4a88",
     "https://spacenews.com/feed/": "W/\"57025c306d0bd08ae707ac9d7020adbf\"",
-    "https://www.astronomy.com/feed/": "W/\"6dbcb13115397513e84d172bcc3b6b8d\"",
+    "https://www.astronomy.com/feed/": "W/\"200ba3ee2cc8ae62d4b2a27f5a271fab\"",
     "https://spacepolicyonline.com/feed/": "\"13f2f2d7322dd4225653a6c556569b11\""
   },
   "articles": {
@@ -24903,6 +24903,114 @@
       "archivedDate": "2026-11-29",
       "collection": "morning",
       "archivedAt": "2026-11-29T12:25:03.553Z"
+    },
+    "00091ff8aca23f57": {
+      "id": "00091ff8aca23f57",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals",
+      "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T15:31:05.747Z"
+    },
+    "001a5aa50a058967": {
+      "id": "001a5aa50a058967",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
+      "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Space Industry & Policy",
+      "pubDate": "Sun, 29 Nov 2026 14:35:32 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T15:31:05.747Z"
+    },
+    "001d9f71a0851b12": {
+      "id": "001d9f71a0851b12",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/nov-29-1803-the-birth-of-christian-doppler",
+      "title": "Nov. 29, 1803: The birth of Christian Doppler",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 29 Nov 2026 14:00:00 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T15:31:05.747Z"
+    },
+    "0006fd0b8bd87d16": {
+      "id": "0006fd0b8bd87d16",
+      "canonicalUrl": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems",
+      "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 29 Nov 2026 14:00:00 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T15:31:05.747Z"
+    },
+    "0017f5a79e9bfe66": {
+      "id": "0017f5a79e9bfe66",
+      "canonicalUrl": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
+      "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T15:31:05.747Z"
+    },
+    "00067703e61e93ec": {
+      "id": "00067703e61e93ec",
+      "canonicalUrl": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
+      "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T15:31:05.747Z"
+    },
+    "00033a11fcc093d5": {
+      "id": "00033a11fcc093d5",
+      "canonicalUrl": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
+      "title": "Tiny black holes could have heated the early universe more quietly than expected",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Sun, 29 Nov 2026 10:30:02 EST",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T15:31:05.747Z"
+    },
+    "0003ced8b771cb7a": {
+      "id": "0003ced8b771cb7a",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Sun, 29 Nov 2026 07:55:28 EST",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T15:31:05.747Z"
+    },
+    "000ea7adbe9a407e": {
+      "id": "000ea7adbe9a407e",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+      "title": "Black hole collisions may obey a surprisingly simple law of nature",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 29 Nov 2026 06:03:12 EST",
+      "archivedDate": "2026-11-29",
+      "collection": "evening",
+      "archivedAt": "2026-11-29T15:31:05.747Z"
     }
   }
 }

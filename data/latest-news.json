@@ -1,8 +1,116 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T12:25:11.692Z",
+  "generatedAt": "2026-11-29T15:31:14.270Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00091ff8aca23f57",
+      "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
+      "link": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals",
+      "desc": "From Alien and the Avengers through to Severance and Star Trek, these Black Friday streaming deals will protect you from next year's inevitable streaming price rises.",
+      "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001a5aa50a058967",
+      "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
+      "desc": "On Nov. 29, 1969, the first Australian satellite launched. It was called the Weapons Research Establishment Satellite. Here's why it mattered.",
+      "pubDate": "Sun, 29 Nov 2026 14:35:32 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001d9f71a0851b12",
+      "title": "Nov. 29, 1803: The birth of Christian Doppler",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/nov-29-1803-the-birth-of-christian-doppler",
+      "desc": "Born Nov. 29, 1803, in Salzburg, Austria, Christian Doppler studied mathematics, physics, and astronomy at the University of Vienna. After struggling to secure an academic post and working as a bookkeeper in a cotton factory for a year and a half, Doppler took a position as secondary school teacher ",
+      "pubDate": "Sun, 29 Nov 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0006fd0b8bd87d16",
+      "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
+      "link": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems",
+      "desc": "I love this Astronaut Galaxy Star Projector's spaceman design, making it double as a fun toy. Now it's even cheaper in Amazon's Black Friday sale with 20% off.",
+      "pubDate": "Sun, 29 Nov 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0017f5a79e9bfe66",
+      "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
+      "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
+      "desc": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
+      "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00067703e61e93ec",
+      "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
+      "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
+      "desc": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
+      "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "001f39134e8489fe",
       "title": "Can Orbital AI Data Centers Ever Beat Earth on Price?",
@@ -95,6 +203,25 @@
       }
     },
     {
+      "id": "00033a11fcc093d5",
+      "title": "Tiny black holes could have heated the early universe more quietly than expected",
+      "link": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
+      "desc": "A team of astrophysicists has determined that a population of tiny black holes could have heated the early universe as they evaporated, leaving a much fainter gravitational-wave trace than some models have predicted. The new calculations weaken a constraint that had ruled out some versions of this p",
+      "pubDate": "Sun, 29 Nov 2026 10:30:02 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "001c36f66bb894e1",
       "title": "New Model Suggests Earth-Class Planet Lurks Beyond Pluto",
       "link": "https://www.universetoday.com/articles/new-model-suggests-earth-class-planet-lurks-beyond-pluto",
@@ -113,6 +240,24 @@
       }
     },
     {
+      "id": "0003ced8b771cb7a",
+      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "desc": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in expo",
+      "pubDate": "Sun, 29 Nov 2026 07:55:28 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "0006f08913f4cfd0",
       "title": "The Outer Solar System May Have Provided Earth's \"Core Carbon\"",
       "link": "https://www.universetoday.com/articles/the-outer-solar-system-may-have-provided-earths-core-carbon",
@@ -126,6 +271,24 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000ea7adbe9a407e",
+      "title": "Black hole collisions may obey a surprisingly simple law of nature",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+      "desc": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting b",
+      "pubDate": "Sun, 29 Nov 2026 06:03:12 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
           "Science"
         ]
       }
@@ -9105,177 +9268,6 @@
       "title": "JEPA for astronomy: multi-survey spectral alignment puts stellar parameters on the leading principal axes",
       "link": "https://arxiv.org/abs/2611.23492",
       "desc": "arXiv:2611.23492v1 Announce Type: new \nAbstract: Spectra from different surveys carry different systematics and are not calibrated against one another. Multi-survey foundation models for stellar spectra are then built by aligning embeddings of the same star observed across surveys. Most in astronomy",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001d664de84a7f73",
-      "title": "JWST Observations of Starbursts: Polycyclic Aromatic Hydrocarbons in the NGC 253 Superwind",
-      "link": "https://arxiv.org/abs/2611.23367",
-      "desc": "arXiv:2611.23367v1 Announce Type: new \nAbstract: We present the first spatially resolved study of polycyclic aromatic hydrocarbon (PAH) evolution in the galactic superwind of the nearby (d~3.5Mpc) galaxy NGC 253. Using JWST MIRI and NIRCam, we image ~$\\pm$2kpc along the galaxy minor axis, capturing ",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0005f7632295f41d",
-      "title": "MAIC-2 v2.3: A Fortran program for simulating the surface temperature, atmospheric water transport and surface glaciation of the planet Mars",
-      "link": "https://arxiv.org/abs/2611.23643",
-      "desc": "arXiv:2611.23643v1 Announce Type: new \nAbstract: The Mars Atmosphere-Ice Coupler MAIC-2 is a computationally efficient, zonally-averaged model designed to simulate Martian surface temperature, atmospheric water transport and surface glaciation over timescales of 10^5 to 10^7 years. While sophisticat",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000b3efefdb56807",
-      "title": "Maximising the Open Magnetic Flux of a Star",
-      "link": "https://arxiv.org/abs/2611.23455",
-      "desc": "arXiv:2611.23455v1 Announce Type: new \nAbstract: We consider how to distribute the magnetic flux on a star's surface in order to maximise the proportion of open magnetic flux predicted by the potential field source surface model. The proportion of open flux is shown to be maximised by concentrating ",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00174a44630ffd07",
-      "title": "Mining the time axis with TRON. IV. MeerKAT detects a radio burst from a nearby M~dwarf",
-      "link": "https://arxiv.org/abs/2611.23447",
-      "desc": "arXiv:2611.23447v1 Announce Type: new \nAbstract: We report the detection of a minute-timescale, highly circularly polarised ($\\sim100\\%$) radio burst from an active M dwarf (spectral type M1Ve), PM J14111$-$6155, located 19.6 pc from the Sun. Identified in the 1.28 GHz SMGPS using 8-second integrati",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00042481d2dfa3db",
-      "title": "Multi-epoch imaging observations of the Galactic Center with NIRCam and MIRI",
-      "link": "https://arxiv.org/abs/2611.24110",
-      "desc": "arXiv:2611.24110v1 Announce Type: new \nAbstract: The center of the Milky Way is the densest and most extreme environment in our Galaxy, its most active star forming region, and the only galaxy nucleus where we can resolve stars down to about a solar mass on the main sequence. The Galactic Center (GC",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00061f1440b8728e",
-      "title": "Multifrequency deep radio continuum VLA observations toward OMC-2/3",
-      "link": "https://arxiv.org/abs/2611.24014",
-      "desc": "arXiv:2611.24014v1 Announce Type: new \nAbstract: We present multiwavelength (0.7-5 cm) Very Large Array continuum observations of high sensitivity (3 $\\mu$Jy beam$^{-1}$), reaching an angular resolution of $0.4''$ (154 au) toward the Integral Shaped Filament in Orion. We image a field of $12.5'$ in ",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00120cd8b74112c1",
-      "title": "NEXONN: Advancing the NEXOTRANS Exoplanet Atmospheric Retrieval Framework with Transformer-Based Neural Posterior Estimation for JWST Transmission Spectroscopy of WASP-39b",
-      "link": "https://arxiv.org/abs/2611.23818",
-      "desc": "arXiv:2611.23818v1 Announce Type: new \nAbstract: The James Webb Space Telescope is delivering unprecedented constraints on exoplanet atmospheres, but computationally intensive Bayesian retrievals challenge the transition from individual planets to population-level studies of planetary formation and ",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001247c78fc289b8",
-      "title": "Orbital parameters for 50 million stars observed by Gaia and spectroscopic surveys",
-      "link": "https://arxiv.org/abs/2611.23411",
-      "desc": "arXiv:2611.23411v1 Announce Type: new \nAbstract: Together with ground-based spectroscopic stellar surveys, the Gaia mission has changed Galactic archaeology over the past decade. Nevertheless, attempts to combine these datasets remain scarce, even though precise orbital parameters for as many stars ",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001de2222c312858",
-      "title": "Positron escape from dark matter spikes in black hole X-ray binaries",
-      "link": "https://arxiv.org/abs/2611.23983",
-      "desc": "arXiv:2611.23983v1 Announce Type: new \nAbstract: Chan and Lee present a model where the AMS-02 positron excess is explained by dark matter (DM) annihilation in spike halos around nearby black holes A0620-00 and XTE J1118+480. Their model assumes a uniform magnetic and diffusive environment en route ",
       "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
