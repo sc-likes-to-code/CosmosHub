@@ -1,8 +1,63 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T22:14:05.231Z",
+  "generatedAt": "2026-11-30T03:31:18.469Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000eaeabcdb5bde0",
+      "title": "Telescope Weighs a 6.5B-Solar-Mass Early-Universe Quasar",
+      "link": "https://www.universetoday.com/articles/telescope-weighs-a-65b-solar-mass-early-universe-quasar",
+      "desc": "Universe Today has had the recent privilege of exploring several groundbreaking studies regarding black holes in the early universe, including the relationship between primordial black holes and young stars and microscopic black holes reheating the early universe. To complement these incredible stud",
+      "pubDate": "Mon, 30 Nov 2026 02:17:39 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00063eb244c6c233",
+      "title": "Pakistan’s First Astronaut Returns to Earth on Shenzhou-23",
+      "link": "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23",
+      "desc": "Pakistan’s first astronaut returned to Earth today after 5 days on China’s Tiangong space station. Muhammad Zeeshan Ali launched on Tuesday (EST) on Shenzhou-24 with two Chinese taikonauts and came […]",
+      "pubDate": "Mon, 30 Nov 2026 01:49:25 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "001bae312722cb0c",
+      "title": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
+      "link": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
+      "desc": "Pakistan's Muhammad Zeeshan Ali, the first international astronaut ever to visit China's Tiangong space station, returned to Earth today (Nov. 29), along with two Chinese colleagues.",
+      "pubDate": "Sun, 29 Nov 2026 22:40:57 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "00152aa04f1fa72f",
       "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
@@ -3620,25 +3675,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "000c04af2eeac059",
-      "title": "First Pakistani Astronaut Enroute to Tiangong",
-      "link": "https://spacepolicyonline.com/news/first-pakistani-astronaut-enroute-to-tiangong",
-      "desc": "China launched a new crew to the Tiangong space station this evening EST, Shenzhou-24. Joining two Chinese taikonauts is Pakistan’s first astronaut, Muhammad Zeeshan Ali. This is the first time […]",
-      "pubDate": "Wed, 25 Nov 2026 00:58:29 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
         ]
       }
     },
@@ -9227,44 +9263,6 @@
       "title": "Excess intergalactic heating around a dual quasar system 2.8 Gyr after the Big Bang",
       "link": "https://arxiv.org/abs/2611.23487",
       "desc": "arXiv:2611.23487v1 Announce Type: new \nAbstract: Galaxy formation models necessitate that actively growing supermassive black holes, or quasars, strongly impact their environments. Theory suggests that quasar winds produce very hot gas bubbles that extend through the host galaxy and into the circumg",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0010e94e5cb18d41",
-      "title": "Fast X-ray Transients as Premature-Dissipated Gamma-Ray Bursts with Magnetic-Dominated Jets",
-      "link": "https://arxiv.org/abs/2611.23380",
-      "desc": "arXiv:2611.23380v1 Announce Type: new \nAbstract: Fast X-ray transients (FXTs) are extragalactic X-ray flashes with little or no accompanying $\\gamma$-ray emission. We propose that FXTs and classical gamma-ray bursts (GRBs) share a common origin in Poynting-flux-dominated jets powered by the Blandfor",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0019f407c214a9bb",
-      "title": "Fuzzy Dark Matter as a diffractive barrier: Wave-optics Signatures of Ultralight Fields on Lensed Gravitational Waves",
-      "link": "https://arxiv.org/abs/2611.23580",
-      "desc": "arXiv:2611.23580v1 Announce Type: new \nAbstract: Gravitational waves (GWs) propagate through the universe from sources at high redshift, experiencing the gravitational fields of the intervening matter distribution. Halos composed of ultralight dark matter (ULDM) contain strong density fluctuations, ",
       "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
