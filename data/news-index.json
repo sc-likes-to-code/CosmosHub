@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-30T14:15:24.121Z",
-  "lastRunId": "run-1796048122177-7p7gab",
+  "lastUpdated": "2026-11-30T15:31:14.040Z",
+  "lastRunId": "run-1796052671370-90wxjw",
   "stats": {
-    "totalStories": 2103,
-    "lastRunAdded": 11
+    "totalStories": 2108,
+    "lastRunAdded": 5
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"9fd10d0a34a211b510b62ddbe03fa462\"",
-    "https://www.universetoday.com/feed": "W/\"6b0d7d0a-73c2\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"a0a6cfbfae15cee45b3bc8c7f9f597f2\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"df604607aabd81b273c3afe1fb2cdcb4\"",
+    "https://www.universetoday.com/feed": "W/\"6b0d8b41-73c2\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"63b974bcbf0d467a771a3d218b967370\"",
     "http://arxiv.org/rss/astro-ph": "703638948439fb573d006aa14ffbf2d29350bb05c6e5f31caa912af0888493f2",
-    "https://spacenews.com/feed/": "W/\"a5143fa890764cb6abbd440ffcb4a39b\"",
+    "https://spacenews.com/feed/": "W/\"ee6d6bfa8ebb504a0c32cfe47c68a2e4\"",
     "https://www.astronomy.com/feed/": "W/\"ca088e8dc1688128007e46b175db9749\"",
-    "https://spacepolicyonline.com/feed/": "\"20f22c438951d147e03b573265d97b2c\""
+    "https://spacepolicyonline.com/feed/": "\"87d214bdc34a5c5d6a92c91fee67821e\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -25251,6 +25251,66 @@
       "archivedDate": "2026-11-30",
       "collection": "morning",
       "archivedAt": "2026-11-30T14:15:24.121Z"
+    },
+    "001dfbfb2fc6fed2": {
+      "id": "001dfbfb2fc6fed2",
+      "canonicalUrl": "https://www.space.com/technology/drones/fly-high-for-less-with-the-lowest-dji-drone-deal-weve-seen-this-cyber-monday",
+      "title": "Fly high for less with the lowest DJI drone deal we’ve seen this Cyber Monday",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Mon, 30 Nov 2026 15:30:00 +0000",
+      "archivedDate": "2026-11-30",
+      "collection": "evening",
+      "archivedAt": "2026-11-30T15:31:14.040Z"
+    },
+    "0008f4b88d61326c": {
+      "id": "0008f4b88d61326c",
+      "canonicalUrl": "https://www.space.com/astronomy/moon/iss-astronauts-watch-the-moon-melt-into-earth-space-photo-of-the-day-for-nov-30-2026",
+      "title": "ISS astronauts watch the moon melt into Earth | Space photo of the day for Nov. 30, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
+      "archivedDate": "2026-11-30",
+      "collection": "evening",
+      "archivedAt": "2026-11-30T15:31:14.040Z"
+    },
+    "0018b658de35c44f": {
+      "id": "0018b658de35c44f",
+      "canonicalUrl": "https://www.space.com/stargazing/skywatching-kit/shopping-for-a-space-fan-this-cyber-monday-this-scientifically-accurate-star-projector-is-the-perfect-christmas-gift-and-its-never-been-cheaper",
+      "title": "Shopping for a space fan this Cyber Monday? This scientifically accurate star projector is the perfect Christmas gift and it’s never been cheaper",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 30 Nov 2026 14:35:44 +0000",
+      "archivedDate": "2026-11-30",
+      "collection": "evening",
+      "archivedAt": "2026-11-30T15:31:14.040Z"
+    },
+    "0003b4fe254a3063": {
+      "id": "0003b4fe254a3063",
+      "canonicalUrl": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html",
+      "title": "Uranus's rings and small moons suggest a possible early collision with a Kuiper Belt object",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Mon, 30 Nov 2026 10:20:06 EST",
+      "archivedDate": "2026-11-30",
+      "collection": "evening",
+      "archivedAt": "2026-11-30T15:31:14.040Z"
+    },
+    "000a63b6ac662a03": {
+      "id": "000a63b6ac662a03",
+      "canonicalUrl": "https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html",
+      "title": "Hydrothermal vent minerals may offer a source of cyanide for prebiotic chemistry",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Mon, 30 Nov 2026 09:40:08 EST",
+      "archivedDate": "2026-11-30",
+      "collection": "evening",
+      "archivedAt": "2026-11-30T15:31:14.040Z"
     }
   }
 }

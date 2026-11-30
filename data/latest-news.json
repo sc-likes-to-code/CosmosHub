@@ -1,8 +1,62 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T14:15:32.186Z",
+  "generatedAt": "2026-11-30T15:31:24.327Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001dfbfb2fc6fed2",
+      "title": "Fly high for less with the lowest DJI drone deal we’ve seen this Cyber Monday",
+      "link": "https://www.space.com/technology/drones/fly-high-for-less-with-the-lowest-dji-drone-deal-weve-seen-this-cyber-monday",
+      "desc": "Whether you're a first-time flyer or looking for a Christmas gift that won't break the bank, this expert-approved DJI Neo Fly More Combo bundle is the cheapest DJI drone deal out there.",
+      "pubDate": "Mon, 30 Nov 2026 15:30:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0008f4b88d61326c",
+      "title": "ISS astronauts watch the moon melt into Earth | Space photo of the day for Nov. 30, 2026",
+      "link": "https://www.space.com/astronomy/moon/iss-astronauts-watch-the-moon-melt-into-earth-space-photo-of-the-day-for-nov-30-2026",
+      "desc": "This series of images shows moonset from aboard the International Space Station on Nov. 24, 2026.",
+      "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0018b658de35c44f",
+      "title": "Shopping for a space fan this Cyber Monday? This scientifically accurate star projector is the perfect Christmas gift and it’s never been cheaper",
+      "link": "https://www.space.com/stargazing/skywatching-kit/shopping-for-a-space-fan-this-cyber-monday-this-scientifically-accurate-star-projector-is-the-perfect-christmas-gift-and-its-never-been-cheaper",
+      "desc": "Entertaining and educational, this expert-approved portable star projector is $24 off for Cyber Monday, making it a great Christmas present for knowledge-hungry stargazers. But hurry, this deal is nearly over!",
+      "pubDate": "Mon, 30 Nov 2026 14:35:44 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "00132fa8f71e5764",
       "title": "Nov. 30, 1954: The first known human injury via a meteorite",
@@ -23,7 +77,7 @@
     },
     {
       "id": "000dc53b199f2c7c",
-      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
+      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
       "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight",
       "desc": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […]\nThe post OSSIE: From In-House Technology to Orbital Operations. UARX Space",
       "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
@@ -129,6 +183,44 @@
           "NASA",
           "Space",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "0003b4fe254a3063",
+      "title": "Uranus's rings and small moons suggest a possible early collision with a Kuiper Belt object",
+      "link": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html",
+      "desc": "The planet Uranus is a weird one, with new findings suggesting that some of its moons and rings formed not from the typical matter found in the solar system but from material similar to that of objects in the Kuiper Belt, the donut-shaped region of icy bodies beyond Neptune. The observations and new",
+      "pubDate": "Mon, 30 Nov 2026 10:20:06 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000a63b6ac662a03",
+      "title": "Hydrothermal vent minerals may offer a source of cyanide for prebiotic chemistry",
+      "link": "https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html",
+      "desc": "In several origin-of-life theories, hydrogen cyanide (HCN) is considered a central molecule. Although toxic to most complex organisms today, HCN can serve as a starting material in prebiotic reaction pathways that lead to amino acids, nucleobases and other compounds relevant to life's origins. Deep-",
+      "pubDate": "Mon, 30 Nov 2026 09:40:08 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -1185,24 +1277,6 @@
         "tags": [
           "Research",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "001634176ba96e31",
-      "title": "Artemis III astronauts meet their spacecraft | Space photo of the day for Nov. 27, 2026",
-      "link": "https://www.space.com/space-exploration/artemis/artemis-iii-astronauts-meet-their-moonship-space-photo-of-the-day-for-nov-27-2026",
-      "desc": "3's up for Artemis!",
-      "pubDate": "Fri, 27 Nov 2026 15:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     },
@@ -7219,24 +7293,6 @@
       }
     },
     {
-      "id": "001478698f1172f3",
-      "title": "ISS astronauts look down on the snow-capped Himalayas | Space photo of the day for Nov. 20, 2026",
-      "link": "https://www.space.com/astronomy/earth/iss-astronauts-look-down-on-the-snow-capped-himalayas-space-photo-of-the-day-for-nov-20-2026",
-      "desc": "The Himalayas tower below the clouds, capped in icy snow in new snapshots captured from aboard the International Space Station.",
-      "pubDate": "Fri, 20 Nov 2026 15:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
       "id": "000fd10461e209a8",
       "title": "Sound Waves From Sunspots Launch Fiery Plasma Jets Across the Sun",
       "link": "https://www.universetoday.com/articles/sound-waves-from-sunspots-launch-fiery-plasma-jets-across-the-sun",
@@ -9213,63 +9269,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "001271e895f4e61f",
-      "title": "A Butterfly Collector's View of Fast Radio Bursts: Repeating Sources Go Quiet within a Few Years",
-      "link": "https://arxiv.org/abs/2611.24202",
-      "desc": "arXiv:2611.24202v1 Announce Type: new \nAbstract: How long repeating fast radio burst (FRB) sources stay active is key to their origins but poorly known as a population. We test this with unseen species estimation, a method first used to predict how many new butterfly species a further collecting tri",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0012175607523da9",
-      "title": "A higher-order smoothness indicator as refinement criterion for Newtonian and relativistic MHD simulations",
-      "link": "https://arxiv.org/abs/2611.23627",
-      "desc": "arXiv:2611.23627v1 Announce Type: new \nAbstract: Adaptive mesh refinement is a widely adopted strategy for grid-based numerical simulation codes to mitigate the high computational cost of multi-length scale problems. A robust and reliable mesh refinement criterion with minimal requirement for proble",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00123970c646599f",
-      "title": "A lepto-hadronic perspective on the properties of the candidate neutrino-emitter blazar 5BZQ J0808+4950",
-      "link": "https://arxiv.org/abs/2611.24418",
-      "desc": "arXiv:2611.24418v1 Announce Type: new \nAbstract: The role of active galactic nuclei in the production of high-energy neutrinos has been highlighted by the association of the blazar TXS 0506+056 and the Seyfert galaxy NGC 1068 with IceCube neutrino events. In particular, blazars, with their powerful ",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
         ]
       }
     }
