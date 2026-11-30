@@ -1,8 +1,156 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T03:31:18.469Z",
+  "generatedAt": "2026-11-30T14:15:32.186Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00132fa8f71e5764",
+      "title": "Nov. 30, 1954: The first known human injury via a meteorite",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/nov-30-1954-the-first-known-human-injury-via-a-meteorite",
+      "desc": "On Nov. 30, 1954, Ann Hodges was napping on the couch in the living room of her Sylacauga, Alabama, home. At 2:46 p.m., an 8.5-pound (3.85 kilograms) rock crashed through her roof, bounced off a console radio, and hit her hip, leaving a large bruise. The rock – which was at first turned over toConti",
+      "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000dc53b199f2c7c",
+      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
+      "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight",
+      "desc": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […]\nThe post OSSIE: From In-House Technology to Orbital Operations. UARX Space",
+      "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "00143c094f1f9276",
+      "title": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
+      "link": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
+      "desc": "LISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.",
+      "pubDate": "Mon, 30 Nov 2026 13:00:54 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000d8c8f47cecbdb",
+      "title": "Astronomers uncover new evidence in the hunt for a missing planet beyond Neptune",
+      "link": "https://www.space.com/astronomy/solar-system/astronomers-uncover-new-evidence-in-the-hunt-for-a-missing-planet-beyond-neptune",
+      "desc": "The concept of Planet Nine has caught the astronomical community’s imagination, but is the world we are looking for just a little more massive than Earth?",
+      "pubDate": "Mon, 30 Nov 2026 11:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001013262dc9af57",
+      "title": "The Sky Today on Monday, November 30: A celestial gathering in Leo",
+      "link": "https://www.astronomy.com/observing/the-sky-today-monday-november-30-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  November 29: Venus reaches greatest brilliancy Leo is hosting a celestial get-together this morning as the Moon joins two planets and the star that sits at the heart of the Lion, just beneath the Sickle asterism.  The wanin",
+      "pubDate": "Mon, 30 Nov 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00167a5af3103ac9",
+      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+      "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster",
+      "desc": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
+      "pubDate": "Mon, 30 Nov 2026 05:05:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0013103d2297158a",
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold",
+      "desc": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+      "pubDate": "Mon, 30 Nov 2026 05:01:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000b08e661918aa2",
+      "title": "Nearby black holes could disrupt a pulsar's cosmic clock",
+      "link": "https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html",
+      "desc": "Pulsars are rapidly rotating neutron stars, dense remnants of massive stars. The beams of radiation they emit sweep across space, and astronomers have been tracking the pulses detected when the beams sweep past Earth.",
+      "pubDate": "Mon, 30 Nov 2026 08:00:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
     {
       "id": "000eaeabcdb5bde0",
       "title": "Telescope Weighs a 6.5B-Solar-Mass Early-Universe Quasar",
@@ -37,6 +185,63 @@
           "Policy",
           "Law",
           "Industry"
+        ]
+      }
+    },
+    {
+      "id": "000082ddc9262806",
+      "title": "Einstein Telescope could detect the tidal vibrations of neutron stars",
+      "link": "https://phys.org/news/2026-11-einstein-telescope-tidal-vibrations-neutron.html",
+      "desc": "Neutron stars, the dense remnants of massive star explosions, contain highly compressed matter under conditions that cannot be reproduced in laboratory settings. Studying these stars could thus lead to new insight into how matter behaves under extreme pressure.",
+      "pubDate": "Mon, 30 Nov 2026 06:40:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001c61e8b76db591",
+      "title": "Freeze-dried poutine headed for International Space Station",
+      "link": "https://phys.org/news/2026-11-dried-poutine-international-space-station.html",
+      "desc": "Poutine, the famous Canadian gravy-soaked french fry dish, will soon be headed to the International Space Station as \"a special treat\" for astronaut Joshua Kutryk, the Canadian Space Agency (CSA) said Friday.",
+      "pubDate": "Mon, 30 Nov 2026 05:40:01 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "0009eaec5f6fd5b9",
+      "title": "Pakistani and 2 Chinese astronauts return to Earth after China's first space mission with foreigner",
+      "link": "https://phys.org/news/2026-11-pakistani-chinese-astronauts-earth-china.html",
+      "desc": "Two Chinese astronauts and one Pakistani returned to Earth on Monday following the first mission to China's space station to include a foreign national.",
+      "pubDate": "Mon, 30 Nov 2026 05:00:16 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -118,7 +323,7 @@
       "id": "000f828d76cf9dcb",
       "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
       "link": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
-      "desc": "From investment telescopes that will last you years and are fully customizable to perfectly portable beginner telescopes, these are the best telescopes we've ever tested, now on offer over Black Friday and Cyber Monday",
+      "desc": "From investment telescopes that will last lifetimes to ultra portable beginner telescopes, these are the best telescopes we've ever tested, now on offer over this Cyber Monday",
       "pubDate": "Sun, 29 Nov 2026 18:30:00 +0000",
       "category": "Other Space Transmissions",
       "source": {
@@ -346,25 +551,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "000bd7d2e6807843",
-      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
-      "desc": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
-      "pubDate": "Sun, 29 Nov 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -9073,196 +9259,6 @@
       "title": "A lepto-hadronic perspective on the properties of the candidate neutrino-emitter blazar 5BZQ J0808+4950",
       "link": "https://arxiv.org/abs/2611.24418",
       "desc": "arXiv:2611.24418v1 Announce Type: new \nAbstract: The role of active galactic nuclei in the production of high-energy neutrinos has been highlighted by the association of the blazar TXS 0506+056 and the Seyfert galaxy NGC 1068 with IceCube neutrino events. In particular, blazars, with their powerful ",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001966efeb89e50d",
-      "title": "A Tight Broad-line Width-Luminosity Relation in Little Red Dots and Its Consequence for Virial Black Hole Masses",
-      "link": "https://arxiv.org/abs/2611.24217",
-      "desc": "arXiv:2611.24217v1 Announce Type: new \nAbstract: JWST has uncovered compact high-redshift sources with red, $\\sim 5000$ K optical continua and broad Balmer lines, known as \"little red dots\" (LRDs). Whether these lines trace gas orbiting a massive black hole or electron scattering in a dense, Eddingt",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0000fd1988f92a70",
-      "title": "An inspiral of a star inside a common envelope with its giant companion",
-      "link": "https://arxiv.org/abs/2611.23470",
-      "desc": "arXiv:2611.23470v1 Announce Type: new \nAbstract: The formation of compact stellar binaries requires rapid orbital tightening of their progenitor binary stars. This is theorized to happen via Common Envelope Evolution (CEE), when the stars orbit in a loosely bound, shared convective envelope, trigger",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0007d68e7fafa7f3",
-      "title": "Analytical formulae for planet-planet or moon-moon tides",
-      "link": "https://arxiv.org/abs/2611.24416",
-      "desc": "arXiv:2611.24416v1 Announce Type: new \nAbstract: Almost negligible among the solar system planets, mutual tides raised by a secondary on another secondary orbiting the same primary may gain increased importance in tightly packed systems, e.g., between the components of close-in exoplanetary systems ",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0019c580b5ddfc89",
-      "title": "Are AGN Required? Updated Photoionization Models for Rest-UV Line Diagnostics in Reionization-era Galaxies",
-      "link": "https://arxiv.org/abs/2611.23391",
-      "desc": "arXiv:2611.23391v1 Announce Type: new \nAbstract: Rest-frame ultraviolet (UV) emission lines in galaxies provide important probes of the ionizing radiation, chemical abundances, and interstellar medium conditions. Here, we consider UV emission-line diagnostics for galaxies with the observed physical ",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0012614e006ccbea",
-      "title": "Asgard/NOTT: L-band nulling interferometry at the VLTI IV. Prospects for characterising hot exozodiacal dust",
-      "link": "https://arxiv.org/abs/2611.24397",
-      "desc": "arXiv:2611.24397v1 Announce Type: new \nAbstract: Near-infrared interferometric surveys have revealed extended emission around the photosphere of $\\approx 40$ main-sequence stars, attributed to the presence of hot exozodiacal dust (HEZD). A promising technique for investigating this phenomenon is nul",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001e2cce59e410de",
-      "title": "Calibration of LHAASO-WCDA Energy Scale using Cosmic Ray Moon Shadow",
-      "link": "https://arxiv.org/abs/2611.24261",
-      "desc": "arXiv:2611.24261v1 Announce Type: new \nAbstract: Cosmic-ray particles in the TeV range, originating outside the solar system, are partially blocked on their way to Earth by the Moon, producing a deficit in their flux known as the Moon shadow. This work presents a precision measurement of the westwar",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00021825514a2551",
-      "title": "Constraining Accretion Heating in Neutron Stars with Carbon Instability and Quiescent Cooling",
-      "link": "https://arxiv.org/abs/2611.23955",
-      "desc": "arXiv:2611.23955v1 Announce Type: new \nAbstract: In accreting neutron stars, different heating depths can produce similar quiescent cooling when the heating strength and core temperature are adjusted. For KS 1731-260, we compare thermal histories with accretion heating either in a shallower region t",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000848f44b62218b",
-      "title": "Cosmological structure formation in ultralight dark matter",
-      "link": "https://arxiv.org/abs/2611.24509",
-      "desc": "arXiv:2611.24509v1 Announce Type: new \nAbstract: An important challenge in cosmology is to describe the formation of galaxies and structures, starting from small inhomogeneities in the early Universe, which later grew and formed the so- called dark matter halos. We consider the dark matter to be com",
-      "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0014923e9ec21931",
-      "title": "El Niño Rains Paint the Atacama",
-      "link": "https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama",
-      "desc": "Winter precipitation helped wake dormant seeds in northern Chile, carpeting the desert with what may be the region’s most extensive flowering of the satellite era.",
-      "pubDate": "Thu, 19 Nov 2026 05:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00036143e1b50bbc",
-      "title": "Excess intergalactic heating around a dual quasar system 2.8 Gyr after the Big Bang",
-      "link": "https://arxiv.org/abs/2611.23487",
-      "desc": "arXiv:2611.23487v1 Announce Type: new \nAbstract: Galaxy formation models necessitate that actively growing supermassive black holes, or quasars, strongly impact their environments. Theory suggests that quasar winds produce very hot gas bubbles that extend through the host galaxy and into the circumg",
       "pubDate": "Thu, 19 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
