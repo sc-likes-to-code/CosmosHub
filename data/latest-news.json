@@ -1,8 +1,406 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T15:31:24.327Z",
+  "generatedAt": "2026-12-01T03:31:14.866Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000c3dbb2951ef34",
+      "title": "Falcon 9 to launch Canadian radar satellite",
+      "link": "https://www.astronomy.com/whats-launching-this-week/falcon-9-to-launch-canadian-radar-satellite",
+      "desc": "Rocket launches this week On Monday, Nov. 30, CAS Space, a commercial launch company spun off from the Chinese Academy of Sciences, is slated to launch a Kinetica 1 rocket from the Haiyang Oriental Spaceport in China’s Shandong province at 8:45 p.m. EST, according to Next Spaceflight. The payload ha",
+      "pubDate": "Mon, 30 Nov 2026 23:24:02 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001fb79e51770c93",
+      "title": "Water Vapor Reveals Black Hole Characteristics",
+      "link": "https://www.universetoday.com/articles/water-vapor-reveals-black-hole-characteristics",
+      "desc": "Black holes aren't the easiest things to spot in the Universe. They suck in everything that gets too close, including light. However, astronomers have other ways of detecting these objects. For one, the material that spirals into a black hole gets superheated, and that gives off radiation, often in ",
+      "pubDate": "Mon, 30 Nov 2026 23:21:29 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0013655756737294",
+      "title": "Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
+      "desc": "Northrop Grumman's robotic Cygnus XL freighter will arrive at the International Space Station early Tuesday morning (Dec. 1), and you can watch the rendezvous live.",
+      "pubDate": "Mon, 30 Nov 2026 23:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001611a24e4ed48c",
+      "title": "The Phantom Galaxy doubled its size in record time and, astronomers may finally know why",
+      "link": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why",
+      "desc": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
+      "pubDate": "Mon, 30 Nov 2026 22:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00084e924c5cf4cd",
+      "title": "Faraway Object Beckons From The Very Infant Universe",
+      "link": "https://www.universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe",
+      "desc": "It took a little doing, but an international group of astronomers has measured the most distant Little Red Dot (LRD) known. It's actually a supermassive black hole existing in an infant galaxy at a time when the Universe was at most only 500 million years old. That's awfully early for such a massive",
+      "pubDate": "Mon, 30 Nov 2026 21:38:36 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001912cc926afa15",
+      "title": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals",
+      "link": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals",
+      "desc": "Cyber Monday binocular deals are now as low as under $30 on the models we've tested and rate highly.",
+      "pubDate": "Mon, 30 Nov 2026 21:30:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0019b38eb6c41ae6",
+      "title": "Searching for Trapped Dark Matter in the Sun, Earth, Jupiter and White Dwarfs",
+      "link": "https://www.universetoday.com/articles/searching-for-trapped-dark-matter-in-the-sun-earth-jupiter-and-white-dwarfs",
+      "desc": "Physicists are searching everywhere for dark matter. If dark matter is weakly interacting massive particles (WIMPS), then it's theoretically possible they can become trapped in the Sun, Earth, Jupiter, even white dwarfs, and then be forced to self-annihilate. Physicists can't search for WIMPS direct",
+      "pubDate": "Mon, 30 Nov 2026 20:45:30 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00085efd1cd71709",
+      "title": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday",
+      "link": "https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday",
+      "desc": "The OG Canon EOS R5 is, insanely, $899 cheaper at Amazon this Cyber Monday and it's absolutely perfect for astrophotography and general shooting.",
+      "pubDate": "Mon, 30 Nov 2026 20:21:57 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000c9e1c13f00cab",
+      "title": "Could there be life on icy moons in our solar system like Europa?",
+      "link": "https://www.space.com/space-exploration/search-for-life/could-there-be-life-on-icy-moons-in-our-solar-system-like-europa",
+      "desc": "Given the evidence pointing to a liquid ocean beneath Europa's ice, scientists wonder whether life might potentially thrive beneath the moon's icy shell.",
+      "pubDate": "Mon, 30 Nov 2026 20:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0012d632e29cff3a",
+      "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
+      "link": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
+      "desc": "A new report claims that Iran has been using SpaceX's Starlink satellites to support attacks against U.S. troops. But the company says there's no evidence of this.",
+      "pubDate": "Mon, 30 Nov 2026 19:31:59 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0010f00a8bce2d8f",
+      "title": "I thought I'd missed this Cyber Monday smart telescope deal, but I'm kicking off my astrophotography journey by saving three figures now!",
+      "link": "https://www.space.com/stargazing/skywatching-kit/i-thought-id-missed-this-cyber-monday-deal-but-im-kicking-off-my-astrophotography-journey-by-saving-three-figures-on-this-smart-telescope",
+      "desc": "This Dwarflab Dwarf 3 smart telescope is £100 off in the UK this Cyber Monday and as a budding astrophotographer, I'm counting on it cutting through light pollution and letting me capture stunning hi-res images.",
+      "pubDate": "Mon, 30 Nov 2026 19:30:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00158f5750e9dcae",
+      "title": "'Ace Combat 8' offers a grim warning about space warfare and surrendering our future to corporations",
+      "link": "https://www.space.com/entertainment/space-games/ace-combat-8-offers-a-grim-warning-about-space-warfare-and-surrendering-our-future-to-corporations",
+      "desc": "The latest \"Ace Combat\" is as over-the-top as you'd expect, but its central conflicts take a prescient look to the stars.",
+      "pubDate": "Mon, 30 Nov 2026 19:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00170f022535f733",
+      "title": "Our best smart telescope for versatility is great for beginners, now at its lowest price since 2024 on Cyber Monday",
+      "link": "https://www.space.com/stargazing/skywatching-kit/our-best-smart-telescope-for-versatility-is-great-for-beginners-now-at-its-lowest-price-since-2024-on-cyber-monday",
+      "desc": "Our best smart telescope for versatility is great for beginners thanks to sharp autofocus, automatic tracking and easy astrophotography of a wide range of night sky objects. It's now discounted for Cyber Monday.",
+      "pubDate": "Mon, 30 Nov 2026 18:30:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0016156a02206b81",
+      "title": "Alpine glow",
+      "link": "https://www.astronomy.com/picture-of-the-day/photo/alpine-glow",
+      "desc": "Radoslav Zboran, taken from Gerlos, Austria The core of the Milky Way rises above snowcapped peaks and the Durlassboden reservoir in the Austrian Alps. At right glows the orange star Antares, the heart of Scorpius. Sigma 35 mm lens at f/2.2 · modified Canon 6D DSLR camera · 30-second exposure at ISO",
+      "pubDate": "Mon, 30 Nov 2026 18:22:46 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001b9885295330dc",
+      "title": "'Star Wars: Starfighter' gets its 1st teaser trailer, showing off Ryan Gosling in high-speed dogfights",
+      "link": "https://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights",
+      "desc": "After \"The Mandalorian & Grogu\" failed to impress, Star Wars is plotting a return to the big screen that’s leaving familiar territory behind.",
+      "pubDate": "Mon, 30 Nov 2026 18:11:28 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00025143e20f29ad",
+      "title": "On this day in space! Nov. 30, 1954: A 10-pound meteorite crashed through Alabama woman's roof while she was napping on the couch (and hit her!)",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-30-2026",
+      "desc": "On Nov. 30, 1954, an Alabama woman received an out-of-this-world surprise when a 10-pound meteorite crashed through her roof and hit her in the side while she was napping on the couch.",
+      "pubDate": "Mon, 30 Nov 2026 17:52:12 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000bd1663db48d2f",
+      "title": "This Year's Antarctic Ozone Hole Was One of the Largest in Almost 50 Years",
+      "link": "https://www.universetoday.com/articles/this-years-antarctic-ozone-hole-was-one-of-the-largest-in-almost-50-years",
+      "desc": "Antarctic ozone holes are seasonal and one forms every year. The 2025 seasonal ozone hole was pretty small, but this year’s ozone hole was one of the largest in 48 years. A particularly strong polar vortex was the cause, and the hole is now closing as warmer, ozone-rich air from mid-latitudes penetr",
+      "pubDate": "Mon, 30 Nov 2026 17:23:08 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000ba26be9b5455d",
+      "title": "Astronomers discover an 'invincible' star that survived its own supernova explosion",
+      "link": "https://www.space.com/astronomy/stars/astronomers-discover-an-invincible-star-that-survived-its-own-supernova-explosion",
+      "desc": "Astronomers have discovered a white dwarf star that is a real survivor. The star escaped thermonuclear doom when it went supernova after overfeeding on a companion star.",
+      "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001523b18e0e373a",
+      "title": "Nuclear pathfinder mission to Ceres could usher in era of interplanetary transport",
+      "link": "https://phys.org/news/2026-11-nuclear-pathfinder-mission-ceres-usher.html",
+      "desc": "The dwarf planet Ceres has long captivated astrobiologists with the possibility that its rich chemistry could have given rise to ancient microbial life. NASA's Dawn mission, which orbited this main-belt asteroid in 2015, found abundant subsurface water ice as well as ammonia, nitrogen and hydrogen.",
+      "pubDate": "Mon, 30 Nov 2026 22:20:04 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "00190e7610c1184c",
+      "title": "Are you an astrophotographer looking to go pro? Save $500 with this Cyber Monday Sony mirrorless camera deal",
+      "link": "https://www.space.com/stargazing/skywatching-kit/astrophotographers-save-500-dollars-cyber-monday-sony-camera-deal",
+      "desc": "This Sony A7R V is a real powerhouse, with our experts ranking it as one of the best pro cameras. At over $500 off for Cyber Monday, it's one of the best cameras for astrophotography and a great all-rounder too.",
+      "pubDate": "Mon, 30 Nov 2026 16:45:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001eae84d895d0c2",
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way",
+      "desc": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would loo",
+      "pubDate": "Mon, 30 Nov 2026 16:16:57 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00041ebe2e14b2ed",
+      "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
+      "desc": "SpaceX launched a classified mission for the U.S. Space Force on Sunday night (Nov. 29), the company's second liftoff in less than 13 hours.",
+      "pubDate": "Mon, 30 Nov 2026 16:01:35 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "001dfbfb2fc6fed2",
       "title": "Fly high for less with the lowest DJI drone deal we’ve seen this Cyber Monday",
@@ -113,6 +511,25 @@
       }
     },
     {
+      "id": "00132a478530bb00",
+      "title": "A new legal framework for planet Earth",
+      "link": "https://phys.org/news/2026-11-legal-framework-planet-earth.html",
+      "desc": "Why does the moon have legal protections that Earth lacks? Dr. Justin Sobion explores the surprising gap in international law and makes the case for a new model of Earth trusteeship to protect the planet for future generations.",
+      "pubDate": "Mon, 30 Nov 2026 17:00:04 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "000d8c8f47cecbdb",
       "title": "Astronomers uncover new evidence in the hunt for a missing planet beyond Neptune",
       "link": "https://www.space.com/astronomy/solar-system/astronomers-uncover-new-evidence-in-the-hunt-for-a-missing-planet-beyond-neptune",
@@ -127,6 +544,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "0011ed1bbd1a80b6",
+      "title": "Six months in orbit will test whether wood can replace aluminum in satellites",
+      "link": "https://phys.org/news/2026-11-months-orbit-wood-aluminum-satellites.html",
+      "desc": "Can wood replace aluminium in satellites and thereby help protect the atmosphere? To answer this question, four samples of densified wood were sent to the International Space Station (ISS) over the weekend. They will spend half a year there, braving the vacuum, radiation and extreme temperatures.",
+      "pubDate": "Mon, 30 Nov 2026 15:00:10 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -378,7 +814,7 @@
       "id": "00179fc9d8313d0e",
       "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
       "link": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
-      "desc": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and it's just $221 this Cyber Monday but you'll have to hurry.",
+      "desc": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and this Cyber Monday deal price of $221 is still live.",
       "pubDate": "Sun, 29 Nov 2026 20:00:00 +0000",
       "category": "Astronomy & Astrophysics",
       "source": {
@@ -829,7 +1265,7 @@
     },
     {
       "id": "000db26808ec7615",
-      "title": "Looking for your first drone? This DJI Mini 3 bundle has everything you need for $420 this Thanksgiving weekend",
+      "title": "This DJI Mini 3 bundle is now only $420 this Cyber Monday — perfect for first time flyers",
       "link": "https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend",
       "desc": "This DJI drone has 4K video, automatic flying features, landing gear and spare propellers — what more do you need to get flying? And now you can save $64 this weekend.",
       "pubDate": "Sat, 28 Nov 2026 14:45:00 +0000",
@@ -8826,449 +9262,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "000a5a49a1415c0e",
-      "title": "Earth's Atmosphere Took Three Deep Breaths of Oxygen Before the Oceans Caught Up",
-      "link": "https://www.universetoday.com/articles/earths-atmosphere-took-three-deep-breaths-of-oxygen-before-the-oceans-caught-up",
-      "desc": "The accumulation of oxygen in Earth's atmosphere and oceans was a multi-stage process that played out over geologic timescales. Scientists have worked hard to understand all the details of this complex process. New research writes a revised timeline for how it all played out.",
-      "pubDate": "Thu, 19 Nov 2026 18:04:23 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0007c07a1b80738d",
-      "title": "The sweet spot for constellation size",
-      "link": "https://spacenews.com/the-sweet-spot-for-constellation-size",
-      "desc": "In this episode of Space Minds, SpaceNews’ Mike Gruss speaks with Jan Smolders, the chief commercial officer at Space Inventor. During a conversation at Space Tech Expo Europe, they discuss […]\nThe post The sweet spot for constellation size appeared first on SpaceNews.",
-      "pubDate": "Thu, 19 Nov 2026 17:25:17 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
-        ]
-      }
-    },
-    {
-      "id": "0000dd73485a4b2e",
-      "title": "Get $400 off the first Vaonis Vespera Pro model ahead of Black Friday — only eight left in stock",
-      "link": "https://www.space.com/stargazing/skywatching-kit/get-400-off-the-first-vaonis-vespera-pro-model-ahead-of-black-friday-2026",
-      "desc": "Amazon is selling the Vaonis Vespera Pro for $2,549, ahead of Black Friday on Nov. 27. It's a great model for professional astrophotography with high-quality imagery of deep space objects.",
-      "pubDate": "Thu, 19 Nov 2026 17:08:25 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0019af36082baf0e",
-      "title": "Don't miss Saturn shine close to the moon tonight",
-      "link": "https://www.space.com/stargazing/dont-miss-saturn-shine-close-to-the-moon-on-nov-20",
-      "desc": "The moon shines with Saturn in the constellation Pisces after sunset on Nov. 20",
-      "pubDate": "Thu, 19 Nov 2026 17:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00182e6c2e012821",
-      "title": "Netflix's '3 Body Problem' season 2 trailer gives us a release date and a chilling warning: 'They are coming to exterminate us'",
-      "link": "https://www.space.com/entertainment/space-movies-shows/netflixs-3-body-problem-season-2-trailer-gives-us-a-release-date-and-a-chilling-warning-they-are-coming-to-exterminate-us",
-      "desc": "'They haven’t traveled 24 trillion miles to negotiate. They are coming to exterminate us.'",
-      "pubDate": "Thu, 19 Nov 2026 16:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000d71c3dcf03301",
-      "title": "Making the case for optical",
-      "link": "https://spacenews.com/making-the-case-for-optical",
-      "desc": "In this episode of Space Minds, SpaceNews’ Mike Gruss speaks with Jean-François Morizur, the co-founder and CEO of Cailabs, at Space Tech Expo Europe. Morizur discusses the misconceptions with laser […]\nThe post Making the case for optical appeared first on SpaceNews.",
-      "pubDate": "Thu, 19 Nov 2026 15:38:18 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
-        ]
-      }
-    },
-    {
-      "id": "0013e9aa9e3f960c",
-      "title": "NASA Science Data Powers New Method to Discover Hard-to-Find Pulsars",
-      "link": "https://science.nasa.gov/open-science/fermi-data-pulsar-discovery",
-      "desc": "Open data from NASA’s Fermi mission helped an international team of scientists develop a method for finding pulsars about a million times faster than before.",
-      "pubDate": "Thu, 19 Nov 2026 15:33:55 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00047bd73c64c72e",
-      "title": "Empire State Building glows gold for NASA's Voyager spacecraft | Space photo of the day for Nov. 19, 2026",
-      "link": "https://www.space.com/space-exploration/voyager/empire-state-building-glows-gold-for-nasas-voyager-spacecraft-space-photo-of-the-day-for-nov-19-2026",
-      "desc": "The Empire State Building is illuminated in gold to celebrate Voyager 1 hitting one light-day from Earth.",
-      "pubDate": "Thu, 19 Nov 2026 15:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001ca2c4a6c3c47c",
-      "title": "ESA's Hera Probe Uses \"Superhuman\" Vision to Inspect NASA's Asteroid Crash Site",
-      "link": "https://www.universetoday.com/articles/esas-hera-probe-uses-superhuman-vision-to-inspect-nasas-asteroid-crash-site",
-      "desc": "Around four years ago, humanity intentionally hit an asteroid. The Double Asteroid Redirection Test (DART) was by pretty much all measures a resounding success when it struck the asteroid moonlet Dimorphos going more than 22,000 kilometers per hour. However, we still don’t know just how much of a su",
-      "pubDate": "Thu, 19 Nov 2026 14:50:33 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0001dcfc3753cd76",
-      "title": "Euclid's Hunt for Strong Gravitational Lenses is Off to a Strong Start",
-      "link": "https://www.universetoday.com/articles/euclids-hunt-for-strong-gravitational-lenses-is-off-to-a-strong-start",
-      "desc": "Euclid was launched to build a 3D map of the sky to probe cosmic structure and the Universe's expansion. Part of its job is to hunt for strong gravitational lenses, important probes of dark matter. So far it's off to a great start. It found 15,000 strong gravitational lens candidates in its first da",
-      "pubDate": "Thu, 19 Nov 2026 14:49:01 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001ead1a3087a050",
-      "title": "NASA Conducts Latest RS-25 Engine Test in Support of Future Artemis Missions",
-      "link": "https://www.nasa.gov/image-article/latest-rs-25-engine-test-in-support-of-future-artemis-missions",
-      "desc": "NASA tested RS-25 engine No. 10001 on Nov. 18 on the Fred Haise Test Stand at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. Test teams fired the developmental engine for the planned duration of three minutes and 20 seconds (200 seconds). While this developmental engine will not be use",
-      "pubDate": "Thu, 19 Nov 2026 14:44:39 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001466be301aa99b",
-      "title": "NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth",
-      "link": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth",
-      "desc": "NASA’s Voyager 1 probe, humanity’s farthest-flying spacecraft, has reached one light-day from Earth, after more than 49 years of constant travel. A light-day is the distance light travels in 24 hours, equaling about 16.1 billion miles (25.9 billion kilometers). The spacecraft achieved the milestone ",
-      "pubDate": "Thu, 19 Nov 2026 14:31:15 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0011ec2885aac6be",
-      "title": "Feast Your Eyes on Uranus at Opposition This Thanksgiving 2026",
-      "link": "https://www.universetoday.com/articles/feast-your-eyes-on-uranus-at-opposition-this-thanksgiving-2026",
-      "desc": "The outer planets are ever so slowly starting to sneak back into the evening sky this month. First, Saturn crossed this mark last month on October 4th, then Neptune followed suit on September 26th. Now, the planet Uranus makes the transition, crossing opposition next week.",
-      "pubDate": "Thu, 19 Nov 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0000c62796f2cad0",
-      "title": "NASA’s Voyager 1 Makes History Reaching One Light-Day from Earth",
-      "link": "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth",
-      "desc": "The probe, launched in 1977, is more than 16 billion miles away in interstellar space.",
-      "pubDate": "Thu, 19 Nov 2026 06:00:00 -0800",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA JPL",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "JPL",
-          "Missions"
-        ]
-      }
-    },
-    {
-      "id": "000359e0be8f16cd",
-      "title": "Nov. 19, 1969: Apollo 12 lands on the Moon",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/nov-19-1969-apollo-12-lands-on-the-moon",
-      "desc": "Five days after their Nov. 14, 1969, launch amid stormy skies, Apollo 12’s Pete Conrad and Alan Bean landed on the Moon in Oceanus Procellarum (the Ocean of Storms). Part of Apollo 12’s mission was to demonstrate improvements to the precision of lunar landings, and Conrad piloted the Intrepid Lunar ",
-      "pubDate": "Thu, 19 Nov 2026 14:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0019d3363383ce89",
-      "title": "Leonid meteor shower thrills stargazers worldwide with colorful sky show (photos/video)",
-      "link": "https://www.space.com/stargazing/meteor-showers/leonid-meteor-shower-thrills-stargazers-worldwide-with-colorful-sky-show-photos-video",
-      "desc": "From colorful meteors to lingering trails, the Leonids put on a great show this year.",
-      "pubDate": "Thu, 19 Nov 2026 13:58:47 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00150ab815512a24",
-      "title": "Mercury-bound X-ray telescope delivers first images after eight years in space",
-      "link": "https://phys.org/news/2026-11-mercury-bound-ray-telescope-images.html",
-      "desc": "The first data from a U.K.-built instrument heading to Mercury have provided observations of one of the brightest X-ray sources in the sky from aboard the ESA/JAXA BepiColombo spacecraft in the inner solar system.",
-      "pubDate": "Thu, 19 Nov 2026 19:00:10 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0019200e05feed2c",
-      "title": "Nonprofit Common Space will launch 1st 'humanitarian satellite' in 2027",
-      "link": "https://www.space.com/space-exploration/satellites/nonprofit-common-space-will-launch-1st-humanitarian-satellite-in-2027",
-      "desc": "The nonprofit Common Space plans to assemble a constellation of Earth-observing satellites for humanitarian use, the first of which is scheduled to lift off next year.",
-      "pubDate": "Thu, 19 Nov 2026 13:21:27 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001c7b630c4b461c",
-      "title": "Euclid's hunt for strong gravitational lenses is off to a strong start",
-      "link": "https://phys.org/news/2026-11-euclid-strong-gravitational-lenses.html",
-      "desc": "If dark matter and dark energy were a part of our everyday lives, we would live in a perpetual state of dumbfoundedness. Imagine living in a world where 95% of the matter and energy were invisible and undetectable. It would be impossible to make sense of our surroundings.",
-      "pubDate": "Thu, 19 Nov 2026 18:20:06 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00030304da2c68b5",
-      "title": "If tiny 'primordial' black holes exist, here's how we might find them",
-      "link": "https://phys.org/news/2026-11-tiny-primordial-black-holes.html",
-      "desc": "Scientists have hypothesized that, in the fraction of a second following the Big Bang, minute black holes may have been forged within tiny, dense pockets that collapsed under their own gravity. If these primordial black holes are ever found, they could represent a significant component of dark matte",
-      "pubDate": "Thu, 19 Nov 2026 17:40:07 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000d1f27cc14e57d",
-      "title": "What's next for NASA interstellar Voyager 1 probe after passing 1 light-day from Earth?",
-      "link": "https://www.space.com/space-exploration/voyager/whats-next-for-nasa-interstellar-voyager-1-probe-after-passing-1-light-day-from-earth",
-      "desc": "The Voyager 1 probe continues to fly out into interstellar space after its historic distance milestone. NASA expects it to keep working until at least 2027.",
-      "pubDate": "Thu, 19 Nov 2026 11:02:37 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00170af24982d7f9",
-      "title": "Cryptography-inspired method speeds up searches for elusive pulsars",
-      "link": "https://phys.org/news/2026-11-cryptography-method-elusive-pulsars.html",
-      "desc": "An international team of scientists has developed a method that can find pulsars in publicly available NASA data about a million times faster than before. This opens the door to discovering many more of these rapidly spinning objects. A paper describing the results was published in Physical Review L",
-      "pubDate": "Thu, 19 Nov 2026 15:50:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001b6f1b1e3cbb0a",
-      "title": "Nocturnal hunter",
-      "link": "https://www.astronomy.com/picture-of-the-day/photo/nocturnal-hunter",
-      "desc": "Ondrej Kralik, taken from Mazin, Croatia Orion the Hunter rises over a fog-filled valley, with ruddy Betelgeuse visible at left and the Orion Nebula (M42) just poking above the horizon. The latter, appearing as a reddish patch just beneath the Hunter’s belt, is stellar nursery about 1,270 light-year",
-      "pubDate": "Thu, 19 Nov 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000f9d158e9ab0c3",
-      "title": "Lunar sample research yields new discoveries, revealing the history of the moon's largest impact basin",
-      "link": "https://phys.org/news/2026-11-lunar-sample-yields-discoveries-revealing.html",
-      "desc": "An international research team led by geologists from the Department of Earth and Planetary Sciences (DEPS) at The University of Hong Kong (HKU) has uncovered new evidence of how the moon's largest impact basin, the South Pole–Aitken (SPA) basin, formed and evolved over billions of years.",
-      "pubDate": "Thu, 19 Nov 2026 12:00:04 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     }
