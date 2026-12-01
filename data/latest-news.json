@@ -1,8 +1,189 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T06:00:00.418Z",
+  "generatedAt": "2026-12-01T15:31:23.685Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0011a1d3b2ce3959",
+      "title": "Galaxies collide in a heart-shaped meet cute | Space photo of the day for Dec. 1, 2026",
+      "link": "https://www.space.com/astronomy/galaxies/galaxies-collide-in-a-heart-shaped-meet-cute-space-photo-of-the-day-for-dec-1-2026",
+      "desc": "The \"Antennae Galaxies,\" as seen by the NSF's Dark Energy Camera.",
+      "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0005189a9678864f",
+      "title": "Dec. 1, 2020: The Arecibo telescope collapses",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-1-2020-the-arecibo-telescope-collapses",
+      "desc": "On Dec. 1, 2020, the Arecibo telescope collapsed. The Puerto Rico facility had already suffered two cable failures – one in August and one in November – and engineers had predicted that the increased load would be too much for the remaining cables. The National Science Foundation announced on Nov. 1",
+      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0010679ea83f4d80",
+      "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
+      "desc": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
+      "pubDate": "Tue, 01 Dec 2026 13:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001fbc4fa5036d80",
+      "title": "ESA’s Hera Spies an Unusual ‘Asteroid Eclipse’",
+      "link": "https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse",
+      "desc": "ESA’s Hera mission team gave us our first good looks at asteroid Didymos and its moonlet Dimorphos last month, showing the handiwork of NASA’s DART mission, which impacted Dimorphos in 2022. To our eye, it looks like the impact took a good chunk off of the tiny moon Dimorphos during its historic imp",
+      "pubDate": "Tue, 01 Dec 2026 12:15:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001e78a49c3bedcc",
+      "title": "Chandra Uncovers Dust-Shrouded Details in a High-Mass X-ray Binary",
+      "link": "https://www.universetoday.com/articles/chandra-uncovers-dust-shrouded-details-in-a-high-mass-x-ray-binary",
+      "desc": "Astronomers used NASA's Chandra X-ray Observatory to examine a particularly dusty High-Mass X-ray Binary (HMXB). These systems feature a supergiant star and a compact companion, either a black hole or a neutron star. Their interactions create a dusty cocoon that shrouds both. Chandra can see through",
+      "pubDate": "Tue, 01 Dec 2026 12:14:33 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0011ce2c48d4bf80",
+      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+      "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering",
+      "desc": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […]\nThe post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonom",
+      "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "0019835e9099e399",
+      "title": "The Sky Today on Tuesday, December 1: Pallas reaches a stationary point",
+      "link": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-1-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  November 30: A celestial gathering in Leo Asteroid 2 Pallas reaches a stationary point at 7 A.M. EST today. Located in Cetus, it is visible all evening, setting around 1 A.M. local time. It stands highest around 8 P.M., whe",
+      "pubDate": "Tue, 01 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Tue, 01 Dec 2026 08:11:32 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001e067493acc00e",
+      "title": "Exoplanet Hazes May Fuel Prebiotic Chemistry",
+      "link": "https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry",
+      "desc": "Insights into exoplanet habitability has grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was habitable exoplanets are Earth-sized and orbit in the habitable zone of their stars like Earth, planets and moons in our solar system combined with the thou",
+      "pubDate": "Tue, 01 Dec 2026 06:58:39 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001bf18e51059725",
+      "title": "December 2026: What’s in the sky this month?",
+      "link": "https://www.astronomy.com/observing/sky-this-month-december-2026",
+      "desc": "Planets, meteors, and an occultation greet us in the last month of the year. Saturn puts on a fine evening show, with Neptune nearby. It’s a great time to find Uranus in Taurus. Jupiter dominates the night and Mars is brightening — it’s time to refamiliarize yourself with its surface features. And b",
+      "pubDate": "Tue, 01 Dec 2026 06:01:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000b76ae758d2b7c",
       "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
@@ -60,6 +241,81 @@
       }
     },
     {
+      "id": "001af80e828dd205",
+      "title": "Astronomers find a little red dot blasting out a fast wind",
+      "link": "https://phys.org/news/2026-11-astronomers-red-dot-blasting-fast.html",
+      "desc": "Little red dots are a class of small, red objects discovered by the James Webb Space Telescope in the early universe. They show unique spectral features, and no single explanation has fully described their nature. Now, astronomers have spotted an early-universe galaxy that behaves like a little red ",
+      "pubDate": "Tue, 01 Dec 2026 09:00:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "0016be795d6e91a0",
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+      "desc": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar ",
+      "pubDate": "Tue, 01 Dec 2026 08:26:31 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000121d9c2312ea6",
+      "title": "Dark matter could have its own periodic table",
+      "link": "https://phys.org/news/2026-11-dark-periodic-table.html",
+      "desc": "Dark matter is thought to make up around 85% of all the matter in the universe, but its true nature still eludes astronomers after decades of searching. One possible answer comes from the \"Mirror Twin Higgs\" model. Originally suggested to explain why the Higgs boson is so much lighter than theorists",
+      "pubDate": "Tue, 01 Dec 2026 07:40:05 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "0002e38f9eddf094",
+      "title": "German startup Isar Aerospace to build heavy-lift rockets",
+      "link": "https://phys.org/news/2026-12-german-startup-isar-aerospace-heavy.html",
+      "desc": "German startup Isar Aerospace said Monday it is developing a reusable heavy-lift launch vehicle with a capacity of up to 50 tonnes, as the Munich-based space company seeks to compete with established rivals such as Elon Musk's SpaceX.",
+      "pubDate": "Tue, 01 Dec 2026 05:40:01 EST",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "000c3dbb2951ef34",
       "title": "Falcon 9 to launch Canadian radar satellite",
       "link": "https://www.astronomy.com/whats-launching-this-week/falcon-9-to-launch-canadian-radar-satellite",
@@ -97,9 +353,9 @@
     },
     {
       "id": "0013655756737294",
-      "title": "Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live",
+      "title": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
-      "desc": "Northrop Grumman's robotic Cygnus XL freighter will arrive at the International Space Station early Tuesday morning (Dec. 1), and you can watch the rendezvous live.",
+      "desc": "Northrop Grumman's robotic Cygnus XL freighter arrived at the International Space Station early Tuesday morning (Dec. 1), two days after it launched atop a SpaceX rocket.",
       "pubDate": "Mon, 30 Nov 2026 23:00:00 +0000",
       "category": "Missions & Exploration",
       "source": {
@@ -151,9 +407,9 @@
     },
     {
       "id": "001912cc926afa15",
-      "title": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals",
+      "title": "These Celestron binoculars are great for hands-on stargazing — late Cyber Monday discounts are keeping prices low",
       "link": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals",
-      "desc": "Cyber Monday binocular deals are now as low as under $30 on the models we've tested and rate highly.",
+      "desc": "Cyber Monday binocular deals are still active on some of our favorite Celestron models. They're great for stargazing, birdwatching and taking out on adventures.",
       "pubDate": "Mon, 30 Nov 2026 21:30:00 +0000",
       "category": "Other Space Transmissions",
       "source": {
@@ -567,6 +823,25 @@
       }
     },
     {
+      "id": "000c771c49aa15b2",
+      "title": "No smooth fluid with one pressure holds open the classic wormhole in the simplest gravity coupling curvature to matter",
+      "link": "https://phys.org/news/2026-11-smooth-fluid-pressure-classic-wormhole.html",
+      "desc": "Can a wormhole be held open by the simplest kind of matter, a fluid with the same pressure in every direction, if gravity is modified? My colleague Davide Batic, our doctoral student Mark Essa Sukaiti and I tested this in the simplest theory in which curvature and matter are multiplied together. In ",
+      "pubDate": "Mon, 30 Nov 2026 17:20:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "00132a478530bb00",
       "title": "A new legal framework for planet Earth",
       "link": "https://phys.org/news/2026-11-legal-framework-planet-earth.html",
@@ -637,6 +912,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "001133294b5d3756",
+      "title": "A black hole's singularity may lie forever out of reach for certain quantum probes",
+      "link": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html",
+      "desc": "At the center of a black hole lives an infinitely dense point, called a singularity, that contains all of the mass that black hole has \"consumed.\" However, physicists do not yet know whether that point is a real physical object or whether our current knowledge of physics is incomplete.",
+      "pubDate": "Mon, 30 Nov 2026 13:00:13 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -1302,9 +1596,9 @@
     },
     {
       "id": "000db26808ec7615",
-      "title": "This DJI Mini 3 bundle is now only $420 this Cyber Monday — perfect for first time flyers",
+      "title": "This DJI Mini 3 bundle is still 13% off the day after Cyber Monday — first time flyers pay attention!",
       "link": "https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend",
-      "desc": "This DJI drone has 4K video, automatic flying features, landing gear and spare propellers — what more do you need to get flying? And now you can save $64 this weekend.",
+      "desc": "This DJI drone has automatic flying features and 4K video, bundled with a landing gear and spare propellers — what more do you need to get flying? Cyber Monday is over but you can still get $64 off.",
       "pubDate": "Sat, 28 Nov 2026 14:45:00 +0000",
       "category": "Other Space Transmissions",
       "source": {
@@ -1778,24 +2072,6 @@
       "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/nov-27-2001-nasa-announces-an-exoplanet-atmosphere",
       "desc": "On Nov. 27, 2001, NASA announced the first detection of an exoplanet atmosphere. Using the Hubble Space Telescope’s spectrometer, astronomers observed HD 209458b orbiting a 7th-magnitude, Sun-like star 150 light-years away in Pegasus. The researchers were able to detect sodium in the exoplanet’s atm",
       "pubDate": "Fri, 27 Nov 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Fri, 27 Nov 2026 13:57:19 +0000",
       "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Astronomy Magazine",
@@ -8986,283 +9262,6 @@
           "Astronomy",
           "Research",
           "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000775062a5828d7",
-      "title": "A star's last gasps: ALMA reveals a giant gas ring and budding hourglass around a star in transition",
-      "link": "https://phys.org/news/2026-11-star-gasps-alma-reveals-giant.html",
-      "desc": "Stars like our sun don't die quietly. In their final act, they swell into red giants, shed their outer layers into space and leave behind a glowing, often strikingly sculpted cloud of gas called a planetary nebula. That transformation is thought to take only a few thousand years, a blink in the life",
-      "pubDate": "Fri, 20 Nov 2026 10:20:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0006bb08d1b70d94",
-      "title": "Astronomers reveal the oceanic origin of Europa's sodium cloud",
-      "link": "https://phys.org/news/2026-11-astronomers-reveal-oceanic-europa-sodium.html",
-      "desc": "Jupiter's moon Europa is a world of scientific intrigue, with a global ocean believed to lie beneath its icy crust. Now, observations from W. M. Keck Observatory on Maunakea, Hawaiʻi Island, reveal something unexpected: the enormous, diffuse cloud of sodium surrounding Europa has remained remarkably",
-      "pubDate": "Fri, 20 Nov 2026 09:00:06 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001645fc785e5899",
-      "title": "Dark energy may originate from known laws of particle physics",
-      "link": "https://phys.org/news/2026-11-dark-energy-laws-particle-physics.html",
-      "desc": "For nearly three decades, scientists have struggled to explain one of the universe's most enduring mysteries: how a component known as dark energy is driving the accelerating expansion of the cosmos.",
-      "pubDate": "Fri, 20 Nov 2026 08:20:06 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0000d278dfcbd3ce",
-      "title": "NASA’s Voyager 1 is now so far away that light takes 24 hours to reach it",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261120075554.htm",
-      "desc": "NASA’s Voyager 1 has reached an extraordinary milestone, traveling 16.1 billion miles from Earth to become the first spacecraft so distant that its signals take a full day to reach us. Nearly 50 years after launch, the aging probe continues its historic journey through interstellar space, pushing th",
-      "pubDate": "Fri, 20 Nov 2026 07:55:54 EST",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001afc32fdb94f21",
-      "title": "NASA's powerful Moon rocket engine roars through a dramatic 200-second test",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261120075551.htm",
-      "desc": "NASA has successfully tested a powerful RS-25 rocket engine, firing it for 200 seconds to gather data that could make future Moon missions safer and more reliable. The test supports preparations for the 2028 Artemis IV Moon landing and NASA’s ultimate ambition of sending astronauts to Mars.",
-      "pubDate": "Fri, 20 Nov 2026 07:55:51 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001628e79cc17979",
-      "title": "Space travel changes the brain's immune cells, but not behavior",
-      "link": "https://phys.org/news/2026-11-space-brain-immune-cells-behavior.html",
-      "desc": "For those of us on Earth's surface, we reach for sunscreen when we want protection from the sun's radiation. That is because there are other \"rays\" that the atmosphere and the Earth's magnetic field keep out, like galactic cosmic radiation. Galactic cosmic rays are highly energetic particles found i",
-      "pubDate": "Fri, 20 Nov 2026 07:40:08 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0000a432bce67675",
-      "title": "Scientists turn Moon dust into LEGO-like bricks for future lunar bases",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261119194525.htm",
-      "desc": "Scientists have found a way to 3D-print Moon dust into LEGO-like bricks, raising the possibility of building lunar bases using materials already on the Moon. The experimental blocks still need to be strengthened, but the technology could transform how humans construct permanent settlements beyond Ea",
-      "pubDate": "Fri, 20 Nov 2026 07:34:56 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00002f1955c8ee73",
-      "title": "Why are some galaxies more lopsided than others? A catalog offers clues to the imbalance",
-      "link": "https://phys.org/news/2026-11-galaxies-lopsided-clues-imbalance.html",
-      "desc": "Some spiral galaxies look heavier or more elongated on one side than the other. Why galaxies get lopsided is not fully understood. It could be due to collisions or gravitational tugs, uneven gas infall, or instabilities within the disk that drag the gas and stars off-center. In a new study, astronom",
-      "pubDate": "Fri, 20 Nov 2026 07:00:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00063475e873f65d",
-      "title": "Voyager 1 team, unbowed by communications glitch, celebrates epic 1-light-day distance milestone",
-      "link": "https://www.space.com/space-exploration/voyager/voyager-1-team-unbowed-by-communications-glitch-celebrates-epic-1-light-day-distance-milestone",
-      "desc": "The Voyager 1 team celebrated the probe's big distance milestone on Thursday (Nov. 19), even while dealing with a communication anomaly that recently cropped up on the probe.",
-      "pubDate": "Thu, 19 Nov 2026 23:42:03 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001842b7218a7acd",
-      "title": "Galactic shock: Discovery challenges our understanding of the Milky Way's structure",
-      "link": "https://phys.org/news/2026-11-galactic-discovery-milky.html",
-      "desc": "A University of Sydney Ph.D. student has uncovered evidence that the Milky Way is unusual in terms of where its new stars are born compared with nearby galaxies.",
-      "pubDate": "Fri, 20 Nov 2026 05:00:07 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0002fe6a09324305",
-      "title": "On this day in space! Nov. 19, 2005: Japan's Hayabusa spacecraft makes 1st-ever liftoff from surface of an asteroid",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-19-2026",
-      "desc": "On Nov. 19, 2005, the Japanese Hayabusa spacecraft made the first liftoff from an asteroid. Here's why it mattered.",
-      "pubDate": "Thu, 19 Nov 2026 22:53:16 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0004aacb62b6e849",
-      "title": "The view from the tower: Watch Starship come in for chopsticks catch in epic slo-mo video",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video",
-      "desc": "A new set of slo-mo videos gives us a tower's-eye view of the first-ever catch of a Starship upper stage, a milestone SpaceX achieved last weekend.",
-      "pubDate": "Thu, 19 Nov 2026 22:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0015d5fab3668ee1",
-      "title": "What satellites leave behind",
-      "link": "https://www.astronomy.com/science/what-satellites-leave-behind",
-      "desc": "Metals from reentering objects are accumulating in the stratosphere in what amounts to an uncontrolled geoengineering experiment.\nThe post What satellites leave behind appeared first on Astronomy Magazine.",
-      "pubDate": "Thu, 19 Nov 2026 20:56:19 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001182e0638be176",
-      "title": "No more asteroid landing: Engine trouble forces Japan's Hayabusa2 probe to change plans",
-      "link": "https://www.space.com/space-exploration/asteroid-comet-missions/no-more-asteroid-landing-engine-trouble-forces-japans-hayabusa2-probe-to-change-plans",
-      "desc": "Japan's space agency has decided to switch destinations and objectives for the final act of its Hayabusa2 asteroid mission, due to problems with the spacecraft's ion thrusters.",
-      "pubDate": "Thu, 19 Nov 2026 20:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00041b8bfc2b7fec",
-      "title": "Challenge: Public Input on Life and the World in 2075",
-      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/challenge-public-input-on-life-and-the-world-in-2075",
-      "desc": "NASA’s Transformational Tools and Technologies (TTT) is gathering public perspectives on life today and how the world may change by 2075. This challenge asks for conceptual ideas about life in 2075 across four challenge topics. Ideas should explore how future aviation or aerospace systems could: Ide",
-      "pubDate": "Thu, 19 Nov 2026 19:34:20 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     }
