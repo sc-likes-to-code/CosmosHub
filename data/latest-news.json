@@ -1,8 +1,64 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T03:31:14.866Z",
+  "generatedAt": "2026-12-01T06:00:00.418Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000b76ae758d2b7c",
+      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
+      "desc": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+      "pubDate": "Tue, 01 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00034d7025c08e20",
+      "title": "Nor’easter Churns Atlantic Waters",
+      "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
+      "desc": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+      "pubDate": "Tue, 01 Dec 2026 05:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0017c440b6c99d92",
+      "title": "Enceladus' Icy Plumes Reveal Secrets Beneath Its Surface",
+      "link": "https://www.universetoday.com/articles/enceladus-icy-plumes-reveal-secrets-beneath-its-surface",
+      "desc": "The plumes of Saturn’s moon, Enceladus, are one of the most incredible spectacles in our solar system, as they have been observed shooting massive amounts of water, water ice, and other substances from Enceladus’ subsurface ocean. Discovered and studied by NASA’s now-retired Cassini spacecraft, Ence",
+      "pubDate": "Tue, 01 Dec 2026 04:11:36 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000c3dbb2951ef34",
       "title": "Falcon 9 to launch Canadian radar satellite",
@@ -580,25 +636,6 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00167a5af3103ac9",
-      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster",
-      "desc": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
-      "pubDate": "Mon, 30 Nov 2026 05:05:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }
@@ -9225,42 +9262,6 @@
         "tags": [
           "NASA",
           "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0004dff331c189ef",
-      "title": "Two massive stars may be secretly feeding the Milky Way’s supermassive black hole",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261119194605.htm",
-      "desc": "Astronomers have traced mysterious gas clouds near the Milky Way's central supermassive black hole to a massive pair of stars whose colliding winds appear to create dense clumps of material. These clouds may eventually feed the black hole, revealing a surprising connection between stellar activity a",
-      "pubDate": "Fri, 20 Nov 2026 00:41:16 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001a073014556677",
-      "title": "Hear stars being born in Chandra’s new sonifications",
-      "link": "https://www.astronomy.com/science/hear-stars-being-born-in-chandras-new-sonifications",
-      "desc": "Every image of the cosmos is a translation of data. The X-rays collected by NASA’s Chandra X-ray Observatory and the infrared light gathered by the James Webb Space Telescope (JWST) are invisible to our eyes, so astronomers assign them colors we can see. Even optical observations, from Hubble to bac",
-      "pubDate": "Thu, 19 Nov 2026 18:59:22 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
           "Science"
         ]
       }

@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-01T03:31:06.088Z",
-  "lastRunId": "run-1796095863564-dlpm23",
+  "lastUpdated": "2026-12-01T05:59:52.974Z",
+  "lastRunId": "run-1796104791010-hx93e2",
   "stats": {
-    "totalStories": 2132,
-    "lastRunAdded": 24
+    "totalStories": 2136,
+    "lastRunAdded": 4
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"429419ccf34f135b2b0efda35fd0fbcd\"",
-    "https://www.universetoday.com/feed": "W/\"6b0e33d2-7796\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"429419ccf34f135b2b0efda35fd0fbcd\"",
-    "http://arxiv.org/rss/astro-ph": "703638948439fb573d006aa14ffbf2d29350bb05c6e5f31caa912af0888493f2",
-    "https://spacenews.com/feed/": "W/\"febc55846f4c585a0e5e6044b1e89a41\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"d91faffd4f705e5021c17b34b6e36784\"",
+    "https://www.universetoday.com/feed": "W/\"6b0e5e1e-781c\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"a931d8ad6fe6a4aed4dae6d61081a8a8\"",
+    "http://arxiv.org/rss/astro-ph": "0325988b63ce704fb331cd6d8372ad4234ce7844fd73d9a9478884ad281101d1",
+    "https://spacenews.com/feed/": "W/\"c171e76505da344dae56cab5d99caaa4\"",
     "https://www.astronomy.com/feed/": "W/\"8a095af684d2e34df0c0c24d1093f4f6\"",
     "https://spacepolicyonline.com/feed/": "\"1899d7267ae67327dbd270e81985c71c\""
   },
@@ -25599,6 +25599,54 @@
       "archivedDate": "2026-12-01",
       "collection": "morning",
       "archivedAt": "2026-12-01T03:31:06.088Z"
+    },
+    "000b76ae758d2b7c": {
+      "id": "000b76ae758d2b7c",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
+      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Tue, 01 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-01",
+      "collection": "evening",
+      "archivedAt": "2026-12-01T05:59:52.974Z"
+    },
+    "00034d7025c08e20": {
+      "id": "00034d7025c08e20",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
+      "title": "Nor’easter Churns Atlantic Waters",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Tue, 01 Dec 2026 05:00:00 +0000",
+      "archivedDate": "2026-12-01",
+      "collection": "evening",
+      "archivedAt": "2026-12-01T05:59:52.974Z"
+    },
+    "0017c440b6c99d92": {
+      "id": "0017c440b6c99d92",
+      "canonicalUrl": "https://www.universetoday.com/articles/enceladus-icy-plumes-reveal-secrets-beneath-its-surface",
+      "title": "Enceladus' Icy Plumes Reveal Secrets Beneath Its Surface",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 01 Dec 2026 04:11:36 +0000",
+      "archivedDate": "2026-12-01",
+      "collection": "evening",
+      "archivedAt": "2026-12-01T05:59:52.974Z"
+    },
+    "001588bf5f4cab0e": {
+      "id": "001588bf5f4cab0e",
+      "canonicalUrl": "https://phys.org/news/2026-11-robots-astronauts-space-centers.html",
+      "title": "Robots, not astronauts, will have to fix space data centers",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Fri, 27 Nov 2026 13:00:04 EST",
+      "archivedDate": "2026-12-01",
+      "collection": "evening",
+      "archivedAt": "2026-12-01T05:59:52.974Z"
     }
   }
 }
