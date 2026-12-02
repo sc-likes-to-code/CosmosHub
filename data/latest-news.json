@@ -1,8 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T21:51:13.313Z",
+  "generatedAt": "2026-12-02T03:31:16.272Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000ffe2919d4d204",
+      "title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
+      "link": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot",
+      "desc": "The name's Raker. Moonraker.",
+      "pubDate": "Tue, 01 Dec 2026 22:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "0015bec8500da273",
       "title": "Organization Release: Exploring the Hidden Universe",
@@ -225,6 +243,25 @@
       }
     },
     {
+      "id": "000c7a3e7eadb256",
+      "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
+      "link": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
+      "desc": "On Oct. 20, U.S. company Varda Space Industries launched a small capsule into space with a special kind of cargo: a new drug to treat cancer.",
+      "pubDate": "Tue, 01 Dec 2026 21:00:03 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "0011a1d3b2ce3959",
       "title": "Galaxies collide in a heart-shaped meet cute | Space photo of the day for Dec. 1, 2026",
       "link": "https://www.space.com/astronomy/galaxies/galaxies-collide-in-a-heart-shaped-meet-cute-space-photo-of-the-day-for-dec-1-2026",
@@ -239,6 +276,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "0017bd9276256102",
+      "title": "Chandra uncovers dust-shrouded details in a high-mass X-ray binary",
+      "link": "https://phys.org/news/2026-12-chandra-uncovers-shrouded-high-mass.html",
+      "desc": "We can thank visible light for showing us the beauty of distant nebulae and other objects. But astronomers are more concerned with what they call diagnostic light. This is light across the electromagnetic spectrum that reveals the physics of objects that are not encoded in visible light. X-rays are ",
+      "pubDate": "Tue, 01 Dec 2026 19:40:07 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -261,6 +317,25 @@
       }
     },
     {
+      "id": "000002b49bf969f3",
+      "title": "When sunspots collide: Simulation captures massive solar explosions",
+      "link": "https://phys.org/news/2026-12-sunspots-collide-simulation-captures-massive.html",
+      "desc": "Colliding sunspots create vast amounts of energy that can fuel some of the strongest explosions produced by the sun, according to a comprehensive new simulation of a series of solar flares that includes an incredibly powerful X-class flare.",
+      "pubDate": "Tue, 01 Dec 2026 19:00:08 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "0010679ea83f4d80",
       "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
@@ -275,6 +350,44 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "00091e9634551b81",
+      "title": "Star cluster ages help reconstruct when one star engulfed its companion",
+      "link": "https://phys.org/news/2026-12-star-cluster-ages-reconstruct-engulfed.html",
+      "desc": "Most stars in the universe are not born alone but exist in pairs called binaries. Binary stars orbit each other, sometimes across great distances. Common envelope evolution is one of the most important, but least understood, phases in the lives of binary stars. Because the common envelope phase last",
+      "pubDate": "Tue, 01 Dec 2026 18:20:09 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "00012f9a8219eaeb",
+      "title": "Simulated skies and real telescope data help AI pick out distant quasars",
+      "link": "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html",
+      "desc": "In many astronomical images, stars, distant galaxies and quasars (bright cores of galaxies) appear as points of light that are hard to tell apart by appearance alone. To identify them, researchers analyze how the radiation they receive is distributed across different wavelengths. This work requires ",
+      "pubDate": "Tue, 01 Dec 2026 18:00:02 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9132,120 +9245,6 @@
       "title": "Rapid polarization position angle variations in FRB 20240114A point to a magnetospheric origin",
       "link": "https://arxiv.org/abs/2604.28012",
       "desc": "arXiv:2604.28012v2 Announce Type: replace \nAbstract: Fast radio bursts (FRBs), thought to originate from magnetars, exhibit diverse polarization properties that constrain their emission physics and local magneto-ionic environments. The polarization position angle (PPA) is particularly sensitive to m",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0015733d3d2426d6",
-      "title": "Rediscussion of eclipsing binaries. Paper 33. The A-type system CW Canis Majoris in the PLATO southern field",
-      "link": "https://arxiv.org/abs/2611.25217",
-      "desc": "arXiv:2611.25217v1 Announce Type: new \nAbstract: CW CMa is a detached eclipsing binary containing two A0 V stars in a circular orbit of period 2.12 d. We analyse the light-curves of this system from the Transiting Exoplanet Survey Satellite (TESS) together with published radial velocity measurements",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00052969b022dbab",
-      "title": "Reproducing the stellar-mass dependence of the giant planet occurrence rate with pebble accretion models",
-      "link": "https://arxiv.org/abs/2603.03014",
-      "desc": "arXiv:2603.03014v2 Announce Type: replace \nAbstract: The stellar mass dependence of the unbiased giant planet occurrence rate may be the best statistical tool to constrain the formation of such planets. This rate rises and falls as a function of stellar mass, peaking around stars of $\\sim 1.7{-}2 \\M",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000fa0435ee996cc",
-      "title": "Revealing galaxy assembly bias with luminosity-weighted marked correlations",
-      "link": "https://arxiv.org/abs/2611.25093",
-      "desc": "arXiv:2611.25093v1 Announce Type: new \nAbstract: We investigate whether luminosity-weighted marked correlation functions can reveal secondary halo information beyond that encoded by halo mass alone, as expected in scenarios of galaxy assembly bias. We propose a controlled null test in which galaxy l",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0007cc7201d94677",
-      "title": "Science Prospects for the Southern Wide-field Gamma-ray Observatory: SWGO",
-      "link": "https://arxiv.org/abs/2506.01786",
-      "desc": "arXiv:2506.01786v4 Announce Type: replace \nAbstract: Ground-based gamma-ray astronomy is now well established as a key observational approach to address critical topics at the frontiers of astroparticle physics and high-energy astrophysics. Whilst the field of TeV astronomy was once dominated by arr",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00095b22b783e46a",
-      "title": "Sherlock 'Chrones: The Curious Case of NGC 6791 and Asteroseismic Targets Therein Reveals Mixing Length Dependence on Evolutionary Stage",
-      "link": "https://arxiv.org/abs/2611.25306",
-      "desc": "arXiv:2611.25306v1 Announce Type: new \nAbstract: As single-aged populations containing stars spanning a range of masses but otherwise with similar properties, star clusters provide valuable testbeds for stellar evolution theory. The old, metal-rich, open cluster NGC 6791 is well studied, but the ava",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000896add0f96b3d",
-      "title": "Simulation-based inference for gravitational-wave cosmology: parameter reconstruction of a first-order electroweak phase transition",
-      "link": "https://arxiv.org/abs/2611.25036",
-      "desc": "arXiv:2611.25036v1 Announce Type: new \nAbstract: The detection of a stochastic gravitational-wave background (SGWB) from a cosmological first- order phase transition would be unambiguous evidence for physics beyond the Standard Model, with a strong electroweak phase transition (EWPT) at LISA as a pr",
       "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {

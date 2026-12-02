@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-01T21:51:04.771Z",
-  "lastRunId": "run-1796161862851-siyw4n",
+  "lastUpdated": "2026-12-02T03:31:08.679Z",
+  "lastRunId": "run-1796182266936-7vcgpn",
   "stats": {
-    "totalStories": 2170,
-    "lastRunAdded": 19
+    "totalStories": 2176,
+    "lastRunAdded": 6
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"84f0419ab1f1d5159296da4d2e2a3fd8\"",
-    "https://www.universetoday.com/feed": "W/\"6b0f3f26-79ce\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"876157fa0195d962c68bcc035a2096e8\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"41be866428e09ce46fe0c92f25b6a528\"",
+    "https://www.universetoday.com/feed": "W/\"6b0f8568-79ce\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"41be866428e09ce46fe0c92f25b6a528\"",
     "http://arxiv.org/rss/astro-ph": "0325988b63ce704fb331cd6d8372ad4234ce7844fd73d9a9478884ad281101d1",
-    "https://spacenews.com/feed/": "W/\"6469ccf5a52422c1103871524918a847\"",
+    "https://spacenews.com/feed/": "W/\"6ff835455a9131ee87639c1fe3564138\"",
     "https://www.astronomy.com/feed/": "W/\"4ba24f57ac6c7fa646ac42f9c0c74e37\"",
     "https://spacepolicyonline.com/feed/": "\"1899d7267ae67327dbd270e81985c71c\""
   },
@@ -26055,6 +26055,78 @@
       "archivedDate": "2026-12-02",
       "collection": "morning",
       "archivedAt": "2026-12-01T21:51:04.771Z"
+    },
+    "000ffe2919d4d204": {
+      "id": "000ffe2919d4d204",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot",
+      "title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Tue, 01 Dec 2026 22:00:00 +0000",
+      "archivedDate": "2026-12-02",
+      "collection": "morning",
+      "archivedAt": "2026-12-02T03:31:08.679Z"
+    },
+    "000c7a3e7eadb256": {
+      "id": "000c7a3e7eadb256",
+      "canonicalUrl": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
+      "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Tue, 01 Dec 2026 21:00:03 EST",
+      "archivedDate": "2026-12-02",
+      "collection": "morning",
+      "archivedAt": "2026-12-02T03:31:08.679Z"
+    },
+    "0017bd9276256102": {
+      "id": "0017bd9276256102",
+      "canonicalUrl": "https://phys.org/news/2026-12-chandra-uncovers-shrouded-high-mass.html",
+      "title": "Chandra uncovers dust-shrouded details in a high-mass X-ray binary",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Tue, 01 Dec 2026 19:40:07 EST",
+      "archivedDate": "2026-12-02",
+      "collection": "morning",
+      "archivedAt": "2026-12-02T03:31:08.679Z"
+    },
+    "000002b49bf969f3": {
+      "id": "000002b49bf969f3",
+      "canonicalUrl": "https://phys.org/news/2026-12-sunspots-collide-simulation-captures-massive.html",
+      "title": "When sunspots collide: Simulation captures massive solar explosions",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Tue, 01 Dec 2026 19:00:08 EST",
+      "archivedDate": "2026-12-02",
+      "collection": "morning",
+      "archivedAt": "2026-12-02T03:31:08.679Z"
+    },
+    "00091e9634551b81": {
+      "id": "00091e9634551b81",
+      "canonicalUrl": "https://phys.org/news/2026-12-star-cluster-ages-reconstruct-engulfed.html",
+      "title": "Star cluster ages help reconstruct when one star engulfed its companion",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 01 Dec 2026 18:20:09 EST",
+      "archivedDate": "2026-12-02",
+      "collection": "morning",
+      "archivedAt": "2026-12-02T03:31:08.679Z"
+    },
+    "00012f9a8219eaeb": {
+      "id": "00012f9a8219eaeb",
+      "canonicalUrl": "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html",
+      "title": "Simulated skies and real telescope data help AI pick out distant quasars",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 01 Dec 2026 18:00:02 EST",
+      "archivedDate": "2026-12-02",
+      "collection": "morning",
+      "archivedAt": "2026-12-02T03:31:08.679Z"
     }
   }
 }
