@@ -1,8 +1,192 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T03:31:16.272Z",
+  "generatedAt": "2026-12-02T13:12:42.014Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0003db63fd4bdc86",
+      "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
+      "link": "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission",
+      "desc": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter.",
+      "pubDate": "Wed, 02 Dec 2026 13:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0016b49d621d566c",
+      "title": "China just tested a mysterious satellite-smashing weapon in Earth orbit: report",
+      "link": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
+      "desc": "China tried out a new space weapon high above Earth in in October, according to Reuters. Details about the weapon and the test are scarce at the moment.",
+      "pubDate": "Wed, 02 Dec 2026 11:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00131f87b38cf030",
+      "title": "The Sky Today on Wednesday, December 2: Vesta stands still",
+      "link": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-2-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 1: Pallas reaches a stationary point It’s now asteroid 4 Vesta’s turn to reach a stationary point at 11 A.M. EST as it, too, swims through the domain of Cetus the Whale. Visible in the evening sky, Vesta sits more ",
+      "pubDate": "Wed, 02 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00181880a45f7297",
+      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
+      "desc": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation ",
+      "pubDate": "Wed, 02 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001b4171d22dc7e6",
+      "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+      "link": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+      "desc": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+      "pubDate": "Wed, 02 Dec 2026 05:05:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001ee23981c24601",
+      "title": "Shades of Autumn and Winter in Japan",
+      "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan",
+      "desc": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+      "pubDate": "Wed, 02 Dec 2026 05:01:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0012d04963c94a62",
+      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+      "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit",
+      "desc": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […]\nThe post Tyvak International Completes LIDE Mission Following Succes",
+      "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "00161c6933f0202f",
+      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+      "desc": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photography create the extraordinary illusion o",
+      "pubDate": "Wed, 02 Dec 2026 07:58:22 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001467ecf042eb59",
+      "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+      "desc": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rare opportunity to test and calibrate all nine of the spacecra",
+      "pubDate": "Wed, 02 Dec 2026 07:40:02 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0009502449a51d3d",
+      "title": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope",
+      "link": "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html",
+      "desc": "Europe's retired space telescope Gaia is finally getting its due with the long-awaited release of a Milky Way map beyond compare, revealing billions of stars, thousands of potential new worlds and dozens of lightless black holes.",
+      "pubDate": "Wed, 02 Dec 2026 05:19:40 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
     {
       "id": "000ffe2919d4d204",
       "title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
@@ -201,6 +385,24 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "0016890fe8f7cda9",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "desc": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potat",
+      "pubDate": "Tue, 01 Dec 2026 22:25:23 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
         ]
       }
     },
@@ -628,25 +830,6 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000b76ae758d2b7c",
-      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
-      "desc": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
-      "pubDate": "Tue, 01 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }
@@ -9055,196 +9238,6 @@
       "title": "Improving On-board Shape Models Using Sun Sensors and Implicit Representations",
       "link": "https://arxiv.org/abs/2611.24976",
       "desc": "arXiv:2611.24976v1 Announce Type: new \nAbstract: We propose an original, end-to-end approach to generate and refine the onboard 3D shape model of irregular small bodies, such as asteroids, using only low-cost Sun sensor eclipse data and coarse a priori knowledge, tailored for resource-constrained mi",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001b983be94e4cf8",
-      "title": "Influence of variable IMF on the dynamical black hole mass estimates in massive ETGs",
-      "link": "https://arxiv.org/abs/2611.25035",
-      "desc": "arXiv:2611.25035v1 Announce Type: new \nAbstract: Several studies have shown that the stellar initial mass function (IMF) in massive early-type galaxies (ETGs) is not universal. Recent results from stellar population synthesis models, based on integral-field unit (IFU) observations, indicate that the",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0005f22485ac5e97",
-      "title": "Intra-day variability of the gamma-ray/optical emission of 3C 454.3: the complexity beyond the long-term correlation",
-      "link": "https://arxiv.org/abs/2611.25125",
-      "desc": "arXiv:2611.25125v1 Announce Type: new \nAbstract: Simultaneous $\\gamma$-ray/optical observations probe particle acceleration and radiative processes in blazar jets. The blazar 3C 454.3 shows a significant long-term correlation between these bands, often interpreted as support for the canonical one-zo",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0017e2250f6ae6e4",
-      "title": "Kinetic Tomography with Diffuse Interstellar Bands in APOGEE DR17",
-      "link": "https://arxiv.org/abs/2611.25084",
-      "desc": "arXiv:2611.25084v1 Announce Type: new \nAbstract: Context: Mapping gas flows in the interstellar medium is key to understanding the formation of structure in our Milky Way. Methods that simultaneously reconstruct clouds' distances and line-of-sight velocities are called kinetic tomography (KT). Diffu",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000b67042ef4d751",
-      "title": "Lunar laser ranging analyses of NGLR-1 data with PEP and prospects for MPAc: towards one millimeter range precision",
-      "link": "https://arxiv.org/abs/2611.23393",
-      "desc": "arXiv:2611.23393v1 Announce Type: cross \nAbstract: Since 1969, Lunar Laser Ranging (LLR) has provided critical data for investigating Earth-Moon dynamics, lunar internal structure, and tests of General Relativity (GR). However, the measurement precision of historical arrays (such as those from Apoll",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0007220eeac62ef0",
-      "title": "Multiphase Gas in High-$z$ Cosmic Sheets",
-      "link": "https://arxiv.org/abs/2611.25220",
-      "desc": "arXiv:2611.25220v1 Announce Type: new \nAbstract: We present high-resolution cosmological simulations of individual cosmic sheets ($z=3-6$) using the moving-mesh code AREPO to study cold gas ($T\\approx10^4\\rm ~K$) in the diffuse cosmic web. We find cosmic sheet gas forms a fragmented morphology, evid",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000b0aa0ae244988",
-      "title": "Off-Nuclear AGN Signatures in MaNGA: Spatially resolved selection using MEGACUBES",
-      "link": "https://arxiv.org/abs/2611.25085",
-      "desc": "arXiv:2611.25085v1 Announce Type: new \nAbstract: We present a spatially resolved search for off-nuclear active galactic nucleus (AGN) candidates in the MaNGA survey. Using megacubes, we analyze over 10,000 galaxies, separating AGN activity from diffuse ionized gas with refined equivalent-width and s",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00130301557ffbef",
-      "title": "On the High Eccentricity Orbit of 51 Eri b and Constraints on Interactions with a Second Companion",
-      "link": "https://arxiv.org/abs/2611.25120",
-      "desc": "arXiv:2611.25120v1 Announce Type: new \nAbstract: The eccentricity of an exoplanet's orbit is a key observational quantity that can be used to infer its dynamical past and predict its future orbital evolution. Planets are expected to emerge from their protoplanetary cradles with roughly circular ecce",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001aaa7c63d41e9e",
-      "title": "Prospects for multi-messenger discovery of the gravitational-wave background anisotropies via cross-correlation with galaxies",
-      "link": "https://arxiv.org/abs/2605.11193",
-      "desc": "arXiv:2605.11193v2 Announce Type: replace \nAbstract: We present new empirically grounded forecasts for the observability of stochastic gravitational-wave background anisotropies assuming a population of stellar-mass compact binary coalescences as its source. We quantified the discovery potential usi",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00119b43f9bd7efc",
-      "title": "Ram Pressure Is Unable to Strip All Phases of the Interstellar Medium out of Spirals Falling into Galaxy Clusters",
-      "link": "https://arxiv.org/abs/2611.25049",
-      "desc": "arXiv:2611.25049v1 Announce Type: new \nAbstract: Following the expansion of the Universe, spiral galaxies may fall at large speeds into galaxy clusters. Their interaction with the intracluster medium (ICM) may remove part of their gas and reduce their capacity for making new stars, as envisaged by G",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000c5a19d0a8a25b",
-      "title": "Rapid polarization position angle variations in FRB 20240114A point to a magnetospheric origin",
-      "link": "https://arxiv.org/abs/2604.28012",
-      "desc": "arXiv:2604.28012v2 Announce Type: replace \nAbstract: Fast radio bursts (FRBs), thought to originate from magnetars, exhibit diverse polarization properties that constrain their emission physics and local magneto-ionic environments. The polarization position angle (PPA) is particularly sensitive to m",
       "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
