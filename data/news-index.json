@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-02T13:12:35.509Z",
-  "lastRunId": "run-1796217153251-0zvp1z",
+  "lastUpdated": "2026-12-02T15:31:08.909Z",
+  "lastRunId": "run-1796225466110-vprt3o",
   "stats": {
-    "totalStories": 2187,
-    "lastRunAdded": 11
+    "totalStories": 2190,
+    "lastRunAdded": 3
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"d980a39461353d764dba679b458db48c\"",
-    "https://www.universetoday.com/feed": "W/\"6b10120f-79ce\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"d980a39461353d764dba679b458db48c\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"8ecdd3bc7f3e7bf9dead5c9a6b7c920f\"",
+    "https://www.universetoday.com/feed": "W/\"6b102e30-79ce\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"90ed91d6e3adec2d3b9be5cc02ba439b\"",
     "http://arxiv.org/rss/astro-ph": "6b18a8ff20718261c4062f57c2b336992175d52993c69a44e4681dcb4149bdb3",
-    "https://spacenews.com/feed/": "W/\"9c10268d07108bf10aef1e8f89ec0d74\"",
-    "https://www.astronomy.com/feed/": "W/\"626e0ede19876e2a04655875e7daed24\"",
+    "https://spacenews.com/feed/": "W/\"6d870d95665762ab57deb3d14409f009\"",
+    "https://www.astronomy.com/feed/": "W/\"8d0a03c9a8d7fe74f23af5209e90913c\"",
     "https://spacepolicyonline.com/feed/": "\"1899d7267ae67327dbd270e81985c71c\""
   },
   "articles": {
@@ -26259,6 +26259,42 @@
       "archivedDate": "2026-12-02",
       "collection": "evening",
       "archivedAt": "2026-12-02T13:12:35.509Z"
+    },
+    "0004b5f9a34d40bd": {
+      "id": "0004b5f9a34d40bd",
+      "canonicalUrl": "https://www.space.com/space-exploration/kids-find-alien-earths-through-art-space-photo-of-the-day-for-dec-2-2026",
+      "title": "Kids find alien Earths through art | Space photo of the day for Dec. 2, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000",
+      "archivedDate": "2026-12-02",
+      "collection": "evening",
+      "archivedAt": "2026-12-02T15:31:08.909Z"
+    },
+    "0003e63a99a2ffa4": {
+      "id": "0003e63a99a2ffa4",
+      "canonicalUrl": "https://spacenews.com/basalt-space-why-were-here",
+      "title": "Basalt Space: Why we’re here.",
+      "source": "SpaceNews",
+      "sourceKey": "spacenews",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-02",
+      "collection": "evening",
+      "archivedAt": "2026-12-02T15:31:08.909Z"
+    },
+    "000e998e9bdb540b": {
+      "id": "000e998e9bdb540b",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-2-1971-mars-3-lands-on-the-moon",
+      "title": "Dec. 2, 1971: Mars 3 lands on the Red Planet",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-02",
+      "collection": "evening",
+      "archivedAt": "2026-12-02T15:31:08.909Z"
     }
   }
 }

@@ -1,8 +1,81 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T13:12:42.014Z",
+  "generatedAt": "2026-12-02T15:31:19.160Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Wed, 02 Dec 2026 15:13:41 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0004b5f9a34d40bd",
+      "title": "Kids find alien Earths through art | Space photo of the day for Dec. 2, 2026",
+      "link": "https://www.space.com/space-exploration/kids-find-alien-earths-through-art-space-photo-of-the-day-for-dec-2-2026",
+      "desc": "Using the power of art, kids used their creativity to imagine other worlds out in the cosmos.",
+      "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0003e63a99a2ffa4",
+      "title": "Basalt Space: Why we’re here.",
+      "link": "https://spacenews.com/basalt-space-why-were-here",
+      "desc": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […]\nThe post Basalt Space: Why we’re here. appeared first on SpaceNews.",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "000e998e9bdb540b",
+      "title": "Dec. 2, 1971: Mars 3 lands on the Red Planet",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-2-1971-mars-3-lands-on-the-moon",
+      "desc": "In May 1971, the Soviet Union launched twin missions to Mars: Mars 2 and 3. Both spacecraft made it to the Red Planet, arriving a little less than a week apart. But the Mars 2 lander crashed into the martian surface on Nov. 27 when its parachute failed to deploy. Mars 3’s lander separated from itsCo",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0003db63fd4bdc86",
       "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
@@ -739,24 +812,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Tue, 01 Dec 2026 08:11:32 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     },
@@ -9181,63 +9236,6 @@
       "title": "Gravitational Waves from Superconducting Cosmic Strings",
       "link": "https://arxiv.org/abs/2607.25317",
       "desc": "arXiv:2607.25317v2 Announce Type: replace \nAbstract: We study the evolution of superconducting cosmic-string networks in a $U(1)_{\\rm local}\\times U(1)_{\\rm global}$ field-theoretic model using three-dimensional lattice field simulations in an expanding universe. The scalar field charged under $U(1)",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0013270cf5e96720",
-      "title": "GRMHD accretion beyond the black hole paradigm: Light from within the shadow",
-      "link": "https://arxiv.org/abs/2604.15430",
-      "desc": "arXiv:2604.15430v2 Announce Type: replace \nAbstract: We present the first three-dimensional general relativistic magnetohydrodynamic simulation of sustained accretion onto a horizonless singularity in which matter reaches the central object rather than being accumulated outside of it or expelled in ",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00016cbb5c7364ee",
-      "title": "Hybrid Simulations of Proton Acceleration at Oblique High-$\\beta$ Shocks",
-      "link": "https://arxiv.org/abs/2607.08835",
-      "desc": "arXiv:2607.08835v2 Announce Type: replace \nAbstract: Collisionless shocks in the intracluster and intergalactic medium (ICM/IGM) are expected to energize both electrons and ions. While electron acceleration is revealed by prominent radio emission, $\\gamma$-ray emission from hadronic interactions rem",
-      "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00149224f11a63b9",
-      "title": "Improving On-board Shape Models Using Sun Sensors and Implicit Representations",
-      "link": "https://arxiv.org/abs/2611.24976",
-      "desc": "arXiv:2611.24976v1 Announce Type: new \nAbstract: We propose an original, end-to-end approach to generate and refine the onboard 3D shape model of irregular small bodies, such as asteroids, using only low-cost Sun sensor eclipse data and coarse a priori knowledge, tailored for resource-constrained mi",
       "pubDate": "Fri, 20 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
