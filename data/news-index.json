@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-03T15:31:09.000Z",
-  "lastRunId": "run-1796311867174-08w0zv",
+  "lastUpdated": "2026-12-03T17:25:38.983Z",
+  "lastRunId": "run-1796318736181-k0rtnn",
   "stats": {
-    "totalStories": 2228,
-    "lastRunAdded": 13
+    "totalStories": 2233,
+    "lastRunAdded": 5
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"f62eee9183c8a32ce27537cc675b380a\"",
-    "https://www.universetoday.com/feed": "W/\"6b117fbb-7a3f\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"68d8dc8e24216404a0cacb7dcd68be60\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"71bbe1ff57cd547ed06594ab3def518e\"",
+    "https://www.universetoday.com/feed": "W/\"6b119beb-7a3f\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"4dcac4123171c970f0f87b8ea31c069d\"",
     "http://arxiv.org/rss/astro-ph": "6b18a8ff20718261c4062f57c2b336992175d52993c69a44e4681dcb4149bdb3",
-    "https://spacenews.com/feed/": "W/\"9e8b78ddeccaaa831e2d7993555ca2b8\"",
+    "https://spacenews.com/feed/": "W/\"a2c8c315dbade4a0476e9964afdc8331\"",
     "https://www.astronomy.com/feed/": "W/\"bac678d47f7060679da7e0fd9a79addb\"",
     "https://spacepolicyonline.com/feed/": "\"171248bacce820ad00fb07b17ebff22c\""
   },
@@ -26751,6 +26751,66 @@
       "archivedDate": "2026-12-03",
       "collection": "evening",
       "archivedAt": "2026-12-03T15:31:09.000Z"
+    },
+    "001ecb249adddd5e": {
+      "id": "001ecb249adddd5e",
+      "canonicalUrl": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz",
+      "title": "I Am Artemis: Patricia Ortiz",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "archivedDate": "2026-12-03",
+      "collection": "evening",
+      "archivedAt": "2026-12-03T17:25:38.983Z"
+    },
+    "0006970c062c1bf6": {
+      "id": "0006970c062c1bf6",
+      "canonicalUrl": "https://www.space.com/stargazing/winter-stars-seem-brighter-but-not-for-the-reason-you-might-think",
+      "title": "Winter stars seem brighter — but not for the reason you might think",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "archivedDate": "2026-12-03",
+      "collection": "evening",
+      "archivedAt": "2026-12-03T17:25:38.983Z"
+    },
+    "000f4f6f728ac8fc": {
+      "id": "000f4f6f728ac8fc",
+      "canonicalUrl": "https://www.space.com/entertainment/space-games/watch-the-pc-gaming-show-most-wanted-tonight-for-space-and-sci-fi-game-announcements-trailers-and-more",
+      "title": "Watch the 'PC Gaming Show: Most Wanted' tonight for space and sci-fi game announcements, trailers, & more",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 03 Dec 2026 16:51:43 +0000",
+      "archivedDate": "2026-12-03",
+      "collection": "evening",
+      "archivedAt": "2026-12-03T17:25:38.983Z"
+    },
+    "0006081d45b68e4a": {
+      "id": "0006081d45b68e4a",
+      "canonicalUrl": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027",
+      "title": "The threats to space and the space industry in 2027",
+      "source": "SpaceNews",
+      "sourceKey": "spacenews",
+      "category": "Space Industry & Policy",
+      "pubDate": "Thu, 03 Dec 2026 16:44:38 +0000",
+      "archivedDate": "2026-12-03",
+      "collection": "evening",
+      "archivedAt": "2026-12-03T17:25:38.983Z"
+    },
+    "001fd8d82f34bcaf": {
+      "id": "001fd8d82f34bcaf",
+      "canonicalUrl": "https://www.nasa.gov/image-article/astronaut-installs-irosa",
+      "title": "Astronaut Installs IROSA",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 03 Dec 2026 15:40:36 +0000",
+      "archivedDate": "2026-12-03",
+      "collection": "evening",
+      "archivedAt": "2026-12-03T17:25:38.983Z"
     }
   }
 }
