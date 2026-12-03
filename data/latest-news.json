@@ -1,8 +1,209 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T03:31:13.790Z",
+  "generatedAt": "2026-12-03T15:31:16.886Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000cf74b8512d152",
+      "title": "Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026",
+      "link": "https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026",
+      "desc": "Hanging in the balance between Earth and the final frontier, astronauts watch the complicated dance of a spacecraft arriving at the International Space Station.",
+      "pubDate": "Thu, 03 Dec 2026 15:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Thu, 03 Dec 2026 14:45:29 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0015ee17449c92ac",
+      "title": "Dec. 3, 1973: Pioneer 10’s jovian flyby",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-3-1973-pioneer-10s-jovian-flyby",
+      "desc": "When its Atlas Centaur rocket rose from Cape Canaveral’s Launch Complex 36A at 8:49 P.M. EST on March 2, 1972, Pioneer 10 started knocking down records right off the bat. It became the fastest human-made object to leave our planet, barreling away from Earth at 32,000 mph (51,500 km/h) and passing th",
+      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001cff399fe41d20",
+      "title": "A Dim, Long-Lasting Supernova That Defies Expectations",
+      "link": "https://www.universetoday.com/articles/a-dim-long-lasting-supernova-that-defies-expectations",
+      "desc": "When white dwarfs explode, they're called Type Ia supernovae. Astronomers use them as standard candles in the cosmic distance ladder because they know they're all the same brightness. But they've found one extraordinarily dim, long-lasting one. Is it time to rethink their utility as standard candles",
+      "pubDate": "Thu, 03 Dec 2026 13:52:45 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00046a6d29a3c7be",
+      "title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
+      "link": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement",
+      "desc": "\"This is a very clear statement that they don't want to play anymore.\"",
+      "pubDate": "Thu, 03 Dec 2026 13:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000e8254c150f16b",
+      "title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
+      "desc": "Europa Clipper will fly by Earth on Thursday (Dec. 3) and test out its instruments ahead of its historic arrival at Jupiter’s moon.",
+      "pubDate": "Thu, 03 Dec 2026 11:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001e414b7ba8d045",
+      "title": "Eye of the croc",
+      "link": "https://www.astronomy.com/picture-of-the-day/photo/eye-of-the-croc",
+      "desc": "Patrick Cosgrove from Honeoye Falls, New York Messier 94 is sometimes called the Croc’s Eye Galaxy or the Cat’s Eye Galaxy. It’s a spiral galaxy about 16 million light-years away in Canes Venatici with a bright inner ring that blazes with star formation. The faint outer ring is likely two tightly wo",
+      "pubDate": "Thu, 03 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0018437e4c4b20f6",
+      "title": "The Sky Today on Thursday, December 3: Sail through the stars",
+      "link": "https://www.astronomy.com/observing/the-sky-today-thursday-december-3-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 2: Vesta stands still Look north a few hours after sunset to find the W-shaped star pattern of Cassiopeia on her head, looking more like the letter M as this circumpolar constellation swings above the North Celesti",
+      "pubDate": "Thu, 03 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001def81571ea5fa",
+      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science",
+      "desc": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends",
+      "pubDate": "Thu, 03 Dec 2026 07:56:43 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0017fd60d18d18fb",
+      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg",
+      "desc": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation ",
+      "pubDate": "Thu, 03 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000e40a21f6fd440",
+      "title": "America’s First Homestead Claim",
+      "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim",
+      "desc": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+      "pubDate": "Thu, 03 Dec 2026 05:01:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000b8b4cd953cacc",
       "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
@@ -19,6 +220,43 @@
           "Industry",
           "Policy",
           "Launches"
+        ]
+      }
+    },
+    {
+      "id": "001058ca9b37f3f8",
+      "title": "Greek astronaut shoots for the stars with first space foray",
+      "link": "https://phys.org/news/2026-12-greek-astronaut-stars-space-foray.html",
+      "desc": "When he was little, the man destined to become Greece's first astronaut would ask his parents to wake him at night so he wouldn't miss shooting stars over the family home.",
+      "pubDate": "Thu, 03 Dec 2026 06:00:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000bf8ab1131546d",
+      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+      "desc": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbita",
+      "pubDate": "Thu, 03 Dec 2026 04:34:08 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
         ]
       }
     },
@@ -280,19 +518,19 @@
       }
     },
     {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Wed, 02 Dec 2026 15:13:41 +0000",
+      "id": "0008bec08f549dca",
+      "title": "Galileo may have built a remarkable telescope that history forgot",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+      "desc": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of ",
+      "pubDate": "Wed, 02 Dec 2026 20:50:52 EST",
       "category": "Astronomy & Astrophysics",
       "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
         "tags": [
-          "Astronomy",
+          "Research",
           "Science"
         ]
       }
@@ -555,25 +793,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "00181880a45f7297",
-      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
-      "desc": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation ",
-      "pubDate": "Wed, 02 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -9016,224 +9235,6 @@
       "desc": "A biblical mystery, an ancient Egyptian inscription and a \"ring of fire\" solar eclipse 3,200 years ago hold clues to when Ramesses the Great ruled.",
       "pubDate": "Fri, 20 Nov 2026 18:00:00 +0000",
       "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0011a80428f1f68e",
-      "title": "Russia is developing a nuclear space weapon, US intelligence report finds",
-      "link": "https://www.space.com/space-exploration/satellites/russia-is-developing-a-nuclear-space-weapon-us-intelligence-report-finds",
-      "desc": "A new report by the the U.S. Defense Intelligence Agency discusses the threats posed by the nation's adversaries in space — including Russia, which is developing a nuke-carrying satellite.",
-      "pubDate": "Fri, 20 Nov 2026 17:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001a41b9fd781e42",
-      "title": "A Triple Star System 'That Shouldn't Exist,' Only 28 Light-Years from Earth",
-      "link": "https://www.universetoday.com/articles/a-triple-star-system-that-shouldnt-exist-only-28-light-years-from-earth",
-      "desc": "Astronomers have found a triple star system in our neighborhood that has defied the odds. It shouldn't really exist, according to astronomers' understanding of stellar evolution and common envelopes. Yet, there it is.",
-      "pubDate": "Fri, 20 Nov 2026 16:52:03 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001f8ed4d09d107c",
-      "title": "NASA Honor Awards Ceremony Recognizes Employees at Stennis Space Center",
-      "link": "https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis",
-      "desc": "Employees contributing to NASA’s mission at the agency’s Stennis Space Center near Bay St. Louis, Mississippi, were recognized during the center’s Honor Awards ceremony on Nov. 18.   Presenting the awards were Christine Powell, NASA Stennis center director, and Jeremy Parsons, the agency’s Artemis p",
-      "pubDate": "Fri, 20 Nov 2026 16:27:46 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001a19c26bd6852f",
-      "title": "NASA’s Curiosity Mars Rover Collects Samples",
-      "link": "https://www.nasa.gov/image-article/nasas-curiosity-mars-rover-collects-samples",
-      "desc": "This Nov. 16 collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill, located on the end of its robotic arm, drops pulverized rock samples into instruments in its belly that",
-      "pubDate": "Fri, 20 Nov 2026 15:53:24 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000ac550e4c51519",
-      "title": "After 8 years in space, a groundbreaking X-ray telescope finally opens its eyes",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261120075547.htm",
-      "desc": "After eight years and 10 billion kilometers in space, a groundbreaking X-ray telescope heading to Mercury has captured its first cosmic observations and is performing even better than scientists expected. The instrument could soon reveal Mercury's hidden chemical secrets and transform our understand",
-      "pubDate": "Fri, 20 Nov 2026 21:11:14 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000fd10461e209a8",
-      "title": "Sound Waves From Sunspots Launch Fiery Plasma Jets Across the Sun",
-      "link": "https://www.universetoday.com/articles/sound-waves-from-sunspots-launch-fiery-plasma-jets-across-the-sun",
-      "desc": "It feels like every week for the past few months we’ve been reporting on more research regarding the temperature difference between the Sun’s surface and its corona. This week is no exception, with a new paper in The Astrophysical Journal detailing the formation and tracking of around two hundred je",
-      "pubDate": "Fri, 20 Nov 2026 14:58:26 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0019015f4a8b9dd1",
-      "title": "Nov. 20, 1889: The birth of Edwin Hubble",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/nov-20-1889-the-birth-of-edwin-hubble",
-      "desc": "On Nov. 20, 1889, Edwin Hubble was born in Marshfield, Missouri. His 1923 observations of the Andromeda Galaxy and a Cepheid variable within it would vastly expand our understanding of other galaxies and the size of the universe. (See Oct. 5th, 1923: Hubble discovers galaxies beyond the Milky Way.) ",
-      "pubDate": "Fri, 20 Nov 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0018dc7addee788d",
-      "title": "Rubin brings the universe into focus",
-      "link": "https://www.astronomy.com/science/rubin-brings-the-universe-into-focus",
-      "desc": "After more than 20 years of planning, construction, and testing, astronomers have officially started the Legacy Survey of Space and Time (LSST). The survey will snap about 1,000 images per night with a 3.2-gigapixel camera — the largest digital camera in the world — attached to the 8.4-meter telesco",
-      "pubDate": "Fri, 20 Nov 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000e79d19435f733",
-      "title": "This is the First Time Astronomers Have Seen One of These Stellar Mergers",
-      "link": "https://www.universetoday.com/articles/this-is-the-first-time-astronomers-have-seen-one-of-these-stellar-mergers",
-      "desc": "Some binary stars end up sharing a common envelope of gas, as the primary star draws material away from its companion. The envelope exerts drag on the stars and they can spiral toward each other. In some cases, this creates an eruption or explosion called a luminous red nova. For the first time, ast",
-      "pubDate": "Fri, 20 Nov 2026 13:04:40 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000d578eb38c6cc0",
-      "title": "I got to tour SpaceX's Starfactory facility in Starbase, Texas, and what I saw blew my mind",
-      "link": "https://www.space.com/space-exploration/private-spaceflight/i-got-to-tour-spacexs-starfactory-facility-in-starbase-texas-and-what-i-saw-blew-my-mind",
-      "desc": "SpaceX invited media on an unprecedented behind-the-scenes tour of its Starfactory facility, where it manufactures and assembles both stages of its massive Starship rocket.",
-      "pubDate": "Fri, 20 Nov 2026 13:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0012027cc42d635c",
-      "title": "Tiny Grains of Sand Act as Cosmic Speedometers for Alien Winds",
-      "link": "https://www.universetoday.com/articles/tiny-grains-of-sand-act-as-cosmic-speedometers-for-alien-winds",
-      "desc": "We’ve managed to take high-resolution orbital images of many worlds across our solar system, and many of them with an atmosphere have one feature in common - sand dunes. Scientists have been using the size and orientation of these dunes for decades to act like a weather vane, figuring out which way ",
-      "pubDate": "Fri, 20 Nov 2026 11:57:20 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000e13522c540db3",
-      "title": "I handpicked every Star Trek Blu-ray discounted on Amazon for Black Friday 2026 that I think is worth buying right now",
-      "link": "https://www.space.com/entertainment/space-movies-shows/i-handpicked-every-star-trek-blu-ray-discounted-on-amazon-for-black-friday-2026-that-i-think-is-worth-buying-right-now",
-      "desc": "From The Original Series through The Next Generation to Starfleet Academy, beam up our favorite Black Friday 2026 Star Trek deals available at Amazon.",
-      "pubDate": "Fri, 20 Nov 2026 11:00:32 +0000",
-      "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Space.com",
         "key": "spacedotcom",
