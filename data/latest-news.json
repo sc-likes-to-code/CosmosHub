@@ -1,8 +1,209 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T03:31:21.244Z",
+  "generatedAt": "2026-12-04T15:31:17.728Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000131ef0791f148",
+      "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
+      "link": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
+      "desc": "A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.",
+      "pubDate": "Fri, 04 Dec 2026 15:23:43 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0006bf19b29f1ff7",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
+      "desc": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
+      "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Fri, 04 Dec 2026 14:10:37 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0003630550122e5d",
+      "title": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
+      "link": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027",
+      "desc": "The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.",
+      "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0019e1b5c00b0ae8",
+      "title": "Dec. 4, 1998: The Unity Module launches",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-4-1998-the-unity-module-launches",
+      "desc": "The first module of the International Space Station (ISS), the Russian-built Zarya Control Module, was launched on Nov. 20, 1998. Two weeks later, on Dec. 4, the STS-88 mission launched on Space Shuttle Endeavor with the Unity Module, the first U.S.-built piece. The 12.8-ton component would be the c",
+      "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00150d054f882eaf",
+      "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+      "desc": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.",
+      "pubDate": "Fri, 04 Dec 2026 13:41:46 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000818726b7d8c7f",
+      "title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
+      "link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
+      "desc": "The Geminid meteor shower is active from Dec. 4-20, bringing the possibility of shooting stars to the autumn night sky.",
+      "pubDate": "Fri, 04 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00171827e1364268",
+      "title": "The Sky Today on Friday, December 4: Elliptical galaxy NGC 7426",
+      "link": "https://www.astronomy.com/observing/the-sky-today-friday-december-4-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 3: Sail through the stars The waning Moon puts even faint deep-sky objects within reach on these early December evenings. Tonight, let’s look toward a distant elliptical galaxy nestled in the far southeastern corne",
+      "pubDate": "Fri, 04 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001106fe146302e4",
+      "title": "The Sky This Week from December 4 to 11: Catch Mercury and the Moon",
+      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-4-to-11-2026",
+      "desc": "Friday, December 4Last week, we viewed the Winter Hexagon, which has cleared the eastern horizon by 10 P.M. local time. This week, we’re looking within this large asterism for a smaller one: the Winter Triangle, the cold-weather counterpart of the more famous Summer Triangle that is now setting in t",
+      "pubDate": "Fri, 04 Dec 2026 06:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0007eeeeff420ca8",
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
+      "desc": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+      "pubDate": "Fri, 04 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0003d61e025b5e50",
+      "title": "Major Storm Soaks Southern California",
+      "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
+      "desc": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+      "pubDate": "Fri, 04 Dec 2026 05:01:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "00093752293092f3",
       "title": "Searching for the \"Fingerprints\" of Dark Matter in the Universe",
@@ -55,6 +256,25 @@
           "Policy",
           "Law",
           "Industry"
+        ]
+      }
+    },
+    {
+      "id": "001b80769fad20f9",
+      "title": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
+      "link": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+      "desc": "NASA's Europa Clipper buzzed Earth on Thursday on its way to Jupiter's icy moon, where an underground ocean could hold the tantalizing ingredients for life.",
+      "pubDate": "Fri, 04 Dec 2026 04:19:27 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -372,24 +592,6 @@
       }
     },
     {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Thu, 03 Dec 2026 14:45:29 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "0015ee17449c92ac",
       "title": "Dec. 3, 1973: Pioneer 10’s jovian flyby",
       "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-3-1973-pioneer-10s-jovian-flyby",
@@ -445,7 +647,7 @@
     },
     {
       "id": "000e8254c150f16b",
-      "title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
+      "title": "NASA's Europa Clipper slingshots around Earth on its way to the Jupiter system",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
       "desc": "Europa Clipper will fly by Earth on Thursday (Dec. 3) and test out its instruments ahead of its historic arrival at Jupiter’s moon.",
       "pubDate": "Thu, 03 Dec 2026 11:00:00 +0000",
@@ -570,25 +772,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "0017fd60d18d18fb",
-      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg",
-      "desc": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation ",
-      "pubDate": "Thu, 03 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -6186,25 +6369,6 @@
       }
     },
     {
-      "id": "00123df50c6e8f15",
-      "title": "NASA's Europa Clipper zooming by Earth on way to Jupiter's icy moon",
-      "link": "https://phys.org/news/2026-11-nasa-europa-clipper-earth-jupiter.html",
-      "desc": "NASA's Europa Clipper will soon swing past Earth before making a yearslong beeline for Jupiter, where the orbiter will probe whether the ocean beneath its moon Europa's icy shell has the ingredients for life. The flyby will offer a propellant-saving boost and an opportunity to prepare for the scienc",
-      "pubDate": "Wed, 25 Nov 2026 15:40:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
       "id": "0012aa125b2f139d",
       "title": "Giant lambda-shaped stellar nursery found in the Milky Way's outskirts",
       "link": "https://phys.org/news/2026-11-giant-lambda-stellar-nursery-milky.html",
@@ -9086,171 +9250,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "001c748909988266",
-      "title": "On this day in space! Nov.22, 1989: NASA launches space shuttle Discovery on classified STS-33 mission for the US military",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-22-2026",
-      "desc": "On Nov. 22, 1989, the space shuttle Discovery launched on the secret mission STS-33 for the U.S. military. Here's why it mattered.",
-      "pubDate": "Sun, 22 Nov 2026 14:18:35 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001ba1cefa379496",
-      "title": "Nov. 22, 1942: The birth of Guion Bluford",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/nov-22-1942-the-birth-of-guion-bluford",
-      "desc": "Born Nov. 22, 1942, in Philadelphia, Guion “Guy” Bluford went on to major in aerospace engineering at Penn State. In addition to training as a fighter pilot in the Air Force, Bluford also earned master’s and doctoral degrees from the Air Force Institute of Technology. In 1978, he was selected to be ",
-      "pubDate": "Sun, 22 Nov 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001022046101edaf",
-      "title": "Young and old stars share the southern sky",
-      "link": "https://www.astronomy.com/science/young-and-old-stars-share-the-southern-sky",
-      "desc": "A stunning stellar nursery lurks at the northern border of Corona Australis. The Corona Australis Molecular Cloud fills the left side of this image with glowing gas and dark dust. Although most of the newly forming stars remain hidden within this web, the variable R Coronae Australis just shines thr",
-      "pubDate": "Sun, 22 Nov 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0002706277cc5a69",
-      "title": "10 things that worry me about chasing the 2027 total solar eclipse in Egypt",
-      "link": "https://www.space.com/stargazing/solar-eclipses/10-things-that-worry-me-about-chasing-the-2027-total-solar-eclipse-in-egypt",
-      "desc": "The longest total solar eclipse on land this century promises to be the experience of a lifetime, but watching it from Luxor, Egypt, may not be straightforward. What could go wrong? Quite a lot, actually.",
-      "pubDate": "Sun, 22 Nov 2026 11:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000a3fcf03bfe1b9",
-      "title": "The Sky Today on Sunday, November 22: Flat-floored lunar crater Schickard",
-      "link": "https://www.astronomy.com/observing/the-sky-today-sunday-november-22-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  November 21: Mercury far west of the Sun With the Moon not far from Full, its western limb is now coming into view as the Sun rises across the lunar landscape. The large, flat-floored crater Schickard is prominent in the so",
-      "pubDate": "Sun, 22 Nov 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001a91d76e00ac52",
-      "title": "JWST finds a possible black hole that grew faster than its host galaxy in the early universe",
-      "link": "https://phys.org/news/2026-11-jwst-black-hole-grew-faster.html",
-      "desc": "How the first massive black holes formed in the universe remains an open question in astronomy. Black holes weighing about a billion solar masses within the first billion years of the universe require extraordinary origin stories.",
-      "pubDate": "Sun, 22 Nov 2026 11:40:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001635f58d77cc56",
-      "title": "Mercury gets its first visitor in years as a pair of spacecraft loop into orbit",
-      "link": "https://phys.org/news/2026-11-mercury-visitor-years-pair-spacecraft.html",
-      "desc": "A pair of spacecraft slipped into orbit around Mercury on Saturday after an eight-year cruise through the inner solar system to unravel our littlest planet's mountain of mysteries.",
-      "pubDate": "Sun, 22 Nov 2026 10:20:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00145321b960b48b",
-      "title": "Milky Way simulation reaches record resolution with the help of three supercomputers",
-      "link": "https://phys.org/news/2026-11-milky-simulation-resolution-supercomputers.html",
-      "desc": "A team of researchers, including those from the University of Tokyo, have developed a new way to model the Milky Way at a level of detail never achieved before. They simulated the entire galaxy down to the level of individual stars by combining the power of some of the world's most powerful supercom",
-      "pubDate": "Sun, 22 Nov 2026 09:00:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00077303b183f974",
-      "title": "Interstellar solar sails hit a bizarre problem at 75% of light speed",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261120071305.htm",
-      "desc": "Scientists have discovered a surprising obstacle to interstellar travel: at extreme speeds, the light propelling futuristic solar sails could actually begin slowing them down. Once a spacecraft reaches 75% of the speed of light, some scattered light starts producing drag, potentially complicating hu",
-      "pubDate": "Sun, 22 Nov 2026 06:59:29 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
         ]
       }
     }

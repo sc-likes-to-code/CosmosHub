@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-04T03:31:10.551Z",
-  "lastRunId": "run-1796355067576-aj5c5x",
+  "lastUpdated": "2026-12-04T15:31:09.974Z",
+  "lastRunId": "run-1796398267787-ivqomv",
   "stats": {
-    "totalStories": 2250,
-    "lastRunAdded": 17
+    "totalStories": 2261,
+    "lastRunAdded": 11
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"6d6c63b5ba43c73e85237915c862dc9f\"",
-    "https://www.universetoday.com/feed": "W/\"6b12288a-7ad9\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"abb9efef0f4e4e33d38e62dd7999f7e8\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"d26bf5d10733be8db507f1834888bc90\"",
+    "https://www.universetoday.com/feed": "W/\"6b12d15a-7ad9\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"3dbd13caa84027a045442d43a752cf59\"",
     "http://arxiv.org/rss/astro-ph": "6b18a8ff20718261c4062f57c2b336992175d52993c69a44e4681dcb4149bdb3",
-    "https://spacenews.com/feed/": "W/\"e91c3f91f5daaad8e1d64adb7991e1db\"",
-    "https://www.astronomy.com/feed/": "W/\"bac678d47f7060679da7e0fd9a79addb\"",
-    "https://spacepolicyonline.com/feed/": "\"295b2c7c4ea43e8160d42326822d30ea\""
+    "https://spacenews.com/feed/": "W/\"1bd3b8cf5eae1617fc5c81ae32eaafb5\"",
+    "https://www.astronomy.com/feed/": "W/\"acdb469e34661e5a922c9bc6065ff486\"",
+    "https://spacepolicyonline.com/feed/": "\"f3f4121f33f85967c9b789c2d4734f14\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -27015,6 +27015,138 @@
       "archivedDate": "2026-12-04",
       "collection": "morning",
       "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "000131ef0791f148": {
+      "id": "000131ef0791f148",
+      "canonicalUrl": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
+      "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 04 Dec 2026 15:23:43 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T15:31:09.974Z"
+    },
+    "0006bf19b29f1ff7": {
+      "id": "0006bf19b29f1ff7",
+      "canonicalUrl": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T15:31:09.974Z"
+    },
+    "0003630550122e5d": {
+      "id": "0003630550122e5d",
+      "canonicalUrl": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027",
+      "title": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T15:31:09.974Z"
+    },
+    "0019e1b5c00b0ae8": {
+      "id": "0019e1b5c00b0ae8",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-4-1998-the-unity-module-launches",
+      "title": "Dec. 4, 1998: The Unity Module launches",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T15:31:09.974Z"
+    },
+    "00150d054f882eaf": {
+      "id": "00150d054f882eaf",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+      "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Space Industry & Policy",
+      "pubDate": "Fri, 04 Dec 2026 13:41:46 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T15:31:09.974Z"
+    },
+    "000818726b7d8c7f": {
+      "id": "000818726b7d8c7f",
+      "canonicalUrl": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
+      "title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 04 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T15:31:09.974Z"
+    },
+    "00171827e1364268": {
+      "id": "00171827e1364268",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-friday-december-4-2026",
+      "title": "The Sky Today on Friday, December 4: Elliptical galaxy NGC 7426",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 04 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T15:31:09.974Z"
+    },
+    "001106fe146302e4": {
+      "id": "001106fe146302e4",
+      "canonicalUrl": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-4-to-11-2026",
+      "title": "The Sky This Week from December 4 to 11: Catch Mercury and the Moon",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 04 Dec 2026 06:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T15:31:09.974Z"
+    },
+    "0007eeeeff420ca8": {
+      "id": "0007eeeeff420ca8",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 04 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T15:31:09.974Z"
+    },
+    "0003d61e025b5e50": {
+      "id": "0003d61e025b5e50",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
+      "title": "Major Storm Soaks Southern California",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 04 Dec 2026 05:01:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T15:31:09.974Z"
+    },
+    "001b80769fad20f9": {
+      "id": "001b80769fad20f9",
+      "canonicalUrl": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+      "title": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Fri, 04 Dec 2026 04:19:27 EST",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T15:31:09.974Z"
     }
   }
 }
