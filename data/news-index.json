@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-03T17:25:38.983Z",
-  "lastRunId": "run-1796318736181-k0rtnn",
+  "lastUpdated": "2026-12-04T03:31:10.551Z",
+  "lastRunId": "run-1796355067576-aj5c5x",
   "stats": {
-    "totalStories": 2233,
-    "lastRunAdded": 5
+    "totalStories": 2250,
+    "lastRunAdded": 17
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"71bbe1ff57cd547ed06594ab3def518e\"",
-    "https://www.universetoday.com/feed": "W/\"6b119beb-7a3f\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"4dcac4123171c970f0f87b8ea31c069d\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"6d6c63b5ba43c73e85237915c862dc9f\"",
+    "https://www.universetoday.com/feed": "W/\"6b12288a-7ad9\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"abb9efef0f4e4e33d38e62dd7999f7e8\"",
     "http://arxiv.org/rss/astro-ph": "6b18a8ff20718261c4062f57c2b336992175d52993c69a44e4681dcb4149bdb3",
-    "https://spacenews.com/feed/": "W/\"a2c8c315dbade4a0476e9964afdc8331\"",
+    "https://spacenews.com/feed/": "W/\"e91c3f91f5daaad8e1d64adb7991e1db\"",
     "https://www.astronomy.com/feed/": "W/\"bac678d47f7060679da7e0fd9a79addb\"",
-    "https://spacepolicyonline.com/feed/": "\"171248bacce820ad00fb07b17ebff22c\""
+    "https://spacepolicyonline.com/feed/": "\"295b2c7c4ea43e8160d42326822d30ea\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -26811,6 +26811,210 @@
       "archivedDate": "2026-12-03",
       "collection": "evening",
       "archivedAt": "2026-12-03T17:25:38.983Z"
+    },
+    "00093752293092f3": {
+      "id": "00093752293092f3",
+      "canonicalUrl": "https://www.universetoday.com/articles/searching-for-the-fingerprints-of-dark-matter-in-the-universe",
+      "title": "Searching for the \"Fingerprints\" of Dark Matter in the Universe",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 04 Dec 2026 01:30:50 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "00197ee7fd1b16d6": {
+      "id": "00197ee7fd1b16d6",
+      "canonicalUrl": "https://www.universetoday.com/articles/long-live-the-water-bears-maybe",
+      "title": "Long Live the Water Bears, Maybe!",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 04 Dec 2026 00:59:24 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "000ad0a5fb49caaf": {
+      "id": "000ad0a5fb49caaf",
+      "canonicalUrl": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire",
+      "title": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
+      "source": "SpacePolicyOnline",
+      "sourceKey": "spacepolicyonline",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 03 Dec 2026 23:34:08 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "000283792bc2790c": {
+      "id": "000283792bc2790c",
+      "canonicalUrl": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
+      "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 03 Dec 2026 22:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "00127a11cadeb5bd": {
+      "id": "00127a11cadeb5bd",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years",
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 03 Dec 2026 21:14:28 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "000b4e6c52e8076b": {
+      "id": "000b4e6c52e8076b",
+      "canonicalUrl": "https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury",
+      "title": "After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 03 Dec 2026 20:57:35 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "001d12e7576aa01c": {
+      "id": "001d12e7576aa01c",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
+      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 03 Dec 2026 20:54:01 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "0015845519e6bcfe": {
+      "id": "0015845519e6bcfe",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
+      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Space Industry & Policy",
+      "pubDate": "Thu, 03 Dec 2026 20:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "0016b7098697ffb1": {
+      "id": "0016b7098697ffb1",
+      "canonicalUrl": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat",
+      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Thu, 03 Dec 2026 19:27:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "001270d598fa8e16": {
+      "id": "001270d598fa8e16",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video",
+      "title": "'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, '80s nostalgia, and Henry Cavill (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 03 Dec 2026 19:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "0005a71a4ec973be": {
+      "id": "0005a71a4ec973be",
+      "canonicalUrl": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware",
+      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+      "source": "SpaceNews",
+      "sourceKey": "spacenews",
+      "category": "Space Industry & Policy",
+      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "0019da7e0f05d877": {
+      "id": "0019da7e0f05d877",
+      "canonicalUrl": "https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing",
+      "title": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 03 Dec 2026 18:18:22 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "00173b776c4ddcf7": {
+      "id": "00173b776c4ddcf7",
+      "canonicalUrl": "https://www.universetoday.com/articles/colliding-sunspots-generate-powerful-flares",
+      "title": "Colliding Sunspots Generate Powerful Flares",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 03 Dec 2026 18:04:41 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "0006a51c4741e201": {
+      "id": "0006a51c4741e201",
+      "canonicalUrl": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project",
+      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "0016d973b64f6f92": {
+      "id": "0016d973b64f6f92",
+      "canonicalUrl": "https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html",
+      "title": "Swarm unveils the impacts of different geomagnetic storms",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 03 Dec 2026 15:00:06 EST",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "0003ef9224e4d230": {
+      "id": "0003ef9224e4d230",
+      "canonicalUrl": "https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html",
+      "title": "Simulations reveal the likely fate of Mercury's ejected mantle",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Thu, 03 Dec 2026 13:10:04 EST",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
+    },
+    "00121011ea5a8363": {
+      "id": "00121011ea5a8363",
+      "canonicalUrl": "https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html",
+      "title": "Milky Way's gravity is quietly making 'hot Jupiters,' study finds",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 03 Dec 2026 13:10:02 EST",
+      "archivedDate": "2026-12-04",
+      "collection": "morning",
+      "archivedAt": "2026-12-04T03:31:10.551Z"
     }
   }
 }
