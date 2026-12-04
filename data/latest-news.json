@@ -1,8 +1,153 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T15:31:17.728Z",
+  "generatedAt": "2026-12-04T22:41:10.590Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0016326b125e2d3a",
+      "title": "Astronomers catch a comet masquerading as an asteroid",
+      "link": "https://www.astronomy.com/science/astronomers-catch-a-comet-masquerading-as-an-asteroid",
+      "desc": "For nearly 30 years, the near-Earth object 1998 SH2 appeared to be an ordinary asteroid: a 1,250-foot-wide (380 meters) chunk of rock orbiting the Sun. Then astronomers aimed radar at it in August 2025 as it passed close to Earth — and found nothing where predictions said the object should be. A few",
+      "pubDate": "Fri, 04 Dec 2026 22:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001ca67077c14177",
+      "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
+      "link": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
+      "desc": "'The idea of doing a retrofuturistic, Art Deco, film noir combination and the visual possibilities of it was a big draw for me.'",
+      "pubDate": "Fri, 04 Dec 2026 22:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000aa6461fdd5237",
+      "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
+      "desc": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+      "pubDate": "Fri, 04 Dec 2026 21:44:57 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00196584c818a6cc",
+      "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
+      "link": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video",
+      "desc": "'It's frosty magic. We’ve got the glow grapes up here in the Great Hall and the pond is almost frozen'",
+      "pubDate": "Fri, 04 Dec 2026 21:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001b90b56e5d6d32",
+      "title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
+      "link": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
+      "desc": "The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one.",
+      "pubDate": "Fri, 04 Dec 2026 20:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0003a355bb8613b7",
+      "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
+      "link": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
+      "desc": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
+      "pubDate": "Fri, 04 Dec 2026 19:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000b93ce68c47ea1",
+      "title": "Artemis III Crew Inspects Orion",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion",
+      "desc": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
+      "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0004a9ddd4745bc3",
+      "title": "Gaia's Newest Data Release Cements Its Status As A \"Discovery Machine\"",
+      "link": "https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine",
+      "desc": "Summarizing Gaia's mission is challenging because its discoveries are so numerous. It's a foundational mission that's measured billions of objects. The greatest compliment it can recieve is that its vast precision dataset will benefit scientific discovery for a long time into the future.",
+      "pubDate": "Fri, 04 Dec 2026 16:20:58 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000131ef0791f148",
       "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
@@ -18,6 +163,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "00127704be687ef3",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans",
+      "desc": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
+      "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
         ]
       }
     },
@@ -131,6 +295,44 @@
       }
     },
     {
+      "id": "00053bcd602ca734",
+      "title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
+      "link": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
+      "desc": "From electrical power grids to phone signals, from GPS satellites to radio communications, much of the infrastructure we rely on is vulnerable to high-speed solar wind streams. These streams occur when portions of the solar wind—charged particles constantly emitted by the sun in all directions—fly i",
+      "pubDate": "Fri, 04 Dec 2026 16:20:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "00118fad85aa7f07",
+      "title": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
+      "link": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html",
+      "desc": "Astronomers have a long-standing suspect for why some galaxies stop making new stars: the supermassive black hole at their center. When a black hole is actively feeding on surrounding material, it can blast out radiation and winds powerful enough to push gas out of the galaxy entirely. In fact, comp",
+      "pubDate": "Fri, 04 Dec 2026 15:00:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "00171827e1364268",
       "title": "The Sky Today on Friday, December 4: Elliptical galaxy NGC 7426",
       "link": "https://www.astronomy.com/observing/the-sky-today-friday-december-4-2026",
@@ -163,6 +365,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "001d4a9a2e35d5cb",
+      "title": "The changing habitability of Mars and implications for finding life beyond Earth",
+      "link": "https://phys.org/news/2026-12-habitability-mars-implications-life-earth.html",
+      "desc": "Sixty years of scientific exploration have established that Mars once hosted multiple environments capable of supporting living organisms and that the planet might still be habitable in localized environments today. A better understanding of the processes that control habitability is crucial to adva",
+      "pubDate": "Fri, 04 Dec 2026 10:40:03 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -847,24 +1068,6 @@
         "tags": [
           "Research",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "001a1ecf5117be2c",
-      "title": "Apple TV's 'Fraggle Rock: A Holiday Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
-      "link": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-holiday-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
-      "desc": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
-      "pubDate": "Wed, 02 Dec 2026 21:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     },
@@ -9047,209 +9250,6 @@
           "Astronomy",
           "Research",
           "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001410d576108139",
-      "title": "The role of gas on the collisional runaway path to supermassive black hole seeds",
-      "link": "https://arxiv.org/abs/2611.26885",
-      "desc": "arXiv:2611.26885v1 Announce Type: new \nAbstract: The origin of supermassive black holes (SMBHs) remains unclear, despite observational evidence for their rapid formation in the early Universe, as evidenced by active galactic nuclei (AGN) at high redshift. In this paper, we investigate stellar dynami",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001e391471f7c45f",
-      "title": "Ultra-diffuse Galaxies in the Kilo-Degree Survey: Globular Cluster Systems in Cluster and Field Environments",
-      "link": "https://arxiv.org/abs/2611.27441",
-      "desc": "arXiv:2611.27441v1 Announce Type: new \nAbstract: Ultra-diffuse galaxies (UDGs) are extreme low-surface-brightness systems whose formation pathways remain debated. Globular clusters (GCs) can trace their early assembly, but wide-area studies of UDG GC populations remain scarce. We study GC systems of",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00039bd276a6e5d2",
-      "title": "Ultraviolet Observations of Solar Active Phenomena",
-      "link": "https://arxiv.org/abs/2611.27071",
-      "desc": "arXiv:2611.27071v1 Announce Type: new \nAbstract: Ultraviolet observations of the Sun have revolutionized our understanding of the structure and dynamics of the solar atmosphere. From the chromosphere all the way to the corona, there are ubiquitous jets due to magnetic reconnection and associated wit",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001ea5a37c808d00",
-      "title": "Water-ice formation in Ophiuchus follows the local irradiation",
-      "link": "https://arxiv.org/abs/2611.26683",
-      "desc": "arXiv:2611.26683v1 Announce Type: new \nAbstract: Water ice only appears on interstellar dust grains beyond a certain depth into a molecular cloud. This depth has so far been quoted as one extinction threshold per cloud. We measured the threshold along 43009 sightlines through the Ophiuchus cloud wit",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001cef0e26eced91",
-      "title": "Astronomers catch a gas cloud dimming a black hole's glow for weeks",
-      "link": "https://phys.org/news/2026-11-astronomers-gas-cloud-dimming-black.html",
-      "desc": "Some active galactic nuclei (AGNs)—galaxies that are powered by actively feeding black holes—undergo rapid changes in their appearance, which manifest as a change in their spectral properties. These are called \"changing-look\" AGNs. Their appearance changes over time, getting brighter or dimmer, or l",
-      "pubDate": "Mon, 23 Nov 2026 09:20:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001cac0d5aaa37f5",
-      "title": "A galactic shock wave could rewrite the map of the Milky Way",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261122060329.htm",
-      "desc": "A surprising discovery suggests the Milky Way may be making stars in places where most galaxies cannot. Scientists found evidence that a massive rotating structure near the galactic center is creating powerful shock waves that trigger star formation rather than suppress it. Even more unexpectedly, p",
-      "pubDate": "Mon, 23 Nov 2026 06:41:39 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00133c0ff515b20e",
-      "title": "Two monster black holes from the dawn of time defy explanation",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261122060342.htm",
-      "desc": "Astronomers have discovered the oldest known compact pair of quasars, powered by two enormous black holes that existed just 900 million years after the Big Bang. Weighing an astonishing 1.5 billion and 400 million times the mass of the Sun, these cosmic giants somehow grew to incredible sizes far ea",
-      "pubDate": "Mon, 23 Nov 2026 06:21:06 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0019fff996520e32",
-      "title": "Ariane 6 rocket successfully launches 36 Amazon Leo satellites into orbit after delay (video)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-amazon-leo-internet-satellite-launch",
-      "desc": "Launch occurred at 6:14 a.m. ET on Tuesday (Nov. 24).",
-      "pubDate": "Sun, 22 Nov 2026 22:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000e49b206f230fb",
-      "title": "SpaceX launches 2 rockets from same pad 32 hours apart, smashing turnaround record (video)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-spy-satellite-launch-nrol-136-proliferated-architecture",
-      "desc": "SpaceX just launched two rockets from the same California pad 32 hours apart, breaking its own turnaround record by about 13 hours.",
-      "pubDate": "Sun, 22 Nov 2026 16:05:33 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00072de48138847a",
-      "title": "This viral star projector has been hyped to Mars and back, but we hunted down the best version you can buy",
-      "link": "https://www.space.com/stargazing/skywatching-kit/this-viral-star-projector-has-been-hyped-to-mars-and-back-but-we-hunted-down-the-best-version-you-can-buy",
-      "desc": "The AI adverts for the Zanbix 2 in 1 Galaxy Projector Night Light are downright bizarre — we cut through the hype to bring you a version that actually delivers",
-      "pubDate": "Sun, 22 Nov 2026 15:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0002950ac08212cb",
-      "title": "As 'Star Trek: First Contact' turns 30, Director Jonathan Frakes reflects on his triumphant time-travel blockbuster (interview)",
-      "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-first-contact-at-30-director-jonathan-frakes-reflects-on-his-triumphant-time-travel-blockbuster-interview",
-      "desc": "\"What’s not to love? It's bulletproof!\"",
-      "pubDate": "Sun, 22 Nov 2026 14:30:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     }

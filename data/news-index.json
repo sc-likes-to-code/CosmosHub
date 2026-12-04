@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-04T15:31:09.974Z",
-  "lastRunId": "run-1796398267787-ivqomv",
+  "lastUpdated": "2026-12-04T22:41:02.771Z",
+  "lastRunId": "run-1796424060800-68xdyj",
   "stats": {
-    "totalStories": 2261,
-    "lastRunAdded": 11
+    "totalStories": 2273,
+    "lastRunAdded": 12
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"d26bf5d10733be8db507f1834888bc90\"",
-    "https://www.universetoday.com/feed": "W/\"6b12d15a-7ad9\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"3dbd13caa84027a045442d43a752cf59\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"f9bfd331c79ca5c925818161626cb3c4\"",
+    "https://www.universetoday.com/feed": "W/\"6b1333e5-7adf\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"09a8c5436e49978884d2116a527d40c2\"",
     "http://arxiv.org/rss/astro-ph": "6b18a8ff20718261c4062f57c2b336992175d52993c69a44e4681dcb4149bdb3",
-    "https://spacenews.com/feed/": "W/\"1bd3b8cf5eae1617fc5c81ae32eaafb5\"",
-    "https://www.astronomy.com/feed/": "W/\"acdb469e34661e5a922c9bc6065ff486\"",
+    "https://spacenews.com/feed/": "W/\"8c43d97a9af3d7f5493a58c0f2c56f92\"",
+    "https://www.astronomy.com/feed/": "W/\"7ae9d41e906d48b588b49a644ada1331\"",
     "https://spacepolicyonline.com/feed/": "\"f3f4121f33f85967c9b789c2d4734f14\""
   },
   "articles": {
@@ -27147,6 +27147,150 @@
       "archivedDate": "2026-12-04",
       "collection": "evening",
       "archivedAt": "2026-12-04T15:31:09.974Z"
+    },
+    "0016326b125e2d3a": {
+      "id": "0016326b125e2d3a",
+      "canonicalUrl": "https://www.astronomy.com/science/astronomers-catch-a-comet-masquerading-as-an-asteroid",
+      "title": "Astronomers catch a comet masquerading as an asteroid",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 04 Dec 2026 22:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "001ca67077c14177": {
+      "id": "001ca67077c14177",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
+      "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 04 Dec 2026 22:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "000aa6461fdd5237": {
+      "id": "000aa6461fdd5237",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
+      "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 04 Dec 2026 21:44:57 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "00196584c818a6cc": {
+      "id": "00196584c818a6cc",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video",
+      "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 04 Dec 2026 21:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "001b90b56e5d6d32": {
+      "id": "001b90b56e5d6d32",
+      "canonicalUrl": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
+      "title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 04 Dec 2026 20:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "0003a355bb8613b7": {
+      "id": "0003a355bb8613b7",
+      "canonicalUrl": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
+      "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 04 Dec 2026 19:00:00 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "000b93ce68c47ea1": {
+      "id": "000b93ce68c47ea1",
+      "canonicalUrl": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion",
+      "title": "Artemis III Crew Inspects Orion",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "0004a9ddd4745bc3": {
+      "id": "0004a9ddd4745bc3",
+      "canonicalUrl": "https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine",
+      "title": "Gaia's Newest Data Release Cements Its Status As A \"Discovery Machine\"",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 04 Dec 2026 16:20:58 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "00127704be687ef3": {
+      "id": "00127704be687ef3",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Space Industry & Policy",
+      "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "00053bcd602ca734": {
+      "id": "00053bcd602ca734",
+      "canonicalUrl": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
+      "title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Fri, 04 Dec 2026 16:20:01 EST",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "00118fad85aa7f07": {
+      "id": "00118fad85aa7f07",
+      "canonicalUrl": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html",
+      "title": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 04 Dec 2026 15:00:01 EST",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "001d4a9a2e35d5cb": {
+      "id": "001d4a9a2e35d5cb",
+      "canonicalUrl": "https://phys.org/news/2026-12-habitability-mars-implications-life-earth.html",
+      "title": "The changing habitability of Mars and implications for finding life beyond Earth",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Fri, 04 Dec 2026 10:40:03 EST",
+      "archivedDate": "2026-12-04",
+      "collection": "evening",
+      "archivedAt": "2026-12-04T22:41:02.771Z"
     }
   }
 }
