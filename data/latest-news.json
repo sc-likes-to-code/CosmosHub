@@ -1,8 +1,62 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T15:31:15.517Z",
+  "generatedAt": "2026-12-05T22:26:47.000Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001abe61c9c3ff75",
+      "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
+      "link": "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars",
+      "desc": "An international team of scientists has developed a method that can find pulsars in publicly available NASA data about a million times faster than before. This opens the door to discovering many more of these rapidly spinning objects, including pulsars in binary systems.",
+      "pubDate": "Sat, 05 Dec 2026 21:54:24 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000d8e3eac640ef4",
+      "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
+      "link": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
+      "desc": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet they've been found orbiting really old stars. New research can explain many of them, and the Milky Way's g",
+      "pubDate": "Sat, 05 Dec 2026 16:33:29 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0012fa3d4fed44fd",
+      "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+      "desc": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
+      "pubDate": "Sat, 05 Dec 2026 15:50:33 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "000d651e2af8cab9",
       "title": "Where do fast radio bursts come from?",
@@ -72,6 +126,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "0002186a405dda5a",
+      "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+      "link": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+      "desc": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around ot",
+      "pubDate": "Sat, 05 Dec 2026 11:30:01 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -194,24 +267,6 @@
       "link": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
       "desc": "'The idea of doing a retrofuturistic, Art Deco, film noir combination and the visual possibilities of it was a big draw for me.'",
       "pubDate": "Fri, 04 Dec 2026 22:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000aa6461fdd5237",
-      "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
-      "desc": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
-      "pubDate": "Fri, 04 Dec 2026 21:44:57 +0000",
       "category": "Other Space Transmissions",
       "source": {
         "name": "Space.com",
@@ -9178,63 +9233,6 @@
       "title": "Obliquity of Mercury with a fluid core and a deformable mantle",
       "link": "https://arxiv.org/abs/2611.27409",
       "desc": "arXiv:2611.27409v1 Announce Type: new \nAbstract: In anticipation of BepiColombo's orbital insertion in 2026, this study revisits the rotation of Mercury, modelling it with a fluid core and a deformable mantle. For this well-established physical model, we provide an analytical solution based on a nov",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0000d6f68cdfdc14",
-      "title": "PLATON 7: An ultra-fast exoplanet atmospheric retrieval code",
-      "link": "https://arxiv.org/abs/2611.26680",
-      "desc": "arXiv:2611.26680v1 Announce Type: new \nAbstract: PLATON is an open source Python package for atmospheric retrieval, first released in 2018. We introduce PLATON 7, a complete rewrite of PLATON using Claude Fable 5. The biggest changes are that PLATON now uses JAX for all intensive calculations, and t",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001071122e0aa01d",
-      "title": "Precise Radii of Visual Binaries with Dynamical Masses: $\\xi$ Bootis $\\&$ 70 Ophiuchi",
-      "link": "https://arxiv.org/abs/2611.27031",
-      "desc": "arXiv:2611.27031v1 Announce Type: new \nAbstract: A new orbital solution for $\\xi$ Bootis (GJ 566 AB, P=152 yrs) and the recently revised orbital solution for 70 Ophiuchi (GJ 702 AB, P=88 yrs) yield component masses precise to 0.4\\%. Their relatively wide separations ($>0.4^{\\prime\\prime}$) allow the",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0000e484f99eafef",
-      "title": "Predicting HCN, HCO$^{+}$, multi-transition CO, and dust emission of star-forming galaxies",
-      "link": "https://arxiv.org/abs/2611.27419",
-      "desc": "arXiv:2611.27419v1 Announce Type: new \nAbstract: We present an analytical model of a turbulent clumpy star-forming disk that reproduces the spatially resolved observations for 6 molecular lines and 3 continuum bands at 250-700~GHz in the central 30~pc of the Circinus Galaxy. Using the properties of ",
       "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
