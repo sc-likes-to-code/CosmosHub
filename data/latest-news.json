@@ -1,8 +1,63 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T03:31:12.722Z",
+  "generatedAt": "2026-12-05T12:29:19.856Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0014e1802ffcc723",
+      "title": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
+      "link": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
+      "desc": "The haze that conceals many exoplanet surfaces could also offer important clues — and may even contribute — to their habitability, a new study reports.",
+      "pubDate": "Sat, 05 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000868ef40c69a36",
+      "title": "The Sky Today on Saturday, December 5: The Moon shares Virgo with Venus",
+      "link": "https://www.astronomy.com/observing/the-sky-today-saturday-december-5-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 4: Elliptical galaxy NGC 7426 Venus remains a bright morning star, rising some 3.5 hours before dawn in eastern Virgo, about 7.7° east of the Maiden’s luminary, Spica. The Moon passes 7° south of Venus at 6 A.M. ES",
+      "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0015b6b6c3cea471",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
+      "desc": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+      "pubDate": "Sat, 05 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0010f700b035d791",
       "title": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
@@ -23,6 +78,25 @@
       }
     },
     {
+      "id": "0006616185db54f0",
+      "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
+      "link": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
+      "desc": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more about the planet's climatic past. Understanding these ice deposits may also help iden",
+      "pubDate": "Sat, 05 Dec 2026 06:00:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "001277dc25b59173",
       "title": "Sols 5091-5096: The Little Camera That Could",
       "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
@@ -38,6 +112,25 @@
           "NASA",
           "Space",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "0007ed492a3fdb2d",
+      "title": "NASA astronaut gears up to run a marathon on the space station",
+      "link": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html",
+      "desc": "NASA astronaut Anil Menon may be speeding around Earth, but he'll have to grind it out like any other runner when he competes in the St. Jude Memphis Marathon this weekend from the International Space Station.",
+      "pubDate": "Sat, 05 Dec 2026 05:27:21 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -422,25 +515,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "0007eeeeff420ca8",
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
-      "desc": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
-      "pubDate": "Fri, 04 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -9163,82 +9237,6 @@
       "title": "SciPIC-lite: A flexible Halo Occupation Distribution pipeline aimed at clustering observables",
       "link": "https://arxiv.org/abs/2611.26785",
       "desc": "arXiv:2611.26785v1 Announce Type: new \nAbstract: The Halo Occupation Distribution (HOD) framework provides a flexible approach to modelling the galaxy--halo connection in cosmological simulations, encoding the statistical relationship between galaxies and their host dark matter haloes. We present Sc",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0008b1ac22383df7",
-      "title": "Searching for substellar companion candidates with Gaia IV. New planetary-mass companions found in debris disks",
-      "link": "https://arxiv.org/abs/2611.26774",
-      "desc": "arXiv:2611.26774v1 Announce Type: new \nAbstract: When spatially resolved, debris disks often exhibit structures (gaps, rings, and spirals) that may indicate the presence of unseen planetary-mass companions. However, such planets have not been detected in most cases. Gaia opens a new mass-separation ",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000f6c02461f985f",
-      "title": "Stellar activity demotes GJ 9404 b to a planetary candidate",
-      "link": "https://arxiv.org/abs/2611.26667",
-      "desc": "arXiv:2611.26667v1 Announce Type: new \nAbstract: GJ 9404 is a nearby M dwarf ($d=23.8\\,\\text{pc}$), around which a $13.4586^{+0.0044}_{-0.0067}\\,\\text{d}$ planet has been claimed in a recent study using 54 publicly available HARPS-N radial velocities (RVs). We re-analyse the spectroscopy associated ",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000f97550c269ef6",
-      "title": "The Effect of Dust Grain Growth and Stellar Metallicity on Gas Giant Planet Formation by Disk Instability",
-      "link": "https://arxiv.org/abs/2611.26804",
-      "desc": "arXiv:2611.26804v1 Announce Type: new \nAbstract: The formation of gas giant planets by the gas disk gravitational instability (GDGI) mechanism depends sensitively on the thermodynamics of the protoplanetary disk gas: disk gas must be able to cool on orbital timescales for dense clumps to become grav",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00136d2dcf6820a2",
-      "title": "The First Adolescent Super-Earth-Sized Multi-Planet System Around an M Dwarf: TOI-2079",
-      "link": "https://arxiv.org/abs/2611.27522",
-      "desc": "arXiv:2611.27522v1 Announce Type: new \nAbstract: We identify two planets in close-in orbits around the M-type star TOI-2079 as the first super-Earth-sized planets orbiting a multi-planet M dwarf with a well-determined age of $1$-$2$\\,Gyr. The interior planet, TOI-2079 b, has an orbital period of $1.",
       "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
