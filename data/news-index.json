@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-04T22:41:02.771Z",
-  "lastRunId": "run-1796424060800-68xdyj",
+  "lastUpdated": "2026-12-05T03:31:05.209Z",
+  "lastRunId": "run-1796441463356-fctyz7",
   "stats": {
-    "totalStories": 2273,
-    "lastRunAdded": 12
+    "totalStories": 2275,
+    "lastRunAdded": 2
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"f9bfd331c79ca5c925818161626cb3c4\"",
-    "https://www.universetoday.com/feed": "W/\"6b1333e5-7adf\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"09a8c5436e49978884d2116a527d40c2\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"4923e5fe977f66930aa7575231cbbcc6\"",
+    "https://www.universetoday.com/feed": "W/\"6b137a0a-7adf\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"4923e5fe977f66930aa7575231cbbcc6\"",
     "http://arxiv.org/rss/astro-ph": "6b18a8ff20718261c4062f57c2b336992175d52993c69a44e4681dcb4149bdb3",
-    "https://spacenews.com/feed/": "W/\"8c43d97a9af3d7f5493a58c0f2c56f92\"",
+    "https://spacenews.com/feed/": "W/\"7a4478044709d7aad54bbab0d3a43e8d\"",
     "https://www.astronomy.com/feed/": "W/\"7ae9d41e906d48b588b49a644ada1331\"",
-    "https://spacepolicyonline.com/feed/": "\"f3f4121f33f85967c9b789c2d4734f14\""
+    "https://spacepolicyonline.com/feed/": "\"8e6161e9561293fef77407e15927aede\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -27291,6 +27291,30 @@
       "archivedDate": "2026-12-04",
       "collection": "evening",
       "archivedAt": "2026-12-04T22:41:02.771Z"
+    },
+    "0010f700b035d791": {
+      "id": "0010f700b035d791",
+      "canonicalUrl": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored",
+      "title": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
+      "source": "SpacePolicyOnline",
+      "sourceKey": "spacepolicyonline",
+      "category": "Space Industry & Policy",
+      "pubDate": "Sat, 05 Dec 2026 03:05:15 +0000",
+      "archivedDate": "2026-12-05",
+      "collection": "morning",
+      "archivedAt": "2026-12-05T03:31:05.209Z"
+    },
+    "001277dc25b59173": {
+      "id": "001277dc25b59173",
+      "canonicalUrl": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
+      "archivedDate": "2026-12-05",
+      "collection": "morning",
+      "archivedAt": "2026-12-05T03:31:05.209Z"
     }
   }
 }

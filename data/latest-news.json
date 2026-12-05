@@ -1,8 +1,46 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T22:41:10.590Z",
+  "generatedAt": "2026-12-05T03:31:12.722Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0010f700b035d791",
+      "title": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
+      "link": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored",
+      "desc": "A new report from the National Academies of Sciences, Engineering, and Medicine calls on NASA’s Goddard Space Flight Center to focus on restoring trust after the past two years of […]",
+      "pubDate": "Sat, 05 Dec 2026 03:05:15 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "001277dc25b59173",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+      "desc": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the desce",
+      "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0016326b125e2d3a",
       "title": "Astronomers catch a comet masquerading as an asteroid",
@@ -9201,44 +9239,6 @@
       "title": "The First Adolescent Super-Earth-Sized Multi-Planet System Around an M Dwarf: TOI-2079",
       "link": "https://arxiv.org/abs/2611.27522",
       "desc": "arXiv:2611.27522v1 Announce Type: new \nAbstract: We identify two planets in close-in orbits around the M-type star TOI-2079 as the first super-Earth-sized planets orbiting a multi-planet M dwarf with a well-determined age of $1$-$2$\\,Gyr. The interior planet, TOI-2079 b, has an orbital period of $1.",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0016927911e693de",
-      "title": "The MURALES survey. IX. MUSE observations and results for 3C radio sources at 0.3 < z < 0.82",
-      "link": "https://arxiv.org/abs/2611.26689",
-      "desc": "arXiv:2611.26689v1 Announce Type: new \nAbstract: This is the ninth paper in the MUse RAdio Loud Emission lines Snapshot (MURALES) project series, presenting the results of observations of 3C radio sources obtained with the VLT/MUSE integral field spectrograph. Here, we investigate the morphology and",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000f8760e24764c7",
-      "title": "The relation between DCN/DNC ratios and gas temperature in late-stage massive star-forming regions using Yebes observations",
-      "link": "https://arxiv.org/abs/2611.27118",
-      "desc": "arXiv:2611.27118v1 Announce Type: new \nAbstract: Deuterated molecules probe the physical and chemical evolution of molecular clouds and star-forming regions. Their abundances depend on temperature, density, and evolutionary stage. DCN and DNC are relatively abundant deuterated isomers that probe tem",
       "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
