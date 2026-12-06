@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-06T12:26:04.194Z",
-  "lastRunId": "run-1796559961648-lm172j",
+  "lastUpdated": "2026-12-06T15:31:12.896Z",
+  "lastRunId": "run-1796571069907-ztvort",
   "stats": {
-    "totalStories": 2291,
-    "lastRunAdded": 3
+    "totalStories": 2295,
+    "lastRunAdded": 4
   },
   "etags": {
     "https://www.nasa.gov/news-release/feed/": "W/\"66d28c9683e99217adcc00ac2c00ed36\"",
-    "https://www.universetoday.com/feed": "W/\"6b154a1b-79fd\"",
+    "https://www.universetoday.com/feed": "W/\"6b157459-79fd\"",
     "https://blogs.nasa.gov/stationreport/feed/": "W/\"66d28c9683e99217adcc00ac2c00ed36\"",
     "http://arxiv.org/rss/astro-ph": "6b18a8ff20718261c4062f57c2b336992175d52993c69a44e4681dcb4149bdb3",
-    "https://spacenews.com/feed/": "W/\"837703c077a28cf19819175ba5f4fc46\"",
-    "https://www.astronomy.com/feed/": "W/\"ab7846143022db042a6c5a5963906d2d\"",
+    "https://spacenews.com/feed/": "W/\"917076e7a2a4676c8f48d6aa3bbdb1cf\"",
+    "https://www.astronomy.com/feed/": "W/\"47ca8cc35e4e76ae1ccd43936c377c3d\"",
     "https://spacepolicyonline.com/feed/": "\"716c88cf8d7389d9db7c4eee606ff381\""
   },
   "articles": {
@@ -27507,6 +27507,54 @@
       "archivedDate": "2026-12-06",
       "collection": "morning",
       "archivedAt": "2026-12-06T12:26:04.194Z"
+    },
+    "0004cdfc7eeb1fc9": {
+      "id": "0004cdfc7eeb1fc9",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
+      "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Sun, 06 Dec 2026 15:00:00 +0000",
+      "archivedDate": "2026-12-06",
+      "collection": "evening",
+      "archivedAt": "2026-12-06T15:31:12.896Z"
+    },
+    "001b24d74aed5dd7": {
+      "id": "001b24d74aed5dd7",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+      "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Sun, 06 Dec 2026 14:07:22 +0000",
+      "archivedDate": "2026-12-06",
+      "collection": "evening",
+      "archivedAt": "2026-12-06T15:31:12.896Z"
+    },
+    "0002e18d5c10c728": {
+      "id": "0002e18d5c10c728",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-6-1957-vanguard-tv3-explodes",
+      "title": "Dec. 6, 1957: Vanguard TV3 explodes",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 06 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-06",
+      "collection": "evening",
+      "archivedAt": "2026-12-06T15:31:12.896Z"
+    },
+    "001a0b5e6872c63a": {
+      "id": "001a0b5e6872c63a",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Sun, 06 Dec 2026 02:34:35 EST",
+      "archivedDate": "2026-12-06",
+      "collection": "evening",
+      "archivedAt": "2026-12-06T15:31:12.896Z"
     }
   }
 }

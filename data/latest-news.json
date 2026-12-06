@@ -1,8 +1,62 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T12:26:14.224Z",
+  "generatedAt": "2026-12-06T15:31:23.331Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0004cdfc7eeb1fc9",
+      "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+      "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
+      "desc": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
+      "pubDate": "Sun, 06 Dec 2026 15:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001b24d74aed5dd7",
+      "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+      "desc": "On Dec. 6, 1998, astronauts on the space shuttle Endeavour officially began the construction of the International Space Station. Here's why it mattered.",
+      "pubDate": "Sun, 06 Dec 2026 14:07:22 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0002e18d5c10c728",
+      "title": "Dec. 6, 1957: Vanguard TV3 explodes",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-6-1957-vanguard-tv3-explodes",
+      "desc": "On Dec. 6, 1957, the Naval Research Laboratory attempted to launch Vanguard Test Vehicle 3, an answer to Sputnik and part of the American effort to put a satellite in orbit during the International Geophysical Year (July 1957-December 1958). Vanguard TV3 was diminutive, weighing only 3 pounds (1.36 ",
+      "pubDate": "Sun, 06 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000e1254d2b634e3",
       "title": "Do black holes destroy information?",
@@ -60,7 +114,7 @@
     },
     {
       "id": "000fbfe166b0647a",
-      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
       "desc": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
       "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
@@ -90,6 +144,24 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001a0b5e6872c63a",
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "desc": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the sam",
+      "pubDate": "Sun, 06 Dec 2026 02:34:35 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
           "Science"
         ]
       }
@@ -7126,24 +7198,6 @@
       }
     },
     {
-      "id": "0017693b2ab69b9f",
-      "title": "SpaceX launches secretive spy satellites from California for US Space Force (video)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-secretive-spy-satellites-from-california-for-us-space-force-video",
-      "desc": "SpaceX launched its fifth classified mission for U.S. national security this month  today (Nov. 24), from Vandenberg Space Force Base in California.",
-      "pubDate": "Tue, 24 Nov 2026 22:37:19 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
       "id": "000d2b8ad748141c",
       "title": "On this day in space! Nov. 24, 1947: The US Navy launches the 1st Aerobee sounding rocket, but it didn't reach space",
       "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-24-2026",
@@ -9173,63 +9227,6 @@
       "title": "Little Red Dots at Cosmic Noon: Spectroscopy Reveals Declining Abundance but a Non-Evolving Luminosity Function Shape",
       "link": "https://arxiv.org/abs/2611.26685",
       "desc": "arXiv:2611.26685v1 Announce Type: new \nAbstract: Little red dots (LRDs) are an extremely abundant population of red, compact, broad-line objects primarily found in the early universe. At $5<z<8$, they are at least 10 times more abundant than UV-selected quasars. Yet, how this population evolves towa",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0017e61b9499c755",
-      "title": "Lost in the Signal Model: Confusion Between Deterministic and Stochastic Gravitational Wave Signals in Pulsar Timing Array Data",
-      "link": "https://arxiv.org/abs/2611.26681",
-      "desc": "arXiv:2611.26681v1 Announce Type: new \nAbstract: With growing evidence for the presence of a gravitational wave background (GWB) in pulsar timing array (PTA) data, it is imperative to understand how this signal will act as a foreground for other GW signals, particularly those from individual superma",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001ece8a9ee242ad",
-      "title": "Machine learning reveals new Galactic C-rich and O-rich AGB sources",
-      "link": "https://arxiv.org/abs/2611.26701",
-      "desc": "arXiv:2611.26701v1 Announce Type: new \nAbstract: Identification of carbon-rich (C-rich) and oxygen-rich (O-rich) Asymptotic Giant Branch (AGB) stars is crucial to understanding the structure and dust sources of the Milky Way. We present a machine-learning (ML) classification of Galactic AGB candidat",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001cdcb34abd5e74",
-      "title": "Magnetic vector potentials and helicity in periodic domains",
-      "link": "https://arxiv.org/abs/2611.26901",
-      "desc": "arXiv:2611.26901v1 Announce Type: new \nAbstract: For a magnetic field in three-dimensional Euclidean space, we argue about the existence of a magnetic vector potential in a finite cuboid with periodic boundary conditions. We first argue in physical terms by representing periodic domains as tori and ",
       "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
