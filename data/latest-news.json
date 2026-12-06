@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T15:31:23.331Z",
+  "generatedAt": "2026-12-06T22:27:33.893Z",
   "count": 500,
   "articles": [
     {
@@ -72,6 +72,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "001f7826fe388b6c",
+      "title": "Gaia observes the movements of galaxies—millions of light-years away",
+      "link": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
+      "desc": "Two billion stars. Hidden black holes and thousands of new exoplanets. Now the European Space Agency (ESA) is releasing the most detailed map of the Milky Way to date. The measurements even make it possible to study the movements of stars in galaxies millions of light-years away. Behind this mapping",
+      "pubDate": "Sun, 06 Dec 2026 16:20:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9208,25 +9227,6 @@
       "title": "Kinetic Sunyaev Zel'dovich Velocity Reconstruction Using Vision Transformers",
       "link": "https://arxiv.org/abs/2611.26822",
       "desc": "arXiv:2611.26822v1 Announce Type: new \nAbstract: Kinetic Sunyaev Zel'dovich (kSZ) velocity reconstruction uses correlations between maps of the cosmic microwave background (CMB) and a tracer of large scale structure (LSS) to infer the large-scale peculiar velocity field. Standard approaches to kSZ v",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001f3160ef1cc898",
-      "title": "Little Red Dots at Cosmic Noon: Spectroscopy Reveals Declining Abundance but a Non-Evolving Luminosity Function Shape",
-      "link": "https://arxiv.org/abs/2611.26685",
-      "desc": "arXiv:2611.26685v1 Announce Type: new \nAbstract: Little red dots (LRDs) are an extremely abundant population of red, compact, broad-line objects primarily found in the early universe. At $5<z<8$, they are at least 10 times more abundant than UV-selected quasars. Yet, how this population evolves towa",
       "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
