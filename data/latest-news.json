@@ -1,8 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T22:26:47.000Z",
+  "generatedAt": "2026-12-06T03:31:05.873Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000fbfe166b0647a",
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+      "desc": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
+      "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "001abe61c9c3ff75",
       "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
@@ -9214,25 +9232,6 @@
       "title": "NGC 1300: A rich reservoir of ultraluminous X-ray sources",
       "link": "https://arxiv.org/abs/2611.26733",
       "desc": "arXiv:2611.26733v1 Announce Type: new \nAbstract: We present the first systematic multi-epoch study of the X-ray source population of the barred spiral galaxy NGC 1300, using 12 archival Chandra observations spanning more than 15 years and archival Swift/XRT monitoring. Within the optical extent of t",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0010e478eba26045",
-      "title": "Obliquity of Mercury with a fluid core and a deformable mantle",
-      "link": "https://arxiv.org/abs/2611.27409",
-      "desc": "arXiv:2611.27409v1 Announce Type: new \nAbstract: In anticipation of BepiColombo's orbital insertion in 2026, this study revisits the rotation of Mercury, modelling it with a fluid core and a deformable mantle. For this well-established physical model, we provide an analytical solution based on a nov",
       "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {

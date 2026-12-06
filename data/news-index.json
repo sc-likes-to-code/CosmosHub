@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-05T22:26:36.950Z",
-  "lastRunId": "run-1796509594120-co4ypc",
+  "lastUpdated": "2026-12-06T03:31:00.209Z",
+  "lastRunId": "run-1796527858281-rvw3iz",
   "stats": {
-    "totalStories": 2287,
-    "lastRunAdded": 4
+    "totalStories": 2288,
+    "lastRunAdded": 1
   },
   "etags": {
     "https://www.nasa.gov/news-release/feed/": "W/\"a5612e70f3ba99f2ee87f1221c8fd3ce\"",
-    "https://www.universetoday.com/feed": "W/\"6b1489ef-79fd\"",
+    "https://www.universetoday.com/feed": "W/\"6b14cb62-79fd\"",
     "https://blogs.nasa.gov/stationreport/feed/": "W/\"a5612e70f3ba99f2ee87f1221c8fd3ce\"",
     "http://arxiv.org/rss/astro-ph": "6b18a8ff20718261c4062f57c2b336992175d52993c69a44e4681dcb4149bdb3",
     "https://spacenews.com/feed/": "W/\"837703c077a28cf19819175ba5f4fc46\"",
     "https://www.astronomy.com/feed/": "W/\"bee36dd62934d9892648b7307f9d836e\"",
-    "https://spacepolicyonline.com/feed/": "\"8e6161e9561293fef77407e15927aede\""
+    "https://spacepolicyonline.com/feed/": "\"716c88cf8d7389d9db7c4eee606ff381\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -27459,6 +27459,18 @@
       "archivedDate": "2026-12-05",
       "collection": "evening",
       "archivedAt": "2026-12-05T22:26:36.950Z"
+    },
+    "000fbfe166b0647a": {
+      "id": "000fbfe166b0647a",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Space Industry & Policy",
+      "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
+      "archivedDate": "2026-12-06",
+      "collection": "morning",
+      "archivedAt": "2026-12-06T03:31:00.209Z"
     }
   }
 }
