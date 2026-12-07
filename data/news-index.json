@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-07T14:01:47.253Z",
-  "lastRunId": "run-1796652104886-fyli89",
+  "lastUpdated": "2026-12-07T15:31:10.897Z",
+  "lastRunId": "run-1796657468382-9v9luz",
   "stats": {
-    "totalStories": 2309,
-    "lastRunAdded": 11
+    "totalStories": 2313,
+    "lastRunAdded": 4
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"3e47caf1642a5381afd9f852190641a4\"",
-    "https://www.universetoday.com/feed": "W/\"6b16b7aa-7862\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"3e47caf1642a5381afd9f852190641a4\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"c2068213a2495d632ec9637a6bca2a17\"",
+    "https://www.universetoday.com/feed": "W/\"6b16c5c6-7862\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"c583f400f734284b760fe3d44ff99eed\"",
     "http://arxiv.org/rss/astro-ph": "6b18a8ff20718261c4062f57c2b336992175d52993c69a44e4681dcb4149bdb3",
-    "https://spacenews.com/feed/": "W/\"89a67540d90e2cbbf1052d96fbbdd47b\"",
+    "https://spacenews.com/feed/": "W/\"a04196052fcb9b9d23849b4e13babfc7\"",
     "https://www.astronomy.com/feed/": "W/\"3566c431c83e033e8f4232779314bb20\"",
     "https://spacepolicyonline.com/feed/": "\"eedaeb2c7775b0c1b09567562a58ebbc\""
   },
@@ -27723,6 +27723,54 @@
       "archivedDate": "2026-12-07",
       "collection": "morning",
       "archivedAt": "2026-12-07T14:01:47.253Z"
+    },
+    "0015c2c8f32c37e1": {
+      "id": "0015c2c8f32c37e1",
+      "canonicalUrl": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize",
+      "title": "NASA Heliophysics Prize",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Mon, 07 Dec 2026 15:19:57 +0000",
+      "archivedDate": "2026-12-07",
+      "collection": "evening",
+      "archivedAt": "2026-12-07T15:31:10.897Z"
+    },
+    "0010604970652a12": {
+      "id": "0010604970652a12",
+      "canonicalUrl": "https://www.space.com/space-exploration/international-space-station/russian-cargo-spacecraft-spotted-over-africa-on-its-way-to-the-iss-space-photo-of-the-day-for-dec-7-2026",
+      "title": "Russian cargo spacecraft spotted over Africa on its way to the ISS | Space photo of the day for Dec. 7, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 07 Dec 2026 15:00:00 +0000",
+      "archivedDate": "2026-12-07",
+      "collection": "evening",
+      "archivedAt": "2026-12-07T15:31:10.897Z"
+    },
+    "001b9f2c263ed109": {
+      "id": "001b9f2c263ed109",
+      "canonicalUrl": "https://phys.org/news/2026-12-solar.html",
+      "title": "Sound waves may give solar wind its first burst of heat",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Mon, 07 Dec 2026 10:20:01 EST",
+      "archivedDate": "2026-12-07",
+      "collection": "evening",
+      "archivedAt": "2026-12-07T15:31:10.897Z"
+    },
+    "001de5f0136b0d0e": {
+      "id": "001de5f0136b0d0e",
+      "canonicalUrl": "https://phys.org/news/2026-12-hellish-venus-lightning-scientists-zap.html",
+      "title": "Does hellish Venus have lightning? Scientists zap a 50-year-old theory",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Mon, 07 Dec 2026 09:40:01 EST",
+      "archivedDate": "2026-12-07",
+      "collection": "evening",
+      "archivedAt": "2026-12-07T15:31:10.897Z"
     }
   }
 }

@@ -1,8 +1,45 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T14:01:53.399Z",
+  "generatedAt": "2026-12-07T15:31:18.840Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0015c2c8f32c37e1",
+      "title": "NASA Heliophysics Prize",
+      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize",
+      "desc": "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes Preregistration Open Date: ",
+      "pubDate": "Mon, 07 Dec 2026 15:19:57 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0010604970652a12",
+      "title": "Russian cargo spacecraft spotted over Africa on its way to the ISS | Space photo of the day for Dec. 7, 2026",
+      "link": "https://www.space.com/space-exploration/international-space-station/russian-cargo-spacecraft-spotted-over-africa-on-its-way-to-the-iss-space-photo-of-the-day-for-dec-7-2026",
+      "desc": "Russia's Progress 97 cargo spacecraft makes its way to the ISS above Algeria on Nov. 26, 2026.",
+      "pubDate": "Mon, 07 Dec 2026 15:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "001014c716c014e5",
       "title": "Dec. 7, 1972: Apollo 17 launches",
@@ -146,6 +183,44 @@
           "NASA",
           "Space",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "001b9f2c263ed109",
+      "title": "Sound waves may give solar wind its first burst of heat",
+      "link": "https://phys.org/news/2026-12-solar.html",
+      "desc": "For more than 50 years, astronomers have wrestled with an enigma. Plasma streaming away from the sun's surface should get cooler as it moves through the corona, the outermost layer of the sun's atmosphere.",
+      "pubDate": "Mon, 07 Dec 2026 10:20:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001de5f0136b0d0e",
+      "title": "Does hellish Venus have lightning? Scientists zap a 50-year-old theory",
+      "link": "https://phys.org/news/2026-12-hellish-venus-lightning-scientists-zap.html",
+      "desc": "Lightning is the flashiest of all Earth's natural wonders. But if it exists on Venus, it's staying coy.",
+      "pubDate": "Mon, 07 Dec 2026 09:40:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9143,82 +9218,6 @@
       "title": "Computing the Wave: Bridging Gravitational Wave and High-Energy-Physics software (with modular ROOT extensions)",
       "link": "https://arxiv.org/abs/2611.27026",
       "desc": "arXiv:2611.27026v1 Announce Type: new \nAbstract: High-Energy Physics (HEP) and Gravitational Wave (GW) astronomy pursue different scientific goals, yet they face strikingly similar computing challenges and can enrich one another through shared software. Building on the prototype presented at ACAT 20",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001765ab908530bc",
-      "title": "Detection of GRB 261010A with GRID-11B",
-      "link": "https://arxiv.org/abs/2611.26662",
-      "desc": "arXiv:2611.26662v1 Announce Type: new \nAbstract: We report GRID-11B observations of the main emission episode of GRB 261010A. We measure $T_{90}=5.68^{+1.04}_{-0.32}$ s and a minimum variability timescale of $51.6^{+10.5}_{-9.8}$ ms. Its spectrum is described by a cutoff power law with $E_{\\rm p}=10",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0007173b7e2bb029",
-      "title": "Determining the Spin and Orbital Period of the Asynchronous Cataclysmic Variable X10 in 47 Tucanae",
-      "link": "https://arxiv.org/abs/2611.26880",
-      "desc": "arXiv:2611.26880v1 Announce Type: new \nAbstract: The X-ray source X10 in the globular cluster 47 Tuc has been identified as a cataclysmic variable (CV). With a suggested 4.7 hour periodicity, and a soft X-ray spectrum, it appears to be an unusually X-ray luminous ($L_X=2.2\\times10^{32}$ erg s$^{-1}$",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0018bfe84962c855",
-      "title": "Disentangling Disk and Broad-Line Region Continuum Emission in a Sample of Active Galactic Nuclei",
-      "link": "https://arxiv.org/abs/2611.27051",
-      "desc": "arXiv:2611.27051v1 Announce Type: new \nAbstract: Recent continuum reverberation-mapping measurements of active galactic nuclei (AGNs) indicate that the inter-band time lags are significantly larger than those predicted by the light travel times across the standard thin model. In addition, the observ",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0007372a5ff49b27",
-      "title": "Dynamical friction on an extended satellite revisited",
-      "link": "https://arxiv.org/abs/2611.26820",
-      "desc": "arXiv:2611.26820v1 Announce Type: new \nAbstract: The original formulation of Chandrasekhar dynamical friction (DF) was developed for a point-like particle moving in a infinite and homogeneous medium. However, despite very useful order of magnitude estimates of the slowing-down time scales of a test ",
       "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
