@@ -1,8 +1,154 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T03:31:17.262Z",
+  "generatedAt": "2026-12-07T14:01:53.399Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001014c716c014e5",
+      "title": "Dec. 7, 1972: Apollo 17 launches",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-7-1972-apollo-17-launches",
+      "desc": "By the time Apollo 17 launched at on Dec. 7, 1972, NASA was already looking ahead. It was planning a first-ever joint mission with the USSR, preparing to launch the Skylab space station, and soliciting proposals from contractors for a new, reusable launch system dubbed the space shuttle. But even as",
+      "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000c6af57d6f76da",
+      "title": "If a star is ejected from its galaxy, could it take its planets along with it?",
+      "link": "https://www.astronomy.com/science/if-a-star-is-ejected-from-its-galaxy-could-it-take-its-planets-along-with-it",
+      "desc": "If a star is ejected from its galaxy for any reason, could it take some of its closer planets along with it? Joseph De BenedettoOxford, New Jersey Unlikely. The speed needed to escape the gravitational pull of the Milky Way is about 340 miles per second (550 kilometers per second) near the Sun. The ",
+      "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Mon, 07 Dec 2026 13:41:23 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0000485eeec742e8",
+      "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
+      "link": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
+      "desc": "Opponents in the U.S. and abroad are looking for ways to overturn the Federal Communications Commission's decision to grant SpaceX a license to deploy one million orbital data centers.",
+      "pubDate": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000a06bf56528ce6",
+      "title": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live",
+      "link": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+      "desc": "A new era of astronomy is set to begin today (Dec. 7), as NASA reveals the first images from its powerful Nancy Grace Roman Space Telescope.",
+      "pubDate": "Mon, 07 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001da970baa03809",
+      "title": "The Sky Today on Monday, December 7: The Moon joins Mercury before dawn",
+      "link": "https://www.astronomy.com/observing/the-sky-today-monday-december-7-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 6: Galaxy Perseus A glows Mercury is dropping lower day by day, hugging the horizon more closely when viewed at the same time each morning. Fortunately it’s also remained bright, which could help you find it even i",
+      "pubDate": "Mon, 07 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001fa19c5458a3e1",
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
+      "desc": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+      "pubDate": "Mon, 07 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000a15deee509b2e",
+      "title": "A Greener Anatahan",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
+      "desc": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "pubDate": "Mon, 07 Dec 2026 05:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0015514c23363de8",
       "title": "The Rise of Astrosociology: The Societal Benefits of Analog Missions",
@@ -17,6 +163,43 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00147b066903607a",
+      "title": "NASA to unveil first images from new wide-eyed space telescope",
+      "link": "https://phys.org/news/2026-12-nasa-unveil-images-wide-eyed.html",
+      "desc": "NASA is set to open a new, extra-wide window into the universe Monday when it releases the first images from the Nancy Grace Roman Space Telescope.",
+      "pubDate": "Mon, 07 Dec 2026 04:28:55 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "0019208385cc9ca8",
+      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+      "desc": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of researchers discovered that Neptune’s deep atmosphere appears significantly richer ",
+      "pubDate": "Mon, 07 Dec 2026 04:28:44 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
           "Science"
         ]
       }
@@ -37,6 +220,25 @@
           "Policy",
           "Law",
           "Industry"
+        ]
+      }
+    },
+    {
+      "id": "00085f9b42e95504",
+      "title": "Webb finds signs that hot Jupiters swallowed asteroid-like debris as they formed",
+      "link": "https://phys.org/news/2026-12-webb-hot-jupiters-swallowed-asteroid.html",
+      "desc": "\"Hot Jupiters\"—massive exoplanets that orbit their stars at really short distances—pose something of a challenge for models of planet formation. Planets form within a protoplanetary disk of gas and dust that surrounds the young star. Dust within the disk clumps, forming larger and larger structures ",
+      "pubDate": "Mon, 07 Dec 2026 03:00:02 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -132,6 +334,24 @@
       }
     },
     {
+      "id": "0015713c1d80c07f",
+      "title": "Astronomers are running out of time to study a bizarre giant planet",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
+      "desc": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve, but scientists only have until around 2033 to observe its transits.",
+      "pubDate": "Sun, 06 Dec 2026 16:13:51 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "001a804b2e637c34",
       "title": "The Sky Today on Sunday, December 6: Galaxy Perseus A glows",
       "link": "https://www.astronomy.com/observing/the-sky-today-sunday-december-6-2026",
@@ -145,25 +365,6 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00162ec8ccff5a92",
-      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
-      "desc": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanati",
-      "pubDate": "Sun, 06 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }
@@ -604,24 +805,6 @@
         "tags": [
           "NASA",
           "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Fri, 04 Dec 2026 14:10:37 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
           "Science"
         ]
       }
@@ -9036,196 +9219,6 @@
       "title": "Dynamical friction on an extended satellite revisited",
       "link": "https://arxiv.org/abs/2611.26820",
       "desc": "arXiv:2611.26820v1 Announce Type: new \nAbstract: The original formulation of Chandrasekhar dynamical friction (DF) was developed for a point-like particle moving in a infinite and homogeneous medium. However, despite very useful order of magnitude estimates of the slowing-down time scales of a test ",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001ec7fdf59f0e12",
-      "title": "Effects of Preionisation in Radiative Shocks IV. A Spectral Grid Library of fully Radiative Shock Models with Time--Dependent Precursor",
-      "link": "https://arxiv.org/abs/2611.26708",
-      "desc": "arXiv:2611.26708v1 Announce Type: new \nAbstract: Here we present an extensive set of shock models calculated using an improved version of the MAPPINGS shock and photoionization code. The new version of MAPPINGS, namely MAPPINGS V, has a greatly improved treatment of the precursor emission, a more ro",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00152154f82565e2",
-      "title": "Fast and accurate large-volume Lyman-$\\alpha$ forest mocks with three-dimensional U-Net trained on IllustrisTNG and FLAMINGO",
-      "link": "https://arxiv.org/abs/2611.27151",
-      "desc": "arXiv:2611.27151v1 Announce Type: new \nAbstract: The Lyman-$\\alpha$ forest probes matter structure at $z\\gtrsim2$, constraining baryon acoustic oscillations, neutrino masses, and dark matter properties. Interpreting current and upcoming spectroscopic surveys requires mock catalogues spanning Gpc-sca",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00187439923dcefe",
-      "title": "Features investigated: A detailed study of axion monodromy inflation using CLiENT",
-      "link": "https://arxiv.org/abs/2611.27265",
-      "desc": "arXiv:2611.27265v1 Announce Type: new \nAbstract: We investigate features in the primordial power spectrum from inflation, specifically those predicted by the axion monodromy model, using recent observational data. In order to compute posteriors, profile likelihoods and Bayesian evidence accurately f",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000fc4aec1e65317",
-      "title": "From Binary Wind to Radio Burst: Dispersion-Measure Evolution after Accretion-induced Collapse",
-      "link": "https://arxiv.org/abs/2611.26696",
-      "desc": "arXiv:2611.26696v1 Announce Type: new \nAbstract: Secular changes in the dispersion measures (DMs) of repeating fast radio bursts probe the source-local plasma. Such DM time variability has been interpreted with spherical, single-density-profile models. Accretion-induced collapse (AIC) of a white dwa",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00162d47f19df9e9",
-      "title": "Generative Bayesian modelling of radio antenna beams An application to the MeerKAT radio telescope",
-      "link": "https://arxiv.org/abs/2611.26713",
-      "desc": "arXiv:2611.26713v1 Announce Type: new \nAbstract: Accurate primary beam models are essential for high-fidelity calibration and imaging in radio astronomy. Traditional approaches either lack the ability to represent realistic antenna patterns (analytical models) or become computationally prohibitive t",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001c0fcd21768ddd",
-      "title": "Hard X-ray spectroscopy of a short-period asynchronous polar: IGR J19552+0044",
-      "link": "https://arxiv.org/abs/2611.27508",
-      "desc": "arXiv:2611.27508v1 Announce Type: new \nAbstract: IGR J19552+0044 is an asynchronous polar with a beat modulation of $\\approx2$ days due to $\\approx3$% spin-orbit asynchronism. We present the first hard X-ray properties of this system using a NuSTAR observation. Spectral modeling yields a shock tempe",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000be88d9ff9da78",
-      "title": "High-precision proper motions toward the Galactic bulge Baade's window from a decade of DECam observations",
-      "link": "https://arxiv.org/abs/2611.26961",
-      "desc": "arXiv:2611.26961v1 Announce Type: new \nAbstract: A complete characterization of the Galactic bulge stellar populations could offer important clues on the formation and evolution of our Galaxy. However, most bulge fields are hampered by high stellar crowding, strong interstellar extinction, and by he",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000f58b15e58b154",
-      "title": "IGRINS-2 Reveals an Oxygen-rich Dayside Atmosphere of WASP-12 b: Resolving the C/O Controversy",
-      "link": "https://arxiv.org/abs/2611.27082",
-      "desc": "arXiv:2611.27082v1 Announce Type: new \nAbstract: Recent studies have shown that measurements of hot-Jupiter atmospheric composition, including carbon-to-oxygen (C/O) and refractory-to-volatile (R/V) abundance ratios, provide powerful diagnostics of the chemistry and formation of gas giant planets. I",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000d2bcefefd8782",
-      "title": "Information-Criterion-Driven, Non-linear Deprojection of Angular Imaging Systematics for the SPHEREx Galaxy Clustering Sample",
-      "link": "https://arxiv.org/abs/2611.26864",
-      "desc": "arXiv:2611.26864v1 Announce Type: new \nAbstract: Imaging systematics that inject false, or suppress true, galaxy clustering signals are of primary concern for current- and next-generation galaxy surveys, such as the Spectro-Photometer for the History of the Universe, Epoch of Reionization, and Ices ",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0010a8c26ecd6b95",
-      "title": "Interstellar extinction estimates for nearly 90 million stars based on synthetic photometry from Gaia XP spectra",
-      "link": "https://arxiv.org/abs/2611.27303",
-      "desc": "arXiv:2611.27303v1 Announce Type: new \nAbstract: Accurate stellar extinction measurements are essential for recovering intrinsic stellar properties and investigating the three-dimensional distribution of interstellar dust. We present reddening estimates for 87,270,425 stars using synthetic SMSS gri ",
       "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {

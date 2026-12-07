@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-07T03:31:09.577Z",
-  "lastRunId": "run-1796614267682-gz0p0g",
+  "lastUpdated": "2026-12-07T14:01:47.253Z",
+  "lastRunId": "run-1796652104886-fyli89",
   "stats": {
-    "totalStories": 2298,
-    "lastRunAdded": 2
+    "totalStories": 2309,
+    "lastRunAdded": 11
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"0dc04226bd7d9cf92f2dfc56ab387dff\"",
-    "https://www.universetoday.com/feed": "W/\"6b161cec-7862\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"0dc04226bd7d9cf92f2dfc56ab387dff\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"3e47caf1642a5381afd9f852190641a4\"",
+    "https://www.universetoday.com/feed": "W/\"6b16b7aa-7862\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"3e47caf1642a5381afd9f852190641a4\"",
     "http://arxiv.org/rss/astro-ph": "6b18a8ff20718261c4062f57c2b336992175d52993c69a44e4681dcb4149bdb3",
-    "https://spacenews.com/feed/": "W/\"34e7e74e1be6b71e898301dd9f40fad2\"",
-    "https://www.astronomy.com/feed/": "W/\"47ca8cc35e4e76ae1ccd43936c377c3d\"",
+    "https://spacenews.com/feed/": "W/\"89a67540d90e2cbbf1052d96fbbdd47b\"",
+    "https://www.astronomy.com/feed/": "W/\"3566c431c83e033e8f4232779314bb20\"",
     "https://spacepolicyonline.com/feed/": "\"eedaeb2c7775b0c1b09567562a58ebbc\""
   },
   "articles": {
@@ -27591,6 +27591,138 @@
       "archivedDate": "2026-12-07",
       "collection": "morning",
       "archivedAt": "2026-12-07T03:31:09.577Z"
+    },
+    "001014c716c014e5": {
+      "id": "001014c716c014e5",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-7-1972-apollo-17-launches",
+      "title": "Dec. 7, 1972: Apollo 17 launches",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-07",
+      "collection": "morning",
+      "archivedAt": "2026-12-07T14:01:47.253Z"
+    },
+    "000c6af57d6f76da": {
+      "id": "000c6af57d6f76da",
+      "canonicalUrl": "https://www.astronomy.com/science/if-a-star-is-ejected-from-its-galaxy-could-it-take-its-planets-along-with-it",
+      "title": "If a star is ejected from its galaxy, could it take its planets along with it?",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-07",
+      "collection": "morning",
+      "archivedAt": "2026-12-07T14:01:47.253Z"
+    },
+    "0000485eeec742e8": {
+      "id": "0000485eeec742e8",
+      "canonicalUrl": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
+      "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Space Industry & Policy",
+      "pubDate": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-07",
+      "collection": "morning",
+      "archivedAt": "2026-12-07T14:01:47.253Z"
+    },
+    "000a06bf56528ce6": {
+      "id": "000a06bf56528ce6",
+      "canonicalUrl": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+      "title": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 07 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-07",
+      "collection": "morning",
+      "archivedAt": "2026-12-07T14:01:47.253Z"
+    },
+    "001da970baa03809": {
+      "id": "001da970baa03809",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-monday-december-7-2026",
+      "title": "The Sky Today on Monday, December 7: The Moon joins Mercury before dawn",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 07 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-07",
+      "collection": "morning",
+      "archivedAt": "2026-12-07T14:01:47.253Z"
+    },
+    "001fa19c5458a3e1": {
+      "id": "001fa19c5458a3e1",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Mon, 07 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-07",
+      "collection": "morning",
+      "archivedAt": "2026-12-07T14:01:47.253Z"
+    },
+    "000a15deee509b2e": {
+      "id": "000a15deee509b2e",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
+      "title": "A Greener Anatahan",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Mon, 07 Dec 2026 05:00:00 +0000",
+      "archivedDate": "2026-12-07",
+      "collection": "morning",
+      "archivedAt": "2026-12-07T14:01:47.253Z"
+    },
+    "00147b066903607a": {
+      "id": "00147b066903607a",
+      "canonicalUrl": "https://phys.org/news/2026-12-nasa-unveil-images-wide-eyed.html",
+      "title": "NASA to unveil first images from new wide-eyed space telescope",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 07 Dec 2026 04:28:55 EST",
+      "archivedDate": "2026-12-07",
+      "collection": "morning",
+      "archivedAt": "2026-12-07T14:01:47.253Z"
+    },
+    "0019208385cc9ca8": {
+      "id": "0019208385cc9ca8",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Mon, 07 Dec 2026 04:28:44 EST",
+      "archivedDate": "2026-12-07",
+      "collection": "morning",
+      "archivedAt": "2026-12-07T14:01:47.253Z"
+    },
+    "00085f9b42e95504": {
+      "id": "00085f9b42e95504",
+      "canonicalUrl": "https://phys.org/news/2026-12-webb-hot-jupiters-swallowed-asteroid.html",
+      "title": "Webb finds signs that hot Jupiters swallowed asteroid-like debris as they formed",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 07 Dec 2026 03:00:02 EST",
+      "archivedDate": "2026-12-07",
+      "collection": "morning",
+      "archivedAt": "2026-12-07T14:01:47.253Z"
+    },
+    "0015713c1d80c07f": {
+      "id": "0015713c1d80c07f",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
+      "title": "Astronomers are running out of time to study a bizarre giant planet",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 06 Dec 2026 16:13:51 EST",
+      "archivedDate": "2026-12-07",
+      "collection": "morning",
+      "archivedAt": "2026-12-07T14:01:47.253Z"
     }
   }
 }
