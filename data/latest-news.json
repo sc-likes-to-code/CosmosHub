@@ -1,8 +1,45 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T22:27:33.893Z",
+  "generatedAt": "2026-12-07T03:31:17.262Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0015514c23363de8",
+      "title": "The Rise of Astrosociology: The Societal Benefits of Analog Missions",
+      "link": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions",
+      "desc": "In its latest newsletter, the Astrosociology Research Institute (ARI) shares stories that show how analog astronaut missions could have broader societal benefits. The missions not only prepare potential astronauts for space exploration but could also lead to a brighter future here on Earth.",
+      "pubDate": "Sun, 06 Dec 2026 23:52:44 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0012660078650669",
+      "title": "What’s Happening in Space Policy December 6-12, 2026",
+      "link": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-6-12-2026",
+      "desc": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 6-12, 2026 and any insight we can offer about them. The House and Senate are in session […]",
+      "pubDate": "Sun, 06 Dec 2026 22:40:40 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
     {
       "id": "0004cdfc7eeb1fc9",
       "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
@@ -3612,25 +3649,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "0019b6e8fa5c3015",
-      "title": "What’s Happening in Space Policy November 29-December 5, 2026",
-      "link": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026",
-      "desc": "Here is SpacePolicyOnline.com’s list of space policy events for the week of November 29-December 5, 2026 and any insight we can offer about them. The House and Senate are in […]",
-      "pubDate": "Sun, 29 Nov 2026 18:38:06 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
         ]
       }
     },
@@ -9208,25 +9226,6 @@
       "title": "Interstellar extinction estimates for nearly 90 million stars based on synthetic photometry from Gaia XP spectra",
       "link": "https://arxiv.org/abs/2611.27303",
       "desc": "arXiv:2611.27303v1 Announce Type: new \nAbstract: Accurate stellar extinction measurements are essential for recovering intrinsic stellar properties and investigating the three-dimensional distribution of interstellar dust. We present reddening estimates for 87,270,425 stars using synthetic SMSS gri ",
-      "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0006f478a0bc5d84",
-      "title": "Kinetic Sunyaev Zel'dovich Velocity Reconstruction Using Vision Transformers",
-      "link": "https://arxiv.org/abs/2611.26822",
-      "desc": "arXiv:2611.26822v1 Announce Type: new \nAbstract: Kinetic Sunyaev Zel'dovich (kSZ) velocity reconstruction uses correlations between maps of the cosmic microwave background (CMB) and a tracer of large scale structure (LSS) to infer the large-scale peculiar velocity field. Standard approaches to kSZ v",
       "pubDate": "Mon, 23 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
