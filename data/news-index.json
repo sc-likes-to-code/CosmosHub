@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-08T03:31:08.425Z",
-  "lastRunId": "run-1796700665761-3w5ko8",
+  "lastUpdated": "2026-12-08T04:33:12.618Z",
+  "lastRunId": "run-1796704390570-lmmvnu",
   "stats": {
-    "totalStories": 2390,
-    "lastRunAdded": 77
+    "totalStories": 2391,
+    "lastRunAdded": 1
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"0995a29b9d672837585461c9ff95508f\"",
-    "https://www.universetoday.com/feed": "W/\"6b176ec7-77b0\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"d2dd4fb01d016624bf1568d11d9fc410\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"1d2c9cc542f04457f6e06094185bd196\"",
+    "https://www.universetoday.com/feed": "W/\"6b177c7d-77b0\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"be0a42047cb3dab5da42ce130f5c02db\"",
     "http://arxiv.org/rss/astro-ph": "09c90a16d01b02556e1ee1d963f5f1287278c9404dc6db86d1e0d84caf5f8c09",
     "https://spacenews.com/feed/": "W/\"2dac4efc76037b0f396f5f5800d23805\"",
     "https://www.astronomy.com/feed/": "W/\"7523b8b016f3735cee78a4ebfc88fab7\"",
@@ -28695,6 +28695,18 @@
       "archivedDate": "2026-12-08",
       "collection": "morning",
       "archivedAt": "2026-12-08T03:31:08.425Z"
+    },
+    "00075c24d4359528": {
+      "id": "00075c24d4359528",
+      "canonicalUrl": "https://phys.org/news/2026-12-nasa-dart-mission-huge-crater.html",
+      "title": "NASA's DART mission created a huge crater on the asteroid Dimorphos",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 07 Dec 2026 23:20:02 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "evening",
+      "archivedAt": "2026-12-08T04:33:12.618Z"
     }
   }
 }

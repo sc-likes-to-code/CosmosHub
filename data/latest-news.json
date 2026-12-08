@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T03:31:17.830Z",
+  "generatedAt": "2026-12-08T04:33:18.246Z",
   "count": 500,
   "articles": [
     {
@@ -334,6 +334,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "00075c24d4359528",
+      "title": "NASA's DART mission created a huge crater on the asteroid Dimorphos",
+      "link": "https://phys.org/news/2026-12-nasa-dart-mission-huge-crater.html",
+      "desc": "NASA's DART (Double Asteroid Redirection Test) mission was simple. It wasn't meant to study its target, Dimorphos. It was meant to slam into it and see what would happen.",
+      "pubDate": "Mon, 07 Dec 2026 23:20:02 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9235,24 +9254,6 @@
         "tags": [
           "NASA",
           "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0016babf800cc697",
-      "title": "Why Mega-Constellations Have a Hidden Space Junk Blind Spot",
-      "link": "https://www.universetoday.com/articles/why-mega-constellations-have-a-hidden-space-junk-blind-spot",
-      "desc": "We are consistently launching more and more stuff into space. As of now, space agencies track more than 30,000 objects larger than a softball, with an expected one million more bullet-sized pieces of debris orbiting Earth that are too small to spot from the ground.. Government agencies and private c",
-      "pubDate": "Tue, 24 Nov 2026 15:43:59 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
           "Science"
         ]
       }
