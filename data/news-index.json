@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-08T14:48:53.194Z",
-  "lastRunId": "run-1796741330623-g82w9v",
+  "lastUpdated": "2026-12-08T15:31:10.853Z",
+  "lastRunId": "run-1796743869224-0ivq9t",
   "stats": {
-    "totalStories": 2408,
-    "lastRunAdded": 17
+    "totalStories": 2412,
+    "lastRunAdded": 4
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"c5b6c07b6a3a6a76f23ecc993d9b1716\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"e3482815011109c5818504d42dcf944c\"",
     "https://www.universetoday.com/feed": "W/\"6b18174c-77e4\"",
     "https://blogs.nasa.gov/stationreport/feed/": "W/\"c5b6c07b6a3a6a76f23ecc993d9b1716\"",
     "http://arxiv.org/rss/astro-ph": "09c90a16d01b02556e1ee1d963f5f1287278c9404dc6db86d1e0d84caf5f8c09",
-    "https://spacenews.com/feed/": "W/\"e6c0d4f40f1d4f953882a9518b588ac0\"",
-    "https://www.astronomy.com/feed/": "W/\"542eebc127737c0b7692948ff422cdf6\"",
+    "https://spacenews.com/feed/": "W/\"b73219ae61dc886e1ca510a90cfb6495\"",
+    "https://www.astronomy.com/feed/": "W/\"c8eacb0a23a187c52c3eb122492e638c\"",
     "https://spacepolicyonline.com/feed/": "\"86bc45290b9e67b3abed9080979ee596\""
   },
   "articles": {
@@ -28911,6 +28911,54 @@
       "archivedDate": "2026-12-08",
       "collection": "morning",
       "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "001cbbf7a5f0aef1": {
+      "id": "001cbbf7a5f0aef1",
+      "canonicalUrl": "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026",
+      "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 08 Dec 2026 15:00:00 +0000",
+      "archivedDate": "2026-12-08",
+      "collection": "evening",
+      "archivedAt": "2026-12-08T15:31:10.853Z"
+    },
+    "0019d483b5d19f65": {
+      "id": "0019d483b5d19f65",
+      "canonicalUrl": "https://phys.org/news/2026-12-zapping-moon-dirt-electricity-future.html",
+      "title": "Zapping moon dirt with electricity could keep future astronauts breathing",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Fri, 04 Dec 2026 11:40:09 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "evening",
+      "archivedAt": "2026-12-08T15:31:10.853Z"
+    },
+    "00135fef2e4ddf9a": {
+      "id": "00135fef2e4ddf9a",
+      "canonicalUrl": "https://phys.org/news/2026-12-eyes-nasa-great-space-telescope.html",
+      "title": "Designing the 'eyes' of NASA's next great space telescope",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 04 Dec 2026 11:10:01 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "evening",
+      "archivedAt": "2026-12-08T15:31:10.853Z"
+    },
+    "0018d29691b13d46": {
+      "id": "0018d29691b13d46",
+      "canonicalUrl": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html",
+      "title": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Thu, 03 Dec 2026 20:00:04 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "evening",
+      "archivedAt": "2026-12-08T15:31:10.853Z"
     }
   }
 }

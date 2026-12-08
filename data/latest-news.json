@@ -1,8 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T14:49:01.548Z",
+  "generatedAt": "2026-12-08T15:31:18.256Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001cbbf7a5f0aef1",
+      "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
+      "link": "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026",
+      "desc": "The first images from the Roman Space Telescope have been dropped and this one of the Carina Nebula Complex really blew our minds.",
+      "pubDate": "Tue, 08 Dec 2026 15:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "0011c00ce79f3e74",
       "title": "Dec. 8, 1990 & 1992: Galileo flies by Earth (twice)",
@@ -113,7 +131,7 @@
     },
     {
       "id": "000b4fe7ae0d9945",
-      "title": "‘We have a working telescope’: NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
+      "title": "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
       "link": "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
       "desc": "NASA chief Jared Isaacman said he went through a gamut of emotions in the leadup to the Dec. 7 unveiling of the first science images from the Nancy Grace Roman Space Telescope.",
       "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
@@ -9233,24 +9251,6 @@
         "cardClass": "spacedotcom",
         "tags": [
           "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001e71eac837532d",
-      "title": "A Brief-ish History of METI. Part IV: Millennial METI Experiments",
-      "link": "https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-iv-millennial-meti-experiments",
-      "desc": "We continue with the history of METI with a look at public attempts to send messages to the cosmos around the turn of the century.",
-      "pubDate": "Tue, 24 Nov 2026 22:45:31 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
           "Science"
         ]
       }
