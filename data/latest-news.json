@@ -1,8 +1,263 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T04:33:18.246Z",
+  "generatedAt": "2026-12-08T14:49:01.548Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0011c00ce79f3e74",
+      "title": "Dec. 8, 1990 & 1992: Galileo flies by Earth (twice)",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-8-1990-1992-galileo-flies-by-earth-twice",
+      "desc": "On Oct. 18, 1989, the Galileo spacecraft launched aboard Space Shuttle Atlantis, the first step in its journey to Jupiter. Although the original plan for Galileo had been a direct path to the gas giant, the booster that would have powered that journey was canceled after the Challenger disaster, due ",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0014d7c0d300b8c2",
+      "title": "Future NASA missions face safety and success risks after Goddard cuts, report says",
+      "link": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
+      "desc": "A congressionally mandated assessment warns that workforce reductions and accelerated campus consolidation have weakened NASA Goddard's scientific and technical capabilities.",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001de984106b2fb8",
+      "title": "How to build a travel astroimaging rig",
+      "link": "https://www.astronomy.com/observing/how-to-build-a-travel-astroimaging-rig",
+      "desc": "With the state of light pollution these days, getting good astrophotos can require going to dark places. But having an imaging rig you can travel with will make dark-sky trips much easier. Here are some tips for building an effective travel rig. The right tools First, consider weight and size. The m",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Tue, 08 Dec 2026 13:28:19 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000ce9c31b0f590d",
+      "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
+      "link": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
+      "desc": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions. Quite how they get there has been something of a mystery, one which may now be solved.",
+      "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000d27fe30d0e931",
+      "title": "A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years",
+      "link": "https://www.universetoday.com/articles/a-nuclear-powered-starship-mission-could-bring-back-pieces-of-enceladus-in-under-20-years",
+      "desc": "New mission concepts are always fun to cover, and today we’re going to look at a new proposal from a team led by Steven Olesen of NASA’s Glenn Research Center called the Saturn Enceladus Return Explorer with Nuclear Electric Propulsion – SERENE. This ambitious project answers the Decadal Survey’s ca",
+      "pubDate": "Tue, 08 Dec 2026 12:15:27 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000b4fe7ae0d9945",
+      "title": "‘We have a working telescope’: NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
+      "link": "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
+      "desc": "NASA chief Jared Isaacman said he went through a gamut of emotions in the leadup to the Dec. 7 unveiling of the first science images from the Nancy Grace Roman Space Telescope.",
+      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00093a5ac7e5401e",
+      "title": "The Sky Today on Tuesday, December 8: Io and Europa cross Jupiter",
+      "link": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-8-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 7: The Moon joins Mercury before dawn Io and Europa cross Jupiter with their shadows overnight tonight. The show starts at 1:15 A.M. EST, already early on the 8th in the Eastern and Central time zones, and still la",
+      "pubDate": "Tue, 08 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00102f78b18e72fe",
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope",
+      "desc": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+      "pubDate": "Tue, 08 Dec 2026 08:16:43 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0007e3f3e71135e0",
+      "title": "Nancy Grace Roman's first images: Surprises and discoveries everywhere",
+      "link": "https://phys.org/news/2026-12-nancy-grace-roman-images-discoveries.html",
+      "desc": "Run out and buy a larger computer monitor.",
+      "pubDate": "Tue, 08 Dec 2026 08:48:31 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001dfffdfd8768b0",
+      "title": "Saturn’s icy moon may be making alien life easier to find",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+      "desc": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If lif",
+      "pubDate": "Tue, 08 Dec 2026 08:42:23 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00064c56d80248f1",
+      "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+      "desc": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds across the solar system",
+      "pubDate": "Tue, 08 Dec 2026 07:49:00 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000d3e66521f8258",
+      "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+      "desc": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could help reveal how precious elements are created and distributed throughout our galaxy.",
+      "pubDate": "Tue, 08 Dec 2026 07:19:50 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0005650ae28cb788",
+      "title": "A dip in the Big Bang's afterglow reveals a giant pool of hot gas around a distant quasar pair",
+      "link": "https://phys.org/news/2026-12-dip-big-afterglow-reveals-giant.html",
+      "desc": "Supermassive black holes supply their energy to the surrounding gas, either heating it or expelling it, and thereby alter how their host galaxies grow. But this has rarely been measured directly for a single actively feeding black hole. A new study may shed light on how supermassive black holes shap",
+      "pubDate": "Tue, 08 Dec 2026 06:40:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
     {
       "id": "0003b9d8d1369d2c",
       "title": "How to watch 'Klara and the Sun' online — stream the Kazuo Ishiguro adaptation from anywhere",
@@ -37,6 +292,44 @@
           "Policy",
           "Law",
           "Industry"
+        ]
+      }
+    },
+    {
+      "id": "001e08bcdf54959a",
+      "title": "NASA is unveiling its Roman Space Telescope's first images soon—before that, they must be taken, processed and chosen",
+      "link": "https://phys.org/news/2026-12-nasa-unveiling-roman-space-telescope.html",
+      "desc": "NASA is scheduled to release the first images of space taken by the Nancy Grace Roman Space Telescope at 3:30 p.m. EST on Dec. 7, 2026. Over the telescope's planned five-year mission, astronomers will use images like these to answer long-standing questions about phenomena such as dark matter—which m",
+      "pubDate": "Tue, 08 Dec 2026 04:55:32 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001d2eb3c47729bc",
+      "title": "First pictures from NASA's Roman Space Telescope reveal the vast beauty of the universe",
+      "link": "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
+      "desc": "NASA's newest space telescope is revealing the grandeur and vastness of the universe like never before.",
+      "pubDate": "Tue, 08 Dec 2026 04:52:47 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -338,6 +631,25 @@
       }
     },
     {
+      "id": "0004af36e72f3449",
+      "title": "Black hole signal is real but not from the 'point of no return,' study suggests",
+      "link": "https://phys.org/news/2026-12-black-hole-real.html",
+      "desc": "Astronomers from the University of Cambridge have confirmed a faint signal from colliding black holes but say it cannot be used to probe the event horizon—a black hole's \"point of no return\"—as a recent study suggested.",
+      "pubDate": "Tue, 08 Dec 2026 00:10:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "00075c24d4359528",
       "title": "NASA's DART mission created a huge crater on the asteroid Dimorphos",
       "link": "https://phys.org/news/2026-12-nasa-dart-mission-huge-crater.html",
@@ -523,6 +835,24 @@
       }
     },
     {
+      "id": "0003f7f6db05ac2f",
+      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+      "desc": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a h",
+      "pubDate": "Mon, 07 Dec 2026 19:42:14 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "001014c716c014e5",
       "title": "Dec. 7, 1972: Apollo 17 launches",
       "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-7-1972-apollo-17-launches",
@@ -546,24 +876,6 @@
       "link": "https://www.astronomy.com/science/if-a-star-is-ejected-from-its-galaxy-could-it-take-its-planets-along-with-it",
       "desc": "If a star is ejected from its galaxy for any reason, could it take some of its closer planets along with it? Joseph De BenedettoOxford, New Jersey Unlikely. The speed needed to escape the gravitational pull of the Milky Way is about 340 miles per second (550 kilometers per second) near the Sun. The ",
       "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Mon, 07 Dec 2026 13:41:23 +0000",
       "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Astronomy Magazine",
@@ -665,25 +977,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "001fa19c5458a3e1",
-      "title": "APOD: 2026 December 7 – Deep Andromeda",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
-      "desc": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
-      "pubDate": "Mon, 07 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -8958,302 +9251,6 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000d2b8ad748141c",
-      "title": "On this day in space! Nov. 24, 1947: The US Navy launches the 1st Aerobee sounding rocket, but it didn't reach space",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-24-2026",
-      "desc": "On Nov. 24, 1947, the U.S. Navy launched the first Aerobee rocket into the sky, but it never reached space. Here's why it mattered.",
-      "pubDate": "Tue, 24 Nov 2026 21:47:34 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00033d5f83526f4d",
-      "title": "White House Requests Billions for NASA, Golden Dome in Next CR",
-      "link": "https://spacepolicyonline.com/news/white-house-requests-billions-for-nasa-golden-dome-in-next-cr",
-      "desc": "Last night the White House sent Congress a list of funding it wants included in a new Continuing Resolution (CR) that would keep the government open after the current CR […]",
-      "pubDate": "Tue, 24 Nov 2026 21:16:54 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
-        ]
-      }
-    },
-    {
-      "id": "0013039e1c1fce0d",
-      "title": "NASA+ Content Coming to Big Screen at Greenbelt, Maryland Cinema",
-      "link": "https://www.nasa.gov/nasa/nasa-content-coming-to-big-screen-at-greenbelt-maryland-cinema",
-      "desc": "NASA announced Monday that NASA+ content has found its first theatrical home at The Greenbelt Cinema in Greenbelt, Maryland, expanding the agency’s reach across major viewing platforms and bringing space even closer to home. “The National Aeronautics and Space Act of 1958 calls us to share our story",
-      "pubDate": "Tue, 24 Nov 2026 21:14:36 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000fe0770b0e539f",
-      "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
-      "link": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture",
-      "desc": "NASA completed a major review for Space Reactor-1 (SR-1) Freedom and locked in key elements of the spacecraft, which is targeted to launch in 2028 and demonstrate nuclear electric propulsion in deep space for the first time.   Experts from across the agency, the U.S. Department of Energy (DOE), and ",
-      "pubDate": "Tue, 24 Nov 2026 21:04:32 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0008825ead0537d5",
-      "title": "'Blade Runner 2099' executive producers talk architectural easter eggs and franchise continuity for Prime Video's new sci-fi series (interview)",
-      "link": "https://www.space.com/entertainment/blade-runner-2099-executive-producers-talk-architectural-easter-eggs-and-franchise-continuity-for-prime-videos-new-sci-fi-series-interview",
-      "desc": "'Today, sitting here in November of 2026, the world is catching up quicker to the world of 'Blade Runner.''",
-      "pubDate": "Tue, 24 Nov 2026 21:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0012bd0afbe16eed",
-      "title": "A Gigantic Stellar Eruption Spreads Planetary Material Into Space",
-      "link": "https://www.universetoday.com/articles/a-gigantic-stellar-eruption-spreads-planetary-material-into-space",
-      "desc": "Asymptotic Giant Branch (AGB) stars spread heavy elements into space with their stellar winds. This material eventually forms more stars, and even rocky planets like ours. For a long time, astronomers thought this important mass-loss was driven by stellar winds. But new research shows how magnetic f",
-      "pubDate": "Tue, 24 Nov 2026 20:08:06 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000a13f18eeae591",
-      "title": "Amateur Astronomer? Be a Kilonova Catcher!",
-      "link": "https://science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher",
-      "desc": "Neutron stars are the ultra-dense, city-sized leftovers of dead stars. When they collide, they can release a brief flash of light called a kilonova. These immensely powerful events forge much of the universe’s gold, platinum and other heavy elements. Since a kilonova fades within days, astronomers h",
-      "pubDate": "Tue, 24 Nov 2026 19:19:52 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00129f352638feb8",
-      "title": "1st-ever detection of a dying star's 'final nuclear heartbeat' challenges what we know about our sun's eventual death",
-      "link": "https://www.space.com/astronomy/stars/1st-ever-detection-of-a-dying-stars-final-nuclear-heartbeat-challenges-what-we-know-about-our-suns-eventual-death",
-      "desc": "Astronomers have caught a rare transitional phase at the end of a star's life, a fossilized remnant of stellar death throes, that could change our picture of the sun's final days.",
-      "pubDate": "Tue, 24 Nov 2026 19:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00085e81778c7d5a",
-      "title": "AGU Hyperwall Schedule",
-      "link": "https://science.nasa.gov/earth/agu-hyperwall-schedule",
-      "desc": "American Geophysical Union (AGU) 2026 Join NASA in the Exhibit Hall (Booth #525) for Hyperwall Storytelling by NASA experts. Full Hyperwall Agenda below. TUESDAY, NOVEMBER 17 10:30 AMHigh Resolution Hydrology Simulations and Agentic Super Intelligence Interfaces for Mapping Water Availability and Ex",
-      "pubDate": "Tue, 24 Nov 2026 18:55:42 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000d8ee738a8a273",
-      "title": "Webb Reveals New Details in Supernova Remnant",
-      "link": "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant",
-      "desc": "NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopeia A (Cas A) in this high-resolution, mid-infrared image released on Nov. 23, 2026. Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and will eventually seed a new gen",
-      "pubDate": "Tue, 24 Nov 2026 16:51:27 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000a59de5c6516af",
-      "title": "A star's 'obliquity' likely has little impact on a given planet's habitability",
-      "link": "https://phys.org/news/2026-11-star-obliquity-impact-planet-habitability.html",
-      "desc": "A star's axial tilt as it relates to the circumstellar disk that surrounds it is known as stellar obliquity. Over space and time, there are a myriad of solar-type stars with all sorts of obliquities. But the question heretofore has always been what effect a given star's initial obliquity has on the ",
-      "pubDate": "Tue, 24 Nov 2026 22:20:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0016379af8965d33",
-      "title": "A Dark Energy Camera Portrait of the Betta Fish Nebula",
-      "link": "https://www.universetoday.com/articles/a-dark-energy-camera-portrait-of-the-betta-fish-nebula",
-      "desc": "The Betta Fish Nebula is a supernova remnant almost 7,000 light years away. It consists of the cast off layers of a star that exploded as a supernova. When those layers slammed into the interstellar medium, the energy of the shock lit them up. The DECam has captured the best image of the Betta Fish ",
-      "pubDate": "Tue, 24 Nov 2026 16:21:06 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001002dba5d866c1",
-      "title": "Phaethon’s fiery folly",
-      "link": "https://www.astronomy.com/observing/phaethons-fiery-folly",
-      "desc": "Even the best-laid plans can require a bit of luck to execute. During the solar eclipse of Aug. 12, 2026, in which parts of Iceland, Portugal, and Spain experienced totality, much of western Europe enjoyed a substantial partial eclipse. Astrophotographer Alexandre Tournay set up near Brussels to cap",
-      "pubDate": "Tue, 24 Nov 2026 16:17:39 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001eb98f7d971a05",
-      "title": "Astronomers catch ‘galaxy-killing’ wind in the act",
-      "link": "https://www.astronomy.com/science/astronomers-catch-galaxy-killing-wind-in-the-act",
-      "desc": "The early universe is littered with galaxies that no longer form stars. Their early growth may hold a clue to their deaths.\nThe post Astronomers catch ‘galaxy-killing’ wind in the act appeared first on Astronomy Magazine.",
-      "pubDate": "Tue, 24 Nov 2026 16:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001968841b6046e0",
-      "title": "Physicists just sent an unblockable message through a brick wall using gravity",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
-      "desc": "Scientists have successfully transmitted a message through a brick wall using nothing but gravity, an old elevator, and an incredibly sensitive detector. By moving a massive counterweight between two positions, researchers encoded the word \"Gravity\" into tiny changes in gravitational pull. Unlike Wi",
-      "pubDate": "Tue, 24 Nov 2026 21:29:38 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001cf2b596ea5cf1",
-      "title": "NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes",
-      "link": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes",
-      "desc": "Science instruments for NASA’s Dragonfly are starting to arrive at the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, where the car-sized rotorcraft is coming together for its mission to explore Saturn’s largest moon, Titan. First to check in: DragonCam, which consists of seven ",
-      "pubDate": "Tue, 24 Nov 2026 15:44:38 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }

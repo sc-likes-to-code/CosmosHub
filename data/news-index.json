@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-08T04:33:12.618Z",
-  "lastRunId": "run-1796704390570-lmmvnu",
+  "lastUpdated": "2026-12-08T14:48:53.194Z",
+  "lastRunId": "run-1796741330623-g82w9v",
   "stats": {
-    "totalStories": 2391,
-    "lastRunAdded": 1
+    "totalStories": 2408,
+    "lastRunAdded": 17
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"1d2c9cc542f04457f6e06094185bd196\"",
-    "https://www.universetoday.com/feed": "W/\"6b177c7d-77b0\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"be0a42047cb3dab5da42ce130f5c02db\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"c5b6c07b6a3a6a76f23ecc993d9b1716\"",
+    "https://www.universetoday.com/feed": "W/\"6b18174c-77e4\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"c5b6c07b6a3a6a76f23ecc993d9b1716\"",
     "http://arxiv.org/rss/astro-ph": "09c90a16d01b02556e1ee1d963f5f1287278c9404dc6db86d1e0d84caf5f8c09",
-    "https://spacenews.com/feed/": "W/\"2dac4efc76037b0f396f5f5800d23805\"",
-    "https://www.astronomy.com/feed/": "W/\"7523b8b016f3735cee78a4ebfc88fab7\"",
+    "https://spacenews.com/feed/": "W/\"e6c0d4f40f1d4f953882a9518b588ac0\"",
+    "https://www.astronomy.com/feed/": "W/\"542eebc127737c0b7692948ff422cdf6\"",
     "https://spacepolicyonline.com/feed/": "\"86bc45290b9e67b3abed9080979ee596\""
   },
   "articles": {
@@ -28707,6 +28707,210 @@
       "archivedDate": "2026-12-08",
       "collection": "evening",
       "archivedAt": "2026-12-08T04:33:12.618Z"
+    },
+    "0011c00ce79f3e74": {
+      "id": "0011c00ce79f3e74",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-8-1990-1992-galileo-flies-by-earth-twice",
+      "title": "Dec. 8, 1990 & 1992: Galileo flies by Earth (twice)",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "0014d7c0d300b8c2": {
+      "id": "0014d7c0d300b8c2",
+      "canonicalUrl": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
+      "title": "Future NASA missions face safety and success risks after Goddard cuts, report says",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "001de984106b2fb8": {
+      "id": "001de984106b2fb8",
+      "canonicalUrl": "https://www.astronomy.com/observing/how-to-build-a-travel-astroimaging-rig",
+      "title": "How to build a travel astroimaging rig",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "000ce9c31b0f590d": {
+      "id": "000ce9c31b0f590d",
+      "canonicalUrl": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
+      "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "000d27fe30d0e931": {
+      "id": "000d27fe30d0e931",
+      "canonicalUrl": "https://www.universetoday.com/articles/a-nuclear-powered-starship-mission-could-bring-back-pieces-of-enceladus-in-under-20-years",
+      "title": "A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 08 Dec 2026 12:15:27 +0000",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "000b4fe7ae0d9945": {
+      "id": "000b4fe7ae0d9945",
+      "canonicalUrl": "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
+      "title": "‘We have a working telescope’: NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "00093a5ac7e5401e": {
+      "id": "00093a5ac7e5401e",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-8-2026",
+      "title": "The Sky Today on Tuesday, December 8: Io and Europa cross Jupiter",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 08 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "00102f78b18e72fe": {
+      "id": "00102f78b18e72fe",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope",
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 08 Dec 2026 08:16:43 +0000",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "0007e3f3e71135e0": {
+      "id": "0007e3f3e71135e0",
+      "canonicalUrl": "https://phys.org/news/2026-12-nancy-grace-roman-images-discoveries.html",
+      "title": "Nancy Grace Roman's first images: Surprises and discoveries everywhere",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Tue, 08 Dec 2026 08:48:31 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "001dfffdfd8768b0": {
+      "id": "001dfffdfd8768b0",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+      "title": "Saturn’s icy moon may be making alien life easier to find",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Tue, 08 Dec 2026 08:42:23 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "00064c56d80248f1": {
+      "id": "00064c56d80248f1",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+      "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Tue, 08 Dec 2026 07:49:00 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "000d3e66521f8258": {
+      "id": "000d3e66521f8258",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+      "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 08 Dec 2026 07:19:50 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "0005650ae28cb788": {
+      "id": "0005650ae28cb788",
+      "canonicalUrl": "https://phys.org/news/2026-12-dip-big-afterglow-reveals-giant.html",
+      "title": "A dip in the Big Bang's afterglow reveals a giant pool of hot gas around a distant quasar pair",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 08 Dec 2026 06:40:01 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "001e08bcdf54959a": {
+      "id": "001e08bcdf54959a",
+      "canonicalUrl": "https://phys.org/news/2026-12-nasa-unveiling-roman-space-telescope.html",
+      "title": "NASA is unveiling its Roman Space Telescope's first images soon—before that, they must be taken, processed and chosen",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 08 Dec 2026 04:55:32 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "001d2eb3c47729bc": {
+      "id": "001d2eb3c47729bc",
+      "canonicalUrl": "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
+      "title": "First pictures from NASA's Roman Space Telescope reveal the vast beauty of the universe",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 08 Dec 2026 04:52:47 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "0004af36e72f3449": {
+      "id": "0004af36e72f3449",
+      "canonicalUrl": "https://phys.org/news/2026-12-black-hole-real.html",
+      "title": "Black hole signal is real but not from the 'point of no return,' study suggests",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 08 Dec 2026 00:10:01 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
+    },
+    "0003f7f6db05ac2f": {
+      "id": "0003f7f6db05ac2f",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Mon, 07 Dec 2026 19:42:14 EST",
+      "archivedDate": "2026-12-08",
+      "collection": "morning",
+      "archivedAt": "2026-12-08T14:48:53.194Z"
     }
   }
 }
