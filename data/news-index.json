@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-09T15:31:09.457Z",
-  "lastRunId": "run-1796830266972-tu8yfd",
+  "lastUpdated": "2026-12-09T17:13:28.853Z",
+  "lastRunId": "run-1796836406127-map16t",
   "stats": {
-    "totalStories": 2466,
-    "lastRunAdded": 14
+    "totalStories": 2470,
+    "lastRunAdded": 4
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"19fc56fb0cb19d8f10145fb8c953a5ee\"",
-    "https://www.universetoday.com/feed": "W/\"6b1968c6-7604\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"dd44a5fc806a67b88e351e0b95848680\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"2aeafcfbf8d14a6c890aad3f9dd4b610\"",
+    "https://www.universetoday.com/feed": "W/\"6b198501-76c5\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"6ae4b22edf75244a3e7b7e46ed5a9d67\"",
     "http://arxiv.org/rss/astro-ph": "09c90a16d01b02556e1ee1d963f5f1287278c9404dc6db86d1e0d84caf5f8c09",
-    "https://spacenews.com/feed/": "W/\"303766d9ca71aa863fe89d4ed5579dfd\"",
+    "https://spacenews.com/feed/": "W/\"a76daba8e2d9fff5ffd23555a312bebc\"",
     "https://www.astronomy.com/feed/": "W/\"fb5040c213a8e5334d99b853992b56d0\"",
-    "https://spacepolicyonline.com/feed/": "\"af5f5e5562023b527565a154bd02e6f5\""
+    "https://spacepolicyonline.com/feed/": "\"fb7ec9de2863e35fe8e891924b9625a2\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -29607,6 +29607,54 @@
       "archivedDate": "2026-12-09",
       "collection": "evening",
       "archivedAt": "2026-12-09T15:31:09.457Z"
+    },
+    "000772dabf61184d": {
+      "id": "000772dabf61184d",
+      "canonicalUrl": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
+      "title": "Watch live: BepiColombo's 2 orbiters to separate at Mercury today",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 09 Dec 2026 17:00:00 +0000",
+      "archivedDate": "2026-12-09",
+      "collection": "morning",
+      "archivedAt": "2026-12-09T17:13:28.853Z"
+    },
+    "00172b8317799e55": {
+      "id": "00172b8317799e55",
+      "canonicalUrl": "https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability",
+      "title": "Rogue Moons: The Next Frontier of Habitability?",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 09 Dec 2026 16:18:29 +0000",
+      "archivedDate": "2026-12-09",
+      "collection": "morning",
+      "archivedAt": "2026-12-09T17:13:28.853Z"
+    },
+    "00181e97347f81ec": {
+      "id": "00181e97347f81ec",
+      "canonicalUrl": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight",
+      "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 09 Dec 2026 15:37:07 +0000",
+      "archivedDate": "2026-12-09",
+      "collection": "morning",
+      "archivedAt": "2026-12-09T17:13:28.853Z"
+    },
+    "000df2ad774780f3": {
+      "id": "000df2ad774780f3",
+      "canonicalUrl": "https://phys.org/news/2026-12-3d-star-pairs-hint-newtonian.html",
+      "title": "3D models of star pairs hint at a break with Newtonian gravity, raising questions about dark matter",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 09 Dec 2026 11:50:04 EST",
+      "archivedDate": "2026-12-09",
+      "collection": "morning",
+      "archivedAt": "2026-12-09T17:13:28.853Z"
     }
   }
 }

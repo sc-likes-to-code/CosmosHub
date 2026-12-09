@@ -1,8 +1,63 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T15:31:17.635Z",
+  "generatedAt": "2026-12-09T17:13:37.020Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000772dabf61184d",
+      "title": "Watch live: BepiColombo's 2 orbiters to separate at Mercury today",
+      "link": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
+      "desc": "The two spacecraft that comprise the BepiColombo mission are scheduled to separate in orbit around Mercury today (Dec. 9), marking another big milestone for the European-Japanese project.",
+      "pubDate": "Wed, 09 Dec 2026 17:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00172b8317799e55",
+      "title": "Rogue Moons: The Next Frontier of Habitability?",
+      "link": "https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability",
+      "desc": "The Milky Way could host billions of free-floating or rogue planets. They're ejected by planet-planet scattering early in a solar system's life. Researchers have shown that some of them can hold onto their moons when ejected. New research shows how some of these moons could have liquid oceans under ",
+      "pubDate": "Wed, 09 Dec 2026 16:18:29 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00181e97347f81ec",
+      "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+      "link": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight",
+      "desc": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
+      "pubDate": "Wed, 09 Dec 2026 15:37:07 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000d157f335c48a4",
       "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
@@ -145,6 +200,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "000df2ad774780f3",
+      "title": "3D models of star pairs hint at a break with Newtonian gravity, raising questions about dark matter",
+      "link": "https://phys.org/news/2026-12-3d-star-pairs-hint-newtonian.html",
+      "desc": "An international team of astronomers and astrophysicists has announced a new, definite detection of a gravitational anomaly at ultralow accelerations (less than about one-billionth of a meter per second squared) in a paper published in The Astrophysical Journal.",
+      "pubDate": "Wed, 09 Dec 2026 11:50:04 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9173,82 +9247,6 @@
       "title": "The role of hierarchy in Galactic molecular clouds",
       "link": "https://arxiv.org/abs/2611.33956",
       "desc": "arXiv:2611.33956v1 Announce Type: new \nAbstract: To probe the role of hierarchical gas structures in massive star formation, we statistically analyzed 13 Galactic massive star-forming regions using FUGIN CO survey data. Applying a non-binary dendrogram to the position-position-velocity data, we clas",
-      "pubDate": "Thu, 26 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001fdf50bab8d32d",
-      "title": "Time-resolved Polarimetry of the Type Ibn Supernova 2025kzr Suggests a Possible Ejecta-CSM Misalignment",
-      "link": "https://arxiv.org/abs/2611.33657",
-      "desc": "arXiv:2611.33657v1 Announce Type: new \nAbstract: Type Ibn supernovae (SNe) are rare interacting transients. The dense, helium-rich circumstellar material (CSM) surrounding these events provides insight into the final stages of massive-star evolution. The geometries of the ejecta and CSM provide comp",
-      "pubDate": "Thu, 26 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000a956a5147d41f",
-      "title": "Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses",
-      "link": "https://arxiv.org/abs/2611.33363",
-      "desc": "arXiv:2611.33363v1 Announce Type: new \nAbstract: Ongoing and forthcoming wide-field surveys will discover $O(10^5)$ galaxy-galaxy strong lenses, shifting the main bottleneck from detection to reliable physical modeling. Conventional forward-modeling pipelines still rely on case-by-case expert judgme",
-      "pubDate": "Thu, 26 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0003b5d7b482c9b1",
-      "title": "Towards three-dimensional dark matter mapping in the extended solar neighbourhood with Gaia Data Release 3 and deep learning",
-      "link": "https://arxiv.org/abs/2611.33660",
-      "desc": "arXiv:2611.33660v1 Announce Type: new \nAbstract: We investigate a method for inferring the local dark matter (DM) density in the solar neighbourhood using a deep learning framework that learns the mapping between stellar kinematics and the underlying DM density field from cosmological simulations. T",
-      "pubDate": "Thu, 26 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001a1516c4e86122",
-      "title": "Transport of High Energy Protons from CME-Shock to the Sun and its Connection to Extended Gamma-rays Observed by FERMI",
-      "link": "https://arxiv.org/abs/2611.33598",
-      "desc": "arXiv:2611.33598v1 Announce Type: new \nAbstract: This work is motivated by the Large Area Telescope (LAT) observations of long-duration gamma rays from flares associated often with fast Coronal Mass Ejections (CMEs), several of which originate behind the limb (BTL) of the Sun. Our aim is to test the",
       "pubDate": "Thu, 26 Nov 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
