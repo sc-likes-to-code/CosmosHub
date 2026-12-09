@@ -1,8 +1,469 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T15:31:18.256Z",
+  "generatedAt": "2026-12-09T01:25:02.979Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0008ce21a40c26fc",
+      "title": "House Appropriators Introduce CR Through March 19, 2027",
+      "link": "https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027",
+      "desc": "The bipartisan leadership of the House Appropriations Committee introduced a Continuing Resolution today to keep the government funded through March 19, 2027. The existing CR expires on Friday at midnight. […]",
+      "pubDate": "Tue, 08 Dec 2026 23:12:05 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "000f34cf7d795879",
+      "title": "Shenzhou-23 Crew Returns Safely to Earth",
+      "link": "https://www.universetoday.com/articles/shenzhou-23-crew-returns-safely-to-earth",
+      "desc": "The Shenzhou-23 return capsule, carrying Chinese astronauts Zhang Zhiyuan and Li Jiaying and Pakistani astronaut Muhammad Zeeshan Ali, reentered Earth's atmosphere on Nov. 30th, 2026. Medical personnel confirmed that the three astronauts were in good physical condition.",
+      "pubDate": "Tue, 08 Dec 2026 22:47:57 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0002db0a0897e2b4",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat",
+      "desc": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Amba",
+      "pubDate": "Tue, 08 Dec 2026 22:09:10 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001a3ed02dbbdbc6",
+      "title": "December 2026 Satellite Puzzler",
+      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler",
+      "desc": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "pubDate": "Tue, 08 Dec 2026 22:08:54 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000fa81c8e6d5108",
+      "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
+      "desc": "On Dec. 8, 1990, NASA's Galileo spacecraft flew by Earth on its way to Jupiter.  Here's why the gravity boost flyby mattered for the spacecraft.",
+      "pubDate": "Tue, 08 Dec 2026 22:06:32 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000c1201e2af08e6",
+      "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
+      "desc": "Two private American Earth-observing satellites have captured imagery of the interior of China's robotic Shenlong space plane, whose activities are shrouded in secrecy.",
+      "pubDate": "Tue, 08 Dec 2026 21:37:02 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0012f7ca5fbeb3bf",
+      "title": "Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters",
+      "link": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters",
+      "desc": "A team of Chinese researchers has developed a mathematical model to estimate the age and degradation rate of lunar impact craters, providing scientists with a new tool for studying the Moon's evolution.",
+      "pubDate": "Tue, 08 Dec 2026 21:24:49 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0014cfe1e508bb2f",
+      "title": "Massive Galaxy Groups Stifle the Flow of Star-forming Gas to Their Nearby, Isolated Neighbours",
+      "link": "https://www.universetoday.com/articles/massive-galaxy-groups-stifle-the-flow-of-star-forming-gas-to-their-nearby-isolated-neighbours",
+      "desc": "New research shows that isolated galaxies are in a tough spot and doomed to stifled star formation. The flow of cold, star-forming gas is siphoned away from them by galaxies in the center of nearby groups. These groups have massive dark matter halos, and the much smaller halos around the isolated ga",
+      "pubDate": "Tue, 08 Dec 2026 21:13:35 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0013dc80145205b1",
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
+      "desc": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scien",
+      "pubDate": "Tue, 08 Dec 2026 21:00:31 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0008d0263e4c1cb0",
+      "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
+      "link": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
+      "desc": "Ripples in space detected last year aren't a probe of the mysterious outer boundary of a black hole, the point of no return called the event horizon, as was previously hoped.",
+      "pubDate": "Tue, 08 Dec 2026 21:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00092daef0ad421b",
+      "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
+      "link": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
+      "desc": "If there's one thing that scientists want you to do when exploring the first images from NASA's new Nancy Grace Roman Space Telescope, it's this: Zoom in!",
+      "pubDate": "Tue, 08 Dec 2026 20:30:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0005e93607499371",
+      "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
+      "link": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
+      "desc": "A small space rock that had become a temporary companion of the Earth and moon has slipped free of our planet's gravitational grip after a seven-month-long visit.",
+      "pubDate": "Tue, 08 Dec 2026 20:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000fe72afb1423dc",
+      "title": "FAA examining 11 rules to streamline commercial space activity",
+      "link": "https://www.astronomy.com/space-exploration/faa-examining-11-rules-to-streamline-commercial-space-activity",
+      "desc": "The FAA is now considering 11 proposed changes to its Part 450 space launch and reentry license regulations as it seeks to enable 10,000 commercial space operations annually by 2035. The modifications are intended to streamline the licensing process for companies such as SpaceX and Blue Origin. They",
+      "pubDate": "Tue, 08 Dec 2026 19:18:19 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0007772fef9f0ed0",
+      "title": "Mars was habitable multiple times in its history. Could life still be there?",
+      "link": "https://www.space.com/astronomy/mars/mars-was-habitable-multiple-times-in-its-history-could-life-still-be-there",
+      "desc": "Mars has had plentiful opportunities for life to arise over the Red Planet’s long history, but while those opportunities have grown more infrequent, some could still exist, a new review into Mars’ habitability has concluded.",
+      "pubDate": "Tue, 08 Dec 2026 19:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000b2c28a32601aa",
+      "title": "How Chemistry Learns, Competes, and Passes Ideas On",
+      "link": "https://www.universetoday.com/articles/how-chemistry-learns-competes-and-passes-ideas-on",
+      "desc": "Even before cells evolved, early chemical systems on Earth had a basic test to pass – keeping a beneficial chemical reaction going from one “generation” to the next without losing out to the chaos happening around them or being hijacked by other molecules. That simple question forms the foundation o",
+      "pubDate": "Tue, 08 Dec 2026 18:47:51 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00134cc2b5054452",
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
+      "desc": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Persever",
+      "pubDate": "Tue, 08 Dec 2026 18:04:11 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000babeb470b1378",
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
+      "desc": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and pa",
+      "pubDate": "Tue, 08 Dec 2026 18:00:51 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00049c66372c5255",
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia",
+      "desc": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret",
+      "pubDate": "Tue, 08 Dec 2026 17:49:50 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000fad642431d5ec",
+      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+      "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance",
+      "desc": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the co",
+      "pubDate": "Tue, 08 Dec 2026 17:48:26 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00172f014a536375",
+      "title": "Perseverance Captures a Record-Breaking Drive",
+      "link": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive",
+      "desc": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set",
+      "pubDate": "Tue, 08 Dec 2026 17:47:41 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0018c82b7b86623a",
+      "title": "Roman's Coronagraphic Instrument Demonstrates Its Starlight-blocking Power",
+      "link": "https://www.universetoday.com/articles/romans-coronagraphic-instrument-demonstrates-its-starlight-blocking-power",
+      "desc": "NASA has successfully demonstrated the Coronagraphic Instrument on the Nancy Grace Roman Space Telescope. They tested the CGI on the nearby bright star Beta Carinae. The instrument blocked out 99.9999% of the star's light, an indication of its power and the dim exoplanets it will reveal in its scien",
+      "pubDate": "Tue, 08 Dec 2026 17:44:25 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000f4fbd3847b6e0",
+      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "link": "https://www.jpl.nasa.gov/news/nasas-mars-rovers-close-out-year-of-records-new-science",
+      "desc": "At the American Geophysical Union’s annual meeting, the Curiosity and Perseverance teams detailed milestones, fresh findings, and the status of Perseverance’s radios.",
+      "pubDate": "Tue, 08 Dec 2026 09:00:00 -0800",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA JPL",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "JPL",
+          "Missions"
+        ]
+      }
+    },
+    {
+      "id": "000c4b6d176b17d8",
+      "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
+      "desc": "SpaceX ignited all six engines on the Starship upper stage that will fly the giant rocket's next test mission, which could launch before Christmas.",
+      "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00197f1b150a54c1",
+      "title": "Shooting Space Junk With Lasers From High-Altitude Balloons",
+      "link": "https://www.universetoday.com/articles/shooting-space-junk-with-lasers-from-high-altitude-balloons",
+      "desc": "We’ve talked plenty of times about the dangers of space debris, and that problem is continuing to get worse as we launch more and more payloads into orbit. But the details matter, and while there are plenty of plans for dealing with the larger pieces of junk, like spent rocket fairings, dealing with",
+      "pubDate": "Tue, 08 Dec 2026 16:51:08 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000ec5f3123cf03a",
+      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space",
+      "desc": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […]\nThe post Craft Prospect builds the foundations of Smart, Secure, S",
+      "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
     {
       "id": "001cbbf7a5f0aef1",
       "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
@@ -18,6 +479,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "0006b382748148a3",
+      "title": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schrödinger equation",
+      "link": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html",
+      "desc": "In a paper published in Physics of Fluids, Mátyás Szücs (BME, HUN-REN Wigner RCP) and Péter Ván (HUN-REN Wigner RCP, BME) show that the equations of ordinary fluids and of self-gravitating gas clouds, as well as the fundamental equation of quantum mechanics, the Schrödinger equation, can be derived ",
+      "pubDate": "Tue, 08 Dec 2026 19:40:04 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -76,6 +556,25 @@
       }
     },
     {
+      "id": "0004ebd70e8336ac",
+      "title": "Roman's view of Abell 3128 captures galaxies near and far in a single image",
+      "link": "https://phys.org/news/2026-12-roman-view-abell-captures-galaxies.html",
+      "desc": "With just a single snapshot, NASA's Nancy Grace Roman Space Telescope revealed Monday an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away. With this image, Roman gives us a lively, multilevel portrait of the universe.",
+      "pubDate": "Tue, 08 Dec 2026 19:20:03 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "001513ee8a4aa279",
       "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
       "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
@@ -90,6 +589,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "0016b6d66b3925b9",
+      "title": "Roman's first images showcase 'delightful bestiary of galaxies' and more",
+      "link": "https://phys.org/news/2026-12-roman-images-showcase-bestiary-galaxies.html",
+      "desc": "The next best thing to touring the wonders of the universe firsthand is to explore the new sprawling cosmic vistas captured by NASA's Nancy Grace Roman Space Telescope.",
+      "pubDate": "Tue, 08 Dec 2026 18:40:03 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -112,6 +630,25 @@
       }
     },
     {
+      "id": "00062c03dff1f5ad",
+      "title": "In single new image, NASA's Roman captures galaxy in flux",
+      "link": "https://phys.org/news/2026-12-image-nasa-roman-captures-galaxy.html",
+      "desc": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood. In one of its first images released Monday, a single field-of-view \"snapshot,\" NASA's Nancy Grace Roman Space Telescope captures the full extent of the galaxy Fornax A, from its ",
+      "pubDate": "Tue, 08 Dec 2026 18:20:06 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "000d27fe30d0e931",
       "title": "A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years",
       "link": "https://www.universetoday.com/articles/a-nuclear-powered-starship-mission-could-bring-back-pieces-of-enceladus-in-under-20-years",
@@ -126,6 +663,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "00117c04b1a09a56",
+      "title": "NASA's Mars rovers close out the year with new milestones",
+      "link": "https://phys.org/news/2026-12-nasa-mars-rovers-year-milestones.html",
+      "desc": "NASA's two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer (0.62 miles) in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the",
+      "pubDate": "Tue, 08 Dec 2026 16:30:06 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -148,6 +704,63 @@
       }
     },
     {
+      "id": "0011891f39f9bf5b",
+      "title": "From Germany to the Atacama Desert: First medium-sized telescope structures set to embark on their journey to CTAO-South",
+      "link": "https://phys.org/news/2026-12-germany-atacama-medium-sized-telescope.html",
+      "desc": "On Dec. 10, the structures of two medium-sized telescopes (MSTs), developed under the leadership of DESY, will begin their journey from the Port of Hamburg (Germany) to Chile, where they will become part of the Cherenkov Telescope Array Observatory's (CTAO's) southern array, CTAO-South.",
+      "pubDate": "Tue, 08 Dec 2026 16:10:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000e6d1dea3754b4",
+      "title": "How organic matter may shape the seafloor mineralogy of Saturn's icy moon Enceladus",
+      "link": "https://phys.org/news/2026-12-seafloor-mineralogy-saturn-icy-moon.html",
+      "desc": "Scientists are particularly interested in Enceladus, an icy moon of Saturn, because of the liquid ocean beneath its ice crust and the hydrothermal activity present on its rocky seafloor. Through fissures in the ice, the moon also releases plumes of material into space that include water, salts, sili",
+      "pubDate": "Tue, 08 Dec 2026 15:20:06 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "0003a9fe924048c0",
+      "title": "The search for aliens yielded nothing—some blame hostile AI, but evolution provides clues",
+      "link": "https://phys.org/news/2026-12-aliens-yielded-blame-hostile-ai.html",
+      "desc": "Some think it's inevitable that humanity will be eliminated by AI—tech companies have warned about such risks for years.",
+      "pubDate": "Tue, 08 Dec 2026 14:30:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "00093a5ac7e5401e",
       "title": "The Sky Today on Tuesday, December 8: Io and Europa cross Jupiter",
       "link": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-8-2026",
@@ -162,6 +775,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "000e9e8334c96f9b",
+      "title": "Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago",
+      "link": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html",
+      "desc": "An international team of astronomers has discovered a galaxy group that existed about 12.5 billion years ago in the early universe and contained a \"quiescent galaxy\" that had already stopped forming stars. The team also showed that quiescent galaxies tend to be more common in regions where galaxies ",
+      "pubDate": "Tue, 08 Dec 2026 14:20:24 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -181,6 +813,63 @@
           "NASA",
           "Space",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "0007ae4f134748db",
+      "title": "Any habitable periods on Venus would have been early and short-lived, new models suggest",
+      "link": "https://phys.org/news/2026-12-habitable-periods-venus-early-short.html",
+      "desc": "It's hard to imagine Venus as habitable. Yet researchers have suggested that the now harsh planet may have experienced very different conditions at some point in its evolution. Now, a new study published in Nature Astronomy suggests that if Venus ever did have a habitable environment, it would have ",
+      "pubDate": "Tue, 08 Dec 2026 13:10:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "00199623f232abdc",
+      "title": "Roman Space Telescope captures 300 million stars near Milky Way's center in under a day",
+      "link": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html",
+      "desc": "A new image from NASA's Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+      "pubDate": "Tue, 08 Dec 2026 12:00:11 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000ec3aa176c0e6a",
+      "title": "MeerKAT maps the Milky Way's heart and finds new pulsars",
+      "link": "https://phys.org/news/2026-12-meerkat-milky-heart-pulsars.html",
+      "desc": "The center of the Milky Way is a place of extremes: some 27,000 light-years away from Earth, it hosts the supermassive black hole Sagittarius A*, dense star clusters, molecular clouds and strong magnetic fields, all close together. Because dense dust blocks the view of optical telescopes, this regio",
+      "pubDate": "Tue, 08 Dec 2026 10:40:07 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -393,7 +1082,7 @@
       "title": "Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere",
       "link": "https://www.universetoday.com/articles/nancy-grace-romans-first-images-surprises-and-discoveries-everywhere",
       "desc": "Stop doom-scrolling and lift your conciousness into the heavens with the first images from NASA's Nancy Grace Roman Space Telescope. These images of the Orion Nebula, the Milky Way's core, the Carina Nebula, and others, set a new standard for space telescope images.",
-      "pubDate": "Mon, 07 Dec 2026 22:19:27 +0000",
+      "pubDate": "Mon, 07 Dec 2026 22:19:00 +0000",
       "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Universe Today",
@@ -446,7 +1135,7 @@
       "id": "001086f07d06f658",
       "title": "NASA releases first images from Nancy Grace Roman Space Telescope",
       "link": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "desc": "NASA has released the first images from its Nancy Grace Roman Space Telescope, which launched Aug. 30. The seven images debuted this morning, Dec. 7, at a press conference during AGU26, the American Geophysical Union’s annual meeting in San Francisco. NASA Administrator Jared Isaacman; Nicky Fox, as",
+      "desc": "Carina Nebula Large Magellanic Cloud Beta Carinae Fornax A Abell 3128 Milky Way’s center Orion Nebula Science · Roman Space Telescope NASA releases first images from Nancy Grace Roman Space Telescope In seven stunning images, from a 10-billion-pixel portrait of the Milky Way’s center to a coronagrap",
       "pubDate": "Mon, 07 Dec 2026 21:12:11 +0000",
       "category": "Astronomy & Astrophysics",
       "source": {
@@ -8571,687 +9260,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "001157212b34ea1a",
-      "title": "Green light for Starmind: SpaceX gets approval to deploy 1 million AI satellites",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/green-light-for-starmind-spacex-gets-approval-to-deploy-1-million-ai-satellites",
-      "desc": "The FCC has given SpaceX approval to deploy one million of its Starmind AI data-center satellites in orbit, a move that could transform the landscape of the final frontier.",
-      "pubDate": "Wed, 25 Nov 2026 18:49:15 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000bbae85b4b3448",
-      "title": "Sending an Australian astronaut to space is expensive. How do we work out if it's worth it?",
-      "link": "https://phys.org/news/2026-11-australian-astronaut-space-expensive-worth.html",
-      "desc": "Australia is currently in talks with the European Space Agency (ESA) over potentially flying Katherine Bennell-Pegg on a future space mission. If accepted, Bennell-Pegg—who is the director of space technology at the Australian Space Agency and completed ESA training in 2024—would become the first of",
-      "pubDate": "Wed, 25 Nov 2026 23:40:01 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001bc45e5f97a54f",
-      "title": "‘Blade Runner 2099’ cast praise the incredible set designs that brought the sci-fi universe to life: ‘it was all so well-realized’ (interview)",
-      "link": "https://www.space.com/entertainment/space-movies-shows/blade-runner-2099-cast-praise-the-incredible-set-designs-that-brought-the-sci-fi-universe-to-life-it-was-all-so-well-realized-interview",
-      "desc": "'Throwing myself into that, especially after how well Silka crafted the story and script, was something I was totally ready for.'",
-      "pubDate": "Wed, 25 Nov 2026 18:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000921c091cc8d09",
-      "title": "I think this might be the best smart telescope for nebula photography — I'm amazed it's $500 off",
-      "link": "https://www.space.com/stargazing/skywatching-kit/best-smart-telescope-for-nebula-photography-now-500-off",
-      "desc": "I just tested the new Vaonis Vespera Pro 2 and captured some amazing wide-field color astrophotography and now it's $500 cheaper in this black friday telescope deal.",
-      "pubDate": "Wed, 25 Nov 2026 18:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000360331ed5812e",
-      "title": "NASA Eyes Crop Candidates for Future Menus",
-      "link": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus",
-      "desc": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving. ",
-      "pubDate": "Wed, 25 Nov 2026 17:53:42 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0010cada13f92e72",
-      "title": "Pakistani astronaut becomes 1st international visitor to China's Tiangong space station (photos)",
-      "link": "https://www.space.com/space-exploration/human-spaceflight/pakistani-astronaut-becomes-1st-international-visitor-to-chinas-tiangong-space-station-photos",
-      "desc": "Pakistan's Muhammad Zeeshan Ali became the first international astronaut to visit China's Tiangong space station today (Nov. 25), when he and his Shenzhou-24 crewmates docked with the outpost.",
-      "pubDate": "Wed, 25 Nov 2026 17:41:11 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001f85bb41c3b9f9",
-      "title": "Hera spacecraft gets 1st up-close look at stadium-sized hole punched in asteroid by NASA DART mission",
-      "link": "https://www.space.com/astronomy/asteroids/hera-spacecraft-gets-1st-up-close-look-at-stadium-sized-hole-punched-in-asteroid-by-nasa-dart-mission",
-      "desc": "NASA's DART Earth-defence mission punched a stadium-sized hole in a distant asteroid, and we have seen it for the first time thanks to the Hera spacecraft.",
-      "pubDate": "Wed, 25 Nov 2026 17:30:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001c7fc5eb60a3c9",
-      "title": "ALMA Reveals a Dying Star's Final Breath, Encoded In a Giant Ring of Gas",
-      "link": "https://www.universetoday.com/articles/alma-reveals-a-dying-stars-final-breath-encoded-in-a-giant-ring-of-gas",
-      "desc": "About 6,500 years ago, a dying star emitted its final thermal pulse. That dying breath created a giant ring of gas detected by ALMA. Then only 700 years ago, the star formed an hourglass nebula. Theory predicted this, but this is the first direct evidence supporting it.",
-      "pubDate": "Wed, 25 Nov 2026 17:24:35 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001adb5ef4e39ff5",
-      "title": "Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard",
-      "link": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard",
-      "desc": "Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood. Her parents worked at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, and discussions about happenings at the agency continued even when they came home from the office. “I remember a poignant ",
-      "pubDate": "Wed, 25 Nov 2026 16:47:29 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00090f77f86cb667",
-      "title": "NASA sends planes to monitor US Army's lead detonation. 'Irresponsible' to compare it to Chernobyl, agency chief says",
-      "link": "https://www.space.com/technology/aerospace/nasa-sends-planes-to-monitor-us-armys-lead-detonation-irresponsible-to-compare-it-to-chernobyl-agency-chief-says",
-      "desc": "NASA is sending research aircraft and using satellites as the Army prepares to detonate degrading explosives in Iowa.",
-      "pubDate": "Wed, 25 Nov 2026 16:24:24 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000b48b4f6ed8715",
-      "title": "Eye of the Sahara",
-      "link": "https://www.nasa.gov/image-article/eye-of-the-sahara",
-      "desc": "The Richat Structure, also known as the “Eye of the Sahara,” is seen from the International Space Station as it orbited above on Nov. 14, 2026. It is an eroded geological dome about 100 million years old created by igneous activity and uplift in the nation of Mauritania. In this type of geologic str",
-      "pubDate": "Wed, 25 Nov 2026 16:21:04 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00116d85ecc18d48",
-      "title": "Using Lunar Craters as Free Radiation Shields for Moon Base Nuclear Reactors",
-      "link": "https://www.universetoday.com/articles/using-lunar-craters-as-free-radiation-shields-for-moon-base-nuclear-reactors",
-      "desc": "Powering any future lunar base is a massive engineering challenge. The two-week lunar night can drain batteries charged by solar panels during the two-week day, if the batteries themselves can even withstand the freezing temperatures that go along with it. So, for decades at this point, engineers ha",
-      "pubDate": "Wed, 25 Nov 2026 16:03:13 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000471a62c3cc72d",
-      "title": "NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon",
-      "link": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon",
-      "desc": "The largest orbiter NASA has ever sent into deep space is using our home planet’s gravity in December to propel itself toward Europa.",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 -0800",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA JPL",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "JPL",
-          "Missions"
-        ]
-      }
-    },
-    {
-      "id": "00057d5516009c82",
-      "title": "Astronomers may have discovered a black hole born before the first stars",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm",
-      "desc": "A mysterious object named Phoebe, detected when it briefly magnified a distant star, could be a primordial black hole formed just after the Big Bang. With an estimated mass only three times that of the Moon, it may be a 13-billion-year-old cosmic relic that offers new clues to the mystery of dark ma",
-      "pubDate": "Wed, 25 Nov 2026 21:00:33 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0002ee2309484c7d",
-      "title": "Satellites watch volcanic eruptions add new beaches on Iwo Jima | Space photo of the day for Nov. 25, 2026",
-      "link": "https://www.space.com/astronomy/earth/satellites-watch-volcanic-eruptions-add-new-beaches-on-iwo-jima-space-photo-of-the-day-for-nov-25-2026",
-      "desc": "Iwo Jima looks remarkably different from space after a volcanic eruption created new land extending the Japanese island's beaches.",
-      "pubDate": "Wed, 25 Nov 2026 15:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0019ff4ebf3364f8",
-      "title": "The Seagull’s wingspan",
-      "link": "https://www.astronomy.com/picture-of-the-day/photo/the-seagulls-wingspan",
-      "desc": "Aquib Ali Ansari from Jaipur, India IC 2177, the Seagull Nebula, is a wide complex of ionized hydrogen straddling Monoceros and Canis Major roughly 3,600 light-years away. In this HOO-palette image, its hydrogen-filled wings appear reddish, while its teal-tinted core is oxygen gas excited by young, ",
-      "pubDate": "Wed, 25 Nov 2026 15:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000c4748890ef5fe",
-      "title": "NASA’s Hubble Views Ocean of Stars in Groundwork for Roman",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman",
-      "desc": "These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations as they seek to characterize the stars and search for exoplanets in this busy region of our galaxy.",
-      "pubDate": "Wed, 25 Nov 2026 14:56:54 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000c91966bcf3cb0",
-      "title": "Nov. 25, 1783: The birth of Claude-Louis Mathieu",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/nov-25-1783-the-birth-of-claude-louis-mathieu",
-      "desc": "Born in Macon, France, on Nov. 25, 1783, Claude-Louis Mathieu showed an aptitude for mathematics from a young age. Despite his family’s poverty and his father’s wish for him to be a carpenter, Mathieu moved to Paris in 1801 to study for admission to the prestigious Ecole Polytechnique. He became a s",
-      "pubDate": "Wed, 25 Nov 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001396e336df7aa4",
-      "title": "Watch live: Europe unveils 1st close-up views of asteroid Dimorphos after NASA's DART impact",
-      "link": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-live-europe-unveils-1st-close-up-views-of-asteroid-dimorphos-after-nasas-dart-impact",
-      "desc": "ESA will share the Hera probe's first images of asteroid Dimorphos today following NASA's historic DART mission that impacted the space rock two years ago.",
-      "pubDate": "Wed, 25 Nov 2026 14:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00167042e58bda4d",
-      "title": "A New Discovery is Re-Drawing the Map of the Milky Way",
-      "link": "https://www.universetoday.com/articles/a-new-discovery-is-re-drawing-the-map-of-the-milky-way",
-      "desc": "New research shows that star formation is occurring in the Milky Way's central bar. This goes against previous research, and against observations of other barred spiral galaxies. The discovery by a PhD student shows a vast rotating structure of stars near the centre of our Galaxy is driving enormous",
-      "pubDate": "Wed, 25 Nov 2026 13:13:45 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0012d62e75225a16",
-      "title": "Astronomers discover the most distant and ancient supermassive black hole-powered quasar in the universe",
-      "link": "https://www.space.com/astronomy/black-holes/dark-universe-detective-telescope-discovers-most-distant-and-ancient-supermassive-black-hole-powered-quasar",
-      "desc": "The Euclid space telescope has spotted the most distant and ancient quasar ever seen, a bright cosmic event powered by a supermassive black hole with 360 million times the mass of the sun.",
-      "pubDate": "Wed, 25 Nov 2026 13:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00094ebb8c083afa",
-      "title": "November's full moon dazzles skywatchers with a stunning Beaver Moon supermoon (photos)",
-      "link": "https://www.space.com/stargazing/novembers-full-moon-dazzles-skywatchers-with-a-stunning-beaver-moon-supermoon-photos-nov-24-2026",
-      "desc": "From the skyscrapers of New York to the ancient Parthenon in Athens, the Beaver Moon supermoon put on a spectacular show for skywatchers around the world.",
-      "pubDate": "Wed, 25 Nov 2026 11:22:59 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0012aa125b2f139d",
-      "title": "Giant lambda-shaped stellar nursery found in the Milky Way's outskirts",
-      "link": "https://phys.org/news/2026-11-giant-lambda-stellar-nursery-milky.html",
-      "desc": "Massive stars often form in dense regions, called \"hubs,\" where filamentary structures made of star-forming materials meet. These star-forming complexes are \"hub-filament\" systems. Astronomers have discovered one such large network of molecular gas filaments in the outer regions of the Milky Way. It",
-      "pubDate": "Wed, 25 Nov 2026 15:20:06 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0018ad652ae287f2",
-      "title": "Comet Encke's Shape and Heat Revealed in Thermal Glow",
-      "link": "https://www.universetoday.com/articles/comet-enckes-shape-and-heat-revealed-in-thermal-glow",
-      "desc": "Comets are time capsules of the origins of the solar system, containing materials that have existed for billions of years. While comets primarily orbit in the farthest reaches of the solar system, specifically the Kuiper Belt or Oort Cloud, some make their way closer to the Sun. When this happens, t",
-      "pubDate": "Wed, 25 Nov 2026 09:45:07 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000faefbab1d9955",
-      "title": "Simulations reveal how a solar vortex and reconnecting magnetic fields can launch a rotating jet",
-      "link": "https://phys.org/news/2026-11-simulations-reveal-solar-vortex-reconnecting.html",
-      "desc": "Solar spicules are slender jets commonly found in the chromosphere. They lift relatively cool plasma from the lower solar atmosphere, carry energy upward, and in some cases rotate as they evolve. Small-scale vortices also occur frequently between convection-driven granules in the photosphere. Two qu",
-      "pubDate": "Wed, 25 Nov 2026 14:40:10 EST",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001882bec1ea3a40",
-      "title": "The Sky Today on Wednesday, November 25: Uranus at opposition",
-      "link": "https://www.astronomy.com/observing/the-sky-today-wednesday-november-25-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  November 24: A Super Beaver Moon occults the Pleiades The distant ice giant Uranus reaches opposition tonight at 6 P.M. EST. Opposition is the best time to view a planet in our sky, and it’s visible roughly from dusk until ",
-      "pubDate": "Wed, 25 Nov 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0011a44d5a3d4a54",
-      "title": "NASA's Hubble views ocean of stars in groundwork for Roman",
-      "link": "https://phys.org/news/2026-11-nasa-hubble-views-ocean-stars.html",
-      "desc": "An expanse of stars gleams in a rainbow of colors in these NASA Hubble Space Telescope images of the Milky Way. The images focus on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy's disk. These Hubble observations are part o",
-      "pubDate": "Wed, 25 Nov 2026 13:50:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0007b6794f5a78d2",
-      "title": "Georgia’s Pecan Belt",
-      "link": "https://science.nasa.gov/earth/earth-observatory/georgias-pecan-belt",
-      "desc": "Since an early-1900s planting boom, orchards along the Flint River in southwest Georgia have become a center of U.S. pecan production.",
-      "pubDate": "Wed, 25 Nov 2026 05:00:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00085e949b799ce3",
-      "title": "Hera's Didymos asteroid in eclipse",
-      "link": "https://phys.org/news/2026-11-hera-didymos-asteroid-eclipse.html",
-      "desc": "A solar eclipse in deep space was captured by the European Space Agency's Hera mission for planetary defense. In this view of the Didymos binary asteroids, the smaller Dimorphos moonlet is seen casting its shadow across part of its Didymos parent body, to blank out the sun across the shaded stretch ",
-      "pubDate": "Wed, 25 Nov 2026 10:20:04 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000a0810548ff318",
-      "title": "South Pole Telescope releases clearest map ever of matter in the distant universe",
-      "link": "https://phys.org/news/2026-11-south-pole-telescope-clearest-distant.html",
-      "desc": "The earliest light in the universe, known as the cosmic microwave background (CMB), has been traveling since the dawn of the universe about 13.8 billion years ago. A group of scientists from 30 institutions has now released the sharpest and clearest map ever made of the mass in the universe, created",
-      "pubDate": "Wed, 25 Nov 2026 10:00:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00036e0608c6384d",
-      "title": "Webb discovers farthest 'little red dot' from universe's first 500 million years",
-      "link": "https://phys.org/news/2026-11-webb-farthest-red-dot-universe.html",
-      "desc": "Following the discovery of faint supermassive black holes called little red dots (LRDs) in the early universe in 2022, an international team of researchers has found the farthest little red dot to date, reports a new study in The Astrophysical Journal Letters.",
-      "pubDate": "Wed, 25 Nov 2026 09:40:04 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000f88569d6429c6",
-      "title": "Maybe Dark Energy Isn't so Inexplicable After All",
-      "link": "https://www.universetoday.com/articles/maybe-dark-energy-isnt-so-inexplicable-after-all",
-      "desc": "The Universe as we know it is comprised of three \"things\": baryonic matter (planets, stars, galaxies, us), dark matter (still unexplained) and dark energy (really, really still unexplained). Of the three, dark energy remains challenging because it's driving the acceleration of the expanding Universe",
-      "pubDate": "Wed, 25 Nov 2026 02:59:47 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00054a6a394b05dd",
-      "title": "How to watch 'Blade Runner 2099' online — stream the sci-fi sequel series from anywhere",
-      "link": "https://www.space.com/entertainment/space-movies-shows/how-to-watch-blade-runner-2099-online-stream-the-sci-fi-sequel-series-from-anywhere",
-      "desc": "How to watch \"Blade Runner 2099\", the cyberpunk spinoff starring Hunter Schafer and Michelle Yeoh. Cheapest options, where to watch in US, UK, Canada, Australia and beyond.",
-      "pubDate": "Wed, 25 Nov 2026 01:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001576d07d76d637",
-      "title": "Japan unveils rover prototype for moon water mission",
-      "link": "https://phys.org/news/2026-11-japan-unveils-rover-prototype-moon.html",
-      "desc": "Japan's space agency unveiled Wednesday a test model of a rover that will travel to the moon's south pole in a search for water, which could potentially be used for rocket fuel.",
-      "pubDate": "Wed, 25 Nov 2026 06:27:27 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000e07a0c371e9de",
-      "title": "China launches Shenzhou 24 spacecraft carrying 2 Chinese and 1 Pakistani astronaut",
-      "link": "https://phys.org/news/2026-11-china-shenzhou-spacecraft-chinese-pakistani.html",
-      "desc": "China on Wednesday launched the Shenzhou 24 spacecraft with three astronauts—two Chinese and a Pakistani—sending the first foreign crew member to its space station.",
-      "pubDate": "Wed, 25 Nov 2026 06:24:37 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00013bbed9267c10",
-      "title": "A space telescope hunting for dark matter just discovered something unexpected",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
-      "desc": "ESA’s Euclid space telescope has discovered its first previously unknown comet, despite being designed to study distant galaxies and the mysteries of the dark Universe. The icy object is approximately 1.3 billion kilometers from Earth and follows an unusual orbit that takes thousands of years to com",
-      "pubDate": "Wed, 25 Nov 2026 05:35:04 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0013e2ff6dcf56a6",
-      "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-      "desc": "Positrons are the antimatter counterpart of an electron. Physicists trapped a positron and cooled it to temperatures near absolute zero. Positron is suspended in a wall-free trap, safely separated from ordinary matter. Team will conduct most precise comparison yet between matter and antimatter. Any ",
-      "pubDate": "Wed, 25 Nov 2026 05:06:22 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
         ]
       }
     }
