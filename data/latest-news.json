@@ -1,8 +1,64 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T01:25:02.979Z",
+  "generatedAt": "2026-12-09T03:31:09.620Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00103086be83ad13",
+      "title": "HASC Releases Final FY2027 NDAA",
+      "link": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa",
+      "desc": "The House Armed Services Committee released the final version of the FY2027 National Defense Authorization Act (NDAA) today. The 4,110 page bill includes other legislation, but in terms of funding […]",
+      "pubDate": "Wed, 09 Dec 2026 02:42:43 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "00191ff703c72492",
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
+      "desc": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes",
+      "pubDate": "Wed, 09 Dec 2026 02:03:37 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001aba3294d62fb5",
+      "title": "A blast site in Monoceros",
+      "link": "https://www.astronomy.com/picture-of-the-day/photo/a-blast-site-in-monoceros",
+      "desc": "Charles Pevsner, taken from Rio Hurtado, Chile Supernova remnant SNR G206.9+2.3 lies about 7,000 light-years away in Monoceros. Its blue arcs mark where the explosion’s blast wave is plowing into surrounding gas, while patches of red hydrogen gas glow nearer its lower edge. THe object spans roughly ",
+      "pubDate": "Wed, 09 Dec 2026 01:31:18 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0008ce21a40c26fc",
       "title": "House Appropriators Introduce CR Through March 19, 2027",
@@ -9205,61 +9261,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "001d7b339085aab1",
-      "title": "The Physics Wall Facing Orbital AI Data Centers",
-      "link": "https://www.universetoday.com/articles/the-physics-wall-facing-orbital-ai-data-centers",
-      "desc": "Basing entire business plans on back-of-the-envelope calculations might not seem like the best idea. However, according to a new paper available in preprint on arXiv by Dr. Slava Turyshev of NASA’s Jet Propulsion Laboratory, that is precisely what the companies touting orbital AI data centers are do",
-      "pubDate": "Wed, 25 Nov 2026 19:36:56 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000799b8d7b0fedb",
-      "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-      "link": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement",
-      "desc": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of the program, NASA announced its latest Men",
-      "pubDate": "Wed, 25 Nov 2026 19:06:56 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00085a9c6fe94df7",
-      "title": "SpaceX Starship debris becomes art in Ashley Zelinskie's 'The Weight of Space' (video, photos)",
-      "link": "https://www.space.com/entertainment/spacex-starship-debris-becomes-art-in-ashley-zelinskies-the-weight-of-space-video-photos",
-      "desc": "Explore Ashley Zelinskie's 'The Weight of Space' Monuments in marble, Ejecta prints, Launch Sequence sculptures and interactive Crowded Sky at Heft Gallery in New York City.",
-      "pubDate": "Wed, 25 Nov 2026 19:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     }

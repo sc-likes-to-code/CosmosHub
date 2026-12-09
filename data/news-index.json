@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-09T01:24:51.638Z",
-  "lastRunId": "run-1796779488685-nm3za8",
+  "lastUpdated": "2026-12-09T03:31:03.430Z",
+  "lastRunId": "run-1796787061083-g1y12j",
   "stats": {
-    "totalStories": 2449,
-    "lastRunAdded": 37
+    "totalStories": 2452,
+    "lastRunAdded": 3
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"a929c769a9e64b4c0c635e79a6f35d85\"",
-    "https://www.universetoday.com/feed": "W/\"6b18ad99-7604\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"a929c769a9e64b4c0c635e79a6f35d85\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"493932a904adcb2ea877e41792707fc9\"",
+    "https://www.universetoday.com/feed": "W/\"6b18bff8-7604\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"493932a904adcb2ea877e41792707fc9\"",
     "http://arxiv.org/rss/astro-ph": "09c90a16d01b02556e1ee1d963f5f1287278c9404dc6db86d1e0d84caf5f8c09",
     "https://spacenews.com/feed/": "W/\"c285593073e637bfbfdcaa56f462e239\"",
-    "https://www.astronomy.com/feed/": "W/\"282887297b2356bf52a4b9027c1bc9cb\"",
-    "https://spacepolicyonline.com/feed/": "\"7a118d14d8294ce4f8b4e7a5b8252b4d\""
+    "https://www.astronomy.com/feed/": "W/\"a65dc3095ca0a28dbaf0e20caaca3d0c\"",
+    "https://spacepolicyonline.com/feed/": "\"90f1aa3401d71cb2bfb62b45656513b4\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -29403,6 +29403,42 @@
       "archivedDate": "2026-12-09",
       "collection": "evening",
       "archivedAt": "2026-12-09T01:24:51.638Z"
+    },
+    "00103086be83ad13": {
+      "id": "00103086be83ad13",
+      "canonicalUrl": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa",
+      "title": "HASC Releases Final FY2027 NDAA",
+      "source": "SpacePolicyOnline",
+      "sourceKey": "spacepolicyonline",
+      "category": "Space Industry & Policy",
+      "pubDate": "Wed, 09 Dec 2026 02:42:43 +0000",
+      "archivedDate": "2026-12-09",
+      "collection": "morning",
+      "archivedAt": "2026-12-09T03:31:03.430Z"
+    },
+    "00191ff703c72492": {
+      "id": "00191ff703c72492",
+      "canonicalUrl": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 09 Dec 2026 02:03:37 +0000",
+      "archivedDate": "2026-12-09",
+      "collection": "morning",
+      "archivedAt": "2026-12-09T03:31:03.430Z"
+    },
+    "001aba3294d62fb5": {
+      "id": "001aba3294d62fb5",
+      "canonicalUrl": "https://www.astronomy.com/picture-of-the-day/photo/a-blast-site-in-monoceros",
+      "title": "A blast site in Monoceros",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 09 Dec 2026 01:31:18 +0000",
+      "archivedDate": "2026-12-09",
+      "collection": "morning",
+      "archivedAt": "2026-12-09T03:31:03.430Z"
     }
   }
 }
