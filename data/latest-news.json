@@ -1,8 +1,229 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T03:31:09.620Z",
+  "generatedAt": "2026-12-09T15:31:17.635Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000d157f335c48a4",
+      "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
+      "link": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system",
+      "desc": "Using the James Webb Space Telescope, astronomers may have discovered three newborn exomoons around a Jupiter-sized world in the Orion Nebula.",
+      "pubDate": "Wed, 09 Dec 2026 15:18:55 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0011bb64abcfe438",
+      "title": "Spacecraft snaps a selfie with Mercury's north pole | Space photo of the day for Dec. 9, 2026",
+      "link": "https://www.space.com/astronomy/mercury/spacecraft-snaps-a-selfie-with-mercurys-north-pole-space-photo-of-the-day-for-dec-9-2026",
+      "desc": "BepiColombo snapped a selfie above Mercury's northern pole region on January 8, 2025.",
+      "pubDate": "Wed, 09 Dec 2026 15:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0017c143e74c37a8",
+      "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+      "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale",
+      "desc": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […]\nThe post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
+      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "00008fedee50cfb6",
+      "title": "Dec. 9, 1978: The Pioneer Venus Multiprobe reaches Venus",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-9-1978-the-pioneer-venus-multiprobe-reaches-venus",
+      "desc": "With five different components, the Pioneer Venus Multiprobe mission’s goal was to collect and return data on the venusian atmosphere and the planet’s habitability. The Large Probe featured a suite of seven instruments in a pressurized container, including a mass spectrometer, a gas chromatograph, a",
+      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Wed, 09 Dec 2026 13:47:27 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000f54e3f36fbcfd",
+      "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
+      "link": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+      "desc": "After more than 25 years in orbit around the Red Planet, NASA's Mars Odyssey orbiter has officially ended its mission due to hardware malfunctions.",
+      "pubDate": "Wed, 09 Dec 2026 13:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001fc3c5c032be79",
+      "title": "Satellite data reveals a 'somber milestone' about Earth's climate – is it too late? 'It's really the survival of humanity that's at stake'",
+      "link": "https://www.space.com/science/climate-change/satellite-data-reveals-a-somber-milestone-about-earths-climate-is-it-too-late-its-really-the-survival-of-humanity-thats-at-stake",
+      "desc": "Earth's climate has reached a somber milestone,  but is it too late for humanity to turn things around?",
+      "pubDate": "Wed, 09 Dec 2026 12:55:11 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001b750c48e28987",
+      "title": "The Sky Today on Wednesday, December 9: Catch Pazmino’s Cluster",
+      "link": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-9-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 8: Io and Europa cross Jupiter Sitting right at the border of Camelopardalis and Cassiopeia in the north, open cluster Stock 23 (also known as Pazmino’s Cluster) is perfectly placed in a dark sky for observers toni",
+      "pubDate": "Wed, 09 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001c333a6251f310",
+      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
+      "desc": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
+      "pubDate": "Wed, 09 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000ad868670a0f00",
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
+      "desc": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+      "pubDate": "Wed, 09 Dec 2026 05:01:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000c844a59284a59",
+      "title": "House and Senate Committees Release New NASA Authorization Bill",
+      "link": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill",
+      "desc": "The House and Senate committees that oversee NASA released the final text of a new 2026 NASA authorization bill today. The bipartisan bill reaffirms support for the Artemis program to […]",
+      "pubDate": "Wed, 09 Dec 2026 04:31:48 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "00198c736d1f8494",
+      "title": "In a star nursery close to Earth, astronomers detect signs of three newborn moons",
+      "link": "https://phys.org/news/2026-12-star-nursery-earth-astronomers-newborn.html",
+      "desc": "In our solar system, moons outnumber planets 20 to 1, but travel a bit farther into space, and this lunar abundance abruptly fades. Of the nearly 6,500 confirmed planets found circling stars beyond our sun, not one has a confirmed moon in its orbit.",
+      "pubDate": "Wed, 09 Dec 2026 10:00:04 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
     {
       "id": "00103086be83ad13",
       "title": "HASC Releases Final FY2027 NDAA",
@@ -56,6 +277,43 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "0010970266355632",
+      "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
+      "desc": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago.",
+      "pubDate": "Wed, 09 Dec 2026 06:01:58 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00012ebfa97ae5db",
+      "title": "Before a star is born: Sniffing out benzonitrile in a prestellar core",
+      "link": "https://phys.org/news/2026-12-star-born-sniffing-benzonitrile-prestellar.html",
+      "desc": "For the first time, scientists have identified the large carbon-ring molecule benzonitrile in the contracting dense core where a new stellar system will be born. Using the U.S. National Science Foundation Green Bank Telescope (NSF GBT), researchers made the detection of benzonitrile in the central d",
+      "pubDate": "Wed, 09 Dec 2026 05:00:30 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -447,6 +705,24 @@
       }
     },
     {
+      "id": "0002e9e09c6051ad",
+      "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+      "desc": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speed",
+      "pubDate": "Tue, 08 Dec 2026 22:53:33 EST",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "000f4fbd3847b6e0",
       "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
       "link": "https://www.jpl.nasa.gov/news/nasas-mars-rovers-close-out-year-of-records-new-science",
@@ -627,24 +903,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Tue, 08 Dec 2026 13:28:19 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     },
@@ -850,25 +1108,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "00102f78b18e72fe",
-      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope",
-      "desc": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
-      "pubDate": "Tue, 08 Dec 2026 08:16:43 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -4680,24 +4919,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "00131f87b38cf030",
-      "title": "The Sky Today on Wednesday, December 2: Vesta stands still",
-      "link": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-2-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 1: Pallas reaches a stationary point It’s now asteroid 4 Vesta’s turn to reach a stationary point at 11 A.M. EST as it, too, swims through the domain of Cetus the Whale. Visible in the evening sky, Vesta sits more ",
-      "pubDate": "Wed, 02 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     },
@@ -9039,228 +9260,6 @@
           "Astronomy",
           "Research",
           "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00110dfbaaf3e21b",
-      "title": "UNIONS and Euclid: Calibrating point source-galaxy separation for ground-based surveys",
-      "link": "https://arxiv.org/abs/2611.34047",
-      "desc": "arXiv:2611.34047v1 Announce Type: new \nAbstract: Efficient separation of unresolved point sources from extended objects (star-galaxy separation) is essential for deep wide-field imaging surveys, particularly at faint magnitudes where morphological differences become subtle. We assess two morphology-",
-      "pubDate": "Thu, 26 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000e88b5ea134bf5",
-      "title": "Weak buoyancy and cold lithospheres decouple interior melting from seafloor volcanism on icy ocean worlds",
-      "link": "https://arxiv.org/abs/2611.33478",
-      "desc": "arXiv:2611.33478v1 Announce Type: new \nAbstract: On icy ocean worlds, deep silicate melting can generate sufficient pressure to open fractures while magma freezes before reaching the ocean. We identify a coupled transport regime by linking finite melt segregation and nonlinear rock relaxation to fra",
-      "pubDate": "Thu, 26 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0004f22a4d958f70",
-      "title": "When precision exceeds fidelity: systematic error quantification for inference with misspecified simulators",
-      "link": "https://arxiv.org/abs/2611.33282",
-      "desc": "arXiv:2611.33282v1 Announce Type: new \nAbstract: As scientific datasets grow in complexity and precision, the primary source of uncertainty in parameter inference shifts from measurement noise to systematic errors within the simulators themselves. In this setting, Bayesian evidence concentrates on w",
-      "pubDate": "Thu, 26 Nov 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0017cc16ad849ea7",
-      "title": "Scientists discover quasar formed within a mere 630 million years of the Big Bang, setting a record",
-      "link": "https://phys.org/news/2026-11-scientists-quasar-mere-million-years.html",
-      "desc": "Scientists have discovered the most distant quasar yet, the core of a galaxy with a slow-chomping black hole at its center dating back to nearly the dawn of the universe.",
-      "pubDate": "Thu, 26 Nov 2026 09:00:02 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000870fc542cfe27",
-      "title": "FCC Approves Elon Musk’s One Million Orbital Data Centers",
-      "link": "https://spacepolicyonline.com/news/fcc-approves-elon-musks-one-million-orbital-data-centers",
-      "desc": "FCC Chairman Brendan Carr announced today that the FCC has approved Elon Musk’s request to launch one million satellites to low Earth orbit to serve as data centers in space. […]",
-      "pubDate": "Thu, 26 Nov 2026 00:42:50 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
-        ]
-      }
-    },
-    {
-      "id": "0008726cef775e5e",
-      "title": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm",
-      "desc": "Scientists have solved the mystery of strange trenches scattered across Australia’s vast Nullarbor Plain, revealing an extensive hidden world beneath the surface. These subtle landscape features are created as deeply buried cave systems slowly collapse upward over millions of years. The discovery co",
-      "pubDate": "Thu, 26 Nov 2026 06:06:15 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001ecf45d18e426f",
-      "title": "Euclid's Record-Setting Quasar Probes Black Hole Formation",
-      "link": "https://www.universetoday.com/articles/euclids-record-setting-quasar-probes-black-hole-formation",
-      "desc": "The ESA's Euclid Space Telescope has found a record-setting quasar. Euclid found it at redshift z=8.13, corresponding to about 630 million years after the Big Bang. It beats the record by about 40 million years. How these quasars formed is puzzling, but each new detection at greater distances leads ",
-      "pubDate": "Wed, 25 Nov 2026 23:04:11 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00081e9eef81ade0",
-      "title": "FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical",
-      "link": "https://phys.org/news/2026-11-fcc-spacex-deploy-million-satellites.html",
-      "desc": "The Trump administration on Wednesday gave SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a long-held, lofty goal of Elon Musk's rocket company, in a move that has raised both skepticism and alarm among some scientists.",
-      "pubDate": "Thu, 26 Nov 2026 04:33:26 EST",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000c6e8155788444",
-      "title": "Study Finds Artemis Astronauts Will Enjoy Moon-Grown Potatoes",
-      "link": "https://www.universetoday.com/articles/study-finds-artemis-astronauts-will-enjoy-moon-grown-potatoes",
-      "desc": "Researchers have shown that potatoes grown in simulated lunar soil fortified with organic matter are safe to eat and can achieve growth and yields comparable to those produced on Earth.",
-      "pubDate": "Wed, 25 Nov 2026 22:53:09 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0008083237cf77a4",
-      "title": "December full moon 2026: When, where and how to see the Cold Moon",
-      "link": "https://www.space.com/stargazing/december-full-moon-2026-when-where-and-how-to-see-the-cold-moon",
-      "desc": "Your guide to December's full Cold Moon, from peak times to skywatching highlights.",
-      "pubDate": "Wed, 25 Nov 2026 22:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001c821c8772d764",
-      "title": "On this day in space! Nov. 25, 1970: NASA's 'wingless' M2-F3 'lifting body' aircraft makes its 1st powered flight ahead of supersonic tests",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-25-2026",
-      "desc": "On Nov. 25, 1970, an experimental aircraft called the Northrop M2-F3 made its first powered flight. Here's why it mattered.",
-      "pubDate": "Wed, 25 Nov 2026 21:22:27 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0004ef13f36541be",
-      "title": "The Event Horizon Telescope Views the Dynamics and Geometry of a Black Hole Jet in Extreme Detail",
-      "link": "https://www.universetoday.com/articles/the-event-horizon-telescope-views-the-dynamics-and-geometry-of-a-black-hole-jet-in-extreme-detailele",
-      "desc": "Observations by the Event Horizon Telescope Collaboration resolved the innermost region of the blazar 3C 279 powerful jet emitted in unprecedented detail.",
-      "pubDate": "Wed, 25 Nov 2026 20:25:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     }
