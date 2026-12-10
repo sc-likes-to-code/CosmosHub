@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-10T03:31:10.228Z",
-  "lastRunId": "run-1796873467085-y8d7xc",
+  "lastUpdated": "2026-12-10T05:52:09.055Z",
+  "lastRunId": "run-1796881926696-ifre54",
   "stats": {
-    "totalStories": 2497,
-    "lastRunAdded": 27
+    "totalStories": 2499,
+    "lastRunAdded": 2
   },
   "etags": {
     "https://www.nasa.gov/news-release/feed/": "W/\"63cd630a6d23b3fa818db5864668216e\"",
-    "https://www.universetoday.com/feed": "W/\"6b1a1161-74f8\"",
+    "https://www.universetoday.com/feed": "W/\"6b1a3b89-74f8\"",
     "https://blogs.nasa.gov/stationreport/feed/": "W/\"63cd630a6d23b3fa818db5864668216e\"",
     "http://arxiv.org/rss/astro-ph": "09c90a16d01b02556e1ee1d963f5f1287278c9404dc6db86d1e0d84caf5f8c09",
-    "https://spacenews.com/feed/": "W/\"70e0de43d283a4fc56acbfbdb812887b\"",
+    "https://spacenews.com/feed/": "W/\"90c7230340f82fbcd0ea5278e1e06973\"",
     "https://www.astronomy.com/feed/": "W/\"213980bef958628ceb634cbf9658dcb8\"",
     "https://spacepolicyonline.com/feed/": "\"bbce95b9dae384c2f07dfcc9d98f761d\""
   },
@@ -29979,6 +29979,30 @@
       "archivedDate": "2026-12-10",
       "collection": "morning",
       "archivedAt": "2026-12-10T03:31:10.228Z"
+    },
+    "00039c3a58306e5c": {
+      "id": "00039c3a58306e5c",
+      "canonicalUrl": "https://phys.org/news/2026-12-chandra-black-hole-pair.html",
+      "title": "Chandra confirms record-breaking black hole pair",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 09 Dec 2026 18:00:11 EST",
+      "archivedDate": "2026-12-10",
+      "collection": "evening",
+      "archivedAt": "2026-12-10T05:52:09.055Z"
+    },
+    "0017e8a428065102": {
+      "id": "0017e8a428065102",
+      "canonicalUrl": "https://phys.org/news/2026-12-europa-clipper-snaps-earth-images.html",
+      "title": "Europa Clipper snaps Earth images on way to Jupiter's icy moon",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Wed, 09 Dec 2026 18:00:08 EST",
+      "archivedDate": "2026-12-10",
+      "collection": "evening",
+      "archivedAt": "2026-12-10T05:52:09.055Z"
     }
   }
 }
