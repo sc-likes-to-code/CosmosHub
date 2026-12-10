@@ -1,8 +1,173 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T15:31:21.491Z",
+  "generatedAt": "2026-12-10T18:47:02.677Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00134873b4097694",
+      "title": "Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data",
+      "link": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data",
+      "desc": "Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C. Rubin Observatory in just one month.",
+      "pubDate": "Thu, 10 Dec 2026 18:26:39 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000c0193fb90bec2",
+      "title": "Is Canon’s mirrorless video camera a stellar choice for astrophotography?",
+      "link": "https://www.space.com/stargazing/skywatching-kit/is-canons-mirrorless-video-camera-a-stellar-choice-for-astrophotography",
+      "desc": "The Canon EOS R6 V is Canon’s latest mirrorless video camera, and we put it through its paces shooting astrophotography.",
+      "pubDate": "Thu, 10 Dec 2026 18:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001aee59da2dc120",
+      "title": "James Webb Space Telescope discovers some planets might flare like stars: 'We're seeing a lot of things that we've never seen before'",
+      "link": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before",
+      "desc": "Using the James Webb Space Telescope, astronomers have made the surprise discovery of young planets flaring like stars.",
+      "pubDate": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001867d8d335edd3",
+      "title": "Firing Harpoons Into a Moon Crater Could Build Humanity’s Biggest Radio Telescope",
+      "link": "https://www.universetoday.com/articles/firing-harpoons-into-a-moon-crater-could-build-humanitys-biggest-radio-telescope",
+      "desc": "A radio telescope on the far side of the Moon has been a favorite concept here at UT for a number of years now. There are so many advantages to such a system that it seems almost criminal not to consider one, and especially before we start sending too many other radio sources to the one pristinely r",
+      "pubDate": "Thu, 10 Dec 2026 16:45:42 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000fa0f09874109b",
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
+      "desc": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective",
+      "pubDate": "Thu, 10 Dec 2026 16:30:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000c3384079ec1fe",
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy",
+      "desc": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event,",
+      "pubDate": "Thu, 10 Dec 2026 16:12:40 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000bffecc51e9536",
+      "title": "Monster solar storms may be triggered by colliding sunspots, study suggests",
+      "link": "https://www.space.com/astronomy/sun/monster-solar-storms-may-be-triggered-by-colliding-sunspots-study-suggests",
+      "desc": "Have researchers found the key to forecasting solar storms?",
+      "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00043fff53f1da1d",
+      "title": "Space Force targets budget and procurement rules in next phase of reforms",
+      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms",
+      "desc": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress.\nThe post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews.",
+      "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "0006d5a234665a15",
+      "title": "This Autonomous Hovering Robot Could Explore Lunar Lava Tubes",
+      "link": "https://www.universetoday.com/articles/this-autonomous-hovering-robot-could-explore-lunar-lava-tubes",
+      "desc": "Lunar lava tubes are two things: pristine environments that are desirable scientific targets, and potential safe spaces for lunar astronauts. But they need to be explored first, and we need very capable robots to do it. The Lunar Underground eXplorer (LUX) could be the one.",
+      "pubDate": "Thu, 10 Dec 2026 15:33:37 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "00193de332a0b877",
       "title": "A new test for Space Force acquisition",
@@ -132,6 +297,25 @@
       }
     },
     {
+      "id": "0018bab6b27c8477",
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "desc": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace",
+      "pubDate": "Thu, 10 Dec 2026 10:40:00 +0100",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "ESA",
+        "key": "esa",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "ESA",
+          "Europe",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "000f25def05681f8",
       "title": "Enigmatic Planetary Nebulae Remain Key To Milky Way’s Chemical Enrichment",
       "link": "https://www.universetoday.com/articles/enigmatic-planetary-nebulae-remain-key-to-milky-ways-chemical-enrichment",
@@ -182,6 +366,82 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "00120ef97e95e6a0",
+      "title": "Interstellar comet 3I/ATLAS reflects light like some of our solar system's oldest meteorites",
+      "link": "https://phys.org/news/2026-12-interstellar-comet-3iatlas-solar-oldest.html",
+      "desc": "Comet 3I/ATLAS is the third confirmed interstellar object to visit our solar system. It is a celestial body that formed in another region of the Milky Way and arrived here after wandering among the stars for billions of years. It was visible from Earth between July and November 2025, generating sign",
+      "pubDate": "Thu, 10 Dec 2026 13:00:04 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000a27f279c163be",
+      "title": "Milky Way's superbubbles may explain the Radcliffe Wave and help sculpt our galaxy",
+      "link": "https://phys.org/news/2026-12-milky-superbubbles-radcliffe-sculpt-galaxy.html",
+      "desc": "From our vantage point inside the Milky Way, it is hard to study how the galaxy is structured. However, astronomers have identified areas where winds and supernova explosions from massive stars have carved out cavities in the interstellar gas and swept the surrounding material into dense shells. Now",
+      "pubDate": "Thu, 10 Dec 2026 12:30:04 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000ed7f91871f9a4",
+      "title": "Scientists release first 3D images of the solar wind from NASA's PUNCH mission",
+      "link": "https://phys.org/news/2026-12-scientists-3d-images-solar-nasa.html",
+      "desc": "New visuals from NASA's Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission are making the solar wind visible through novel three-dimensional imaging produced by Southwest Research Institute (SwRI). The latest 3D data reveal polarized light from the solar wind itself, which extends from ",
+      "pubDate": "Thu, 10 Dec 2026 12:00:07 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000afca053f7b184",
+      "title": "Newly discovered giant radio bubbles shed light on origin of odd radio circles",
+      "link": "https://phys.org/news/2026-12-newly-giant-radio-odd-circles.html",
+      "desc": "Researchers at the Shanghai Astronomical Observatory (SHAO) of the Chinese Academy of Sciences have discovered a pair of giant radio bubbles with low surface brightness in 944 MHz continuum data collected with the Australian Square Kilometer Array Pathfinder (ASKAP) as part of the Evolutionary Map o",
+      "pubDate": "Thu, 10 Dec 2026 11:40:14 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -759,6 +1019,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "001f0475bd63f038",
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "desc": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
+      "pubDate": "Wed, 09 Dec 2026 18:00:00 +0100",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "ESA",
+        "key": "esa",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "ESA",
+          "Europe",
+          "Science"
         ]
       }
     },
@@ -2000,6 +2279,25 @@
           "Physics",
           "Space",
           "Research"
+        ]
+      }
+    },
+    {
+      "id": "000c2d7e2a89c36e",
+      "title": "First images from Roman space telescope unveiled",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+      "desc": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
+      "pubDate": "Tue, 08 Dec 2026 09:00:00 +0100",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ESA",
+        "key": "esa",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "ESA",
+          "Europe",
+          "Science"
         ]
       }
     },
@@ -4264,25 +4562,6 @@
       }
     },
     {
-      "id": "0002186a405dda5a",
-      "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
-      "link": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
-      "desc": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around ot",
-      "pubDate": "Sat, 05 Dec 2026 11:30:01 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
       "id": "0010f700b035d791",
       "title": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
       "link": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored",
@@ -4665,6 +4944,25 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0018476922e4249a",
+      "title": "BepiColombo orbiters to separate on 9–10 December",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+      "desc": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one",
+      "pubDate": "Fri, 04 Dec 2026 09:05:56 +0100",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "ESA",
+        "key": "esa",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "ESA",
+          "Europe",
           "Science"
         ]
       }
@@ -5811,6 +6109,25 @@
           "Physics",
           "Space",
           "Research"
+        ]
+      }
+    },
+    {
+      "id": "0003b75c41d4acd0",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "desc": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
+      "pubDate": "Wed, 02 Dec 2026 10:00:00 +0100",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "ESA",
+        "key": "esa",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "ESA",
+          "Europe",
+          "Science"
         ]
       }
     },
@@ -8931,315 +9248,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "0019c7877b7edc35",
-      "title": "Robots, Not Astronauts, Will Have to Fix Space Data Centers",
-      "link": "https://www.universetoday.com/articles/robots-not-astronauts-will-have-to-fix-space-data-centers",
-      "desc": "Yesterday we explored some of the difficulties facing orbital data centers in our look at the bottleneck of launching enough solar panels and radiative cooling systems to power the AI computing boom in space. JPL physicist Dr. Slava Turyshev, who wrote the paper at the center of that article, also p",
-      "pubDate": "Thu, 26 Nov 2026 16:28:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001fb1f7000004be",
-      "title": "Cloudy Thanksgiving spoiling your stargazing? These star projectors are on offer for Black Friday",
-      "link": "https://www.space.com/stargazing/skywatching-kit/cloudy-thanksgiving-spoiling-your-stargazing-these-star-projectors-are-on-offer-for-black-friday",
-      "desc": "From night lights to educational home planetariums, I've rounded up the biggest Black Friday savings on star projectors, including a major saving on the coolest star projector I've ever tested.",
-      "pubDate": "Thu, 26 Nov 2026 16:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001501252ec721a2",
-      "title": "Rocket Lab launches Japanese satellite into orbit in record-setting Thanksgiving Day liftoff (video)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-sending-japanese-satellite-to-orbit-on-thanksgiving-day-launch-watch-it-live",
-      "desc": "Rocket Lab launched a radar imaging satellite for the Tokyo-based company Synspective, its largest customer, in a Thanksgiving Day liftoff.",
-      "pubDate": "Thu, 26 Nov 2026 16:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0014e9deef0e542c",
-      "title": "The closest exoplanets may host magnetic fields",
-      "link": "https://www.astronomy.com/science/the-closest-exoplanets-may-host-magnetic-fields",
-      "desc": "Signs of the first magnetic fields around rocky worlds could be crucial for habitability.\nThe post The closest exoplanets may host magnetic fields appeared first on Astronomy Magazine.",
-      "pubDate": "Thu, 26 Nov 2026 16:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000c28da6b26452a",
-      "title": "Cosmic 'betta fish' glows in spectacular nebula portrait | Space photo of the day for Nov. 26, 2026",
-      "link": "https://www.space.com/astronomy/cosmic-betta-fish-glows-in-spectacular-nebula-portrait-space-photo-of-the-day-for-nov-26-2026",
-      "desc": "The striking blue of the Betta Fish Nebula swims across the cosmic landscape in a new image from the Dark Energy Camera.",
-      "pubDate": "Thu, 26 Nov 2026 15:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000bb740db014103",
-      "title": "Prepare for Avengers: Doomsday and catch the entire MCU on Disney+ — now only $4.99/month",
-      "link": "https://www.space.com/entertainment/space-movies-shows/prepare-for-avengers-doomsday-and-catch-the-entire-mcu-on-disney-now-only-4-99-month",
-      "desc": "This Disney+ and Hulu bundle is now only $4.99 per month for a whole year, giving you access to the entire Marvel Cinematic Universe among other huge sci-fi franchises.",
-      "pubDate": "Thu, 26 Nov 2026 14:35:13 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001b076354264f5e",
-      "title": "Nov. 26, 2018: Mars InSight lander touches down",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/nov-26-2018-mars-insight-lander-touches-down",
-      "desc": "InSight, short for Interior Exploration using Seismic Investigations, Geodesy, and Heat Transport, landed on Mars Nov. 26, 2018, tasked with a simple yet challenging mission: unlock the mysteries of Mars’ interior. Top priorities included uncovering Mars’ internal structure by measuring the thicknes",
-      "pubDate": "Thu, 26 Nov 2026 14:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000b0f22b6506b0b",
-      "title": "Chang'e-6 Samples Reveal the Violent Chain Reaction That Built the Moon’s Largest Crater",
-      "link": "https://www.universetoday.com/articles/change-6-samples-reveal-the-violent-chain-reaction-that-built-the-moons-largest-crater",
-      "desc": "One of the most prominent features on the Moon is one we can’t regularly see, at least not completely. The South Pole-Aitken (SPA) basin is one of the largest, oldest, and deepest impact craters on the Moon, and until recently we’ve only been able to observe it from afar - and even then only when we",
-      "pubDate": "Thu, 26 Nov 2026 13:31:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00089524560b3c60",
-      "title": "Thanksgiving night sky 2026 — What to look for after dinner tonight",
-      "link": "https://www.space.com/stargazing/thanksgiving-night-sky-2026-what-to-look-for-after-dinner-tonight",
-      "desc": "From Saturn's magnificent rings to the waning gibbous moon, here's how to turn your Thanksgiving celebrations into a family skywatching adventure.",
-      "pubDate": "Thu, 26 Nov 2026 13:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000f213c5476f072",
-      "title": "DESTINY model tracks molecular chemistry on uneven, ice-covered grains in interstellar space",
-      "link": "https://phys.org/news/2026-11-destiny-tracks-molecular-chemistry-uneven.html",
-      "desc": "Interstellar space is the scene of active chemical processes: molecules form there in the gas, but also on the surface of tiny dust grains covered in ice. To better represent what happens on these surfaces, astrophysicists at the University of Liège are proposing a deterministic approach based on Ma",
-      "pubDate": "Thu, 26 Nov 2026 16:40:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000326fdf1a707af",
-      "title": "Space plants with hot sauce: What ISS astronauts will be eating on Thanksgiving (video)",
-      "link": "https://www.space.com/space-exploration/human-spaceflight/space-plants-with-hot-sauce-what-iss-astronauts-will-be-eating-on-thanksgiving-video",
-      "desc": "The astronauts on the International Space Station will celebrate Thanksgiving with some nontraditional fare. Tortillas, hot sauce and pasta are on the menu, at least for one of them.",
-      "pubDate": "Thu, 26 Nov 2026 11:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0007f4346ab15d67",
-      "title": "Catch up on 60 years of Star Trek this Thanksgiving weekend on Paramount+ — plans now 79% off",
-      "link": "https://www.space.com/entertainment/space-movies-shows/catch-up-on-60-years-of-star-trek-this-thanksgiving-weekend-on-paramount-plans-now-79-percent-off",
-      "desc": "Paramount+ memberships are now only $2.99 per month for the first two months for Black Friday 2026. This gets you access to almost every season of Star Trek and a host of great movies. The offer ends Nov. 30.",
-      "pubDate": "Thu, 26 Nov 2026 10:16:31 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000f5c807b58fa3a",
-      "title": "Universe Today's AI Policy",
-      "link": "https://www.universetoday.com/articles/universe-todays-ai-policy",
-      "desc": "AI is everywhere. But is it here, inside Universe Today right now? Here's a rant, loosely disguised as a policy, that's really just a pity party.",
-      "pubDate": "Thu, 26 Nov 2026 09:45:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00071e65c3478ea4",
-      "title": "JWST studies a tiny, metal-poor galaxy with just a fraction of the sun's oxygen abundance",
-      "link": "https://phys.org/news/2026-11-jwst-tiny-metal-poor-galaxy.html",
-      "desc": "Astronomers using the James Webb Space Telescope (JWST) have studied one of the most metal-poor galaxies known. Seen as it was around 12.2 billion years ago, LAP2 is a tiny system with a stellar mass comparable to that of a massive star cluster. The research paper was posted to the arXiv preprint se",
-      "pubDate": "Thu, 26 Nov 2026 15:00:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00006c154aebe178",
-      "title": "Light trails",
-      "link": "https://www.astronomy.com/picture-of-the-day/photo/light-trails",
-      "desc": "Egidio Vergani from Milan, Italy Star trails wheel around Polaris, the famed North Star that sits less than 1 degree from the north celestial pole. The imager captured this scene from Campo Cecina, near Carrara, Italy, where fireflies left yellow-green streaks across the hillside.\nThe post Light tra",
-      "pubDate": "Thu, 26 Nov 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000fbb924f47daae",
-      "title": "The Sky Today on Thursday, November 26: Thanksgiving turkey in the sky",
-      "link": "https://www.astronomy.com/observing/the-sky-today-thursday-november-26-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  November 25: Uranus at opposition Celebrate Thanksgiving with a celestial turkey: The famous Orion Nebula (M42) is also playfully known as the Turkey Nebula because it looks to some like a turkey, particularly in deep astro",
-      "pubDate": "Thu, 26 Nov 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00111dd383821d84",
-      "title": "Runaway pulsar escapes the remnant of its own supernova",
-      "link": "https://phys.org/news/2026-11-runaway-pulsar-remnant-supernova.html",
-      "desc": "A team of astronomers has spotted a rare example of a pulsar that has escaped the cloud of debris left by the supernova explosion in which it formed. Led by Rohit Dokara, formerly at the Max Planck Institute for Radio Astronomy, the team made the discovery by chance, adding to just a handful of simi",
-      "pubDate": "Thu, 26 Nov 2026 13:50:02 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     }
