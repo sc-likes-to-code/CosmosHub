@@ -1,8 +1,46 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T03:31:25.381Z",
+  "generatedAt": "2026-12-11T07:44:43.462Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0015a2fa18ebbb95",
+      "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace",
+      "desc": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
+      "pubDate": "Fri, 11 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0006c6aa1071d493",
+      "title": "Twin Cyclones, Opposite Spin",
+      "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
+      "desc": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
+      "pubDate": "Fri, 11 Dec 2026 05:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "001c286175ce6297",
       "title": "NASA Awards Contract for the Moon Base's Transportation System",
@@ -793,25 +831,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "000f7ecd6528c4aa",
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman",
-      "desc": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
-      "pubDate": "Thu, 10 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -9266,25 +9285,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "001959cc92b45251",
-      "title": "A distant galaxy may host two supermassive black holes merging into one",
-      "link": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
-      "desc": "Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward the new center and end up in a binary system, orbiting each other. Astronomers have found possible evid",
-      "pubDate": "Sun, 29 Nov 2026 13:20:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     }
