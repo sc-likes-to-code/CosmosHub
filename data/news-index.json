@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-11T15:31:12.702Z",
-  "lastRunId": "run-1797003069427-cazhy5",
+  "lastUpdated": "2026-12-11T19:59:47.107Z",
+  "lastRunId": "run-1797019184349-ft4rkz",
   "stats": {
-    "totalStories": 2638,
-    "lastRunAdded": 28
+    "totalStories": 2651,
+    "lastRunAdded": 13
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"cbdf4733b1c8293967b222ff0dcb282d\"",
-    "https://www.universetoday.com/feed": "W/\"6b1c1464-731e\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"99e8b4003fd7253f50e56994b3a18999\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"89f69169e2e8570bd1ecf8543483c834\"",
+    "https://www.universetoday.com/feed": "W/\"6b1c51e7-737b\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"89f69169e2e8570bd1ecf8543483c834\"",
     "http://arxiv.org/rss/astro-ph": "d206af6378d1e31dc893f3dd8dc4f0a6469b68ba6ec31d3528a76e6181cc98fc",
-    "https://spacenews.com/feed/": "W/\"983aa68b1670f29b7c71904193e8d407\"",
+    "https://spacenews.com/feed/": "W/\"d371bcecdbbf3c79b519d777329478a4\"",
     "https://www.astronomy.com/feed/": "W/\"b64e307e581947f3ffd765aa9da15af6\"",
-    "https://spacepolicyonline.com/feed/": "\"30e0290c2f5907887f3c593ba20dfe6a\""
+    "https://spacepolicyonline.com/feed/": "\"ef345af15dc898e56e143cee5d79ae7b\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -31671,6 +31671,162 @@
       "archivedDate": "2026-12-11",
       "collection": "evening",
       "archivedAt": "2026-12-11T15:31:12.702Z"
+    },
+    "0004140f231c461d": {
+      "id": "0004140f231c461d",
+      "canonicalUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
+      "title": "Historical Wind Tunnel Gallery",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 11 Dec 2026 19:22:28 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.106Z"
+    },
+    "000c5053c43008e2": {
+      "id": "000c5053c43008e2",
+      "canonicalUrl": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
+      "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 11 Dec 2026 19:00:00 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "0001bd7fda929f70": {
+      "id": "0001bd7fda929f70",
+      "canonicalUrl": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
+      "title": "Watch the Geminid meteor shower peak online with these free livestreams",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 11 Dec 2026 18:00:00 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "000c68bd58042cf6": {
+      "id": "000c68bd58042cf6",
+      "canonicalUrl": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
+      "title": "The Roman's Detailed View of a Changing Galaxy",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 11 Dec 2026 17:09:18 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "000ba0e6b96bfa3e": {
+      "id": "000ba0e6b96bfa3e",
+      "canonicalUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion",
+      "title": "Basic Object Motion",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 11 Dec 2026 17:05:34 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "0011db19f1f01329": {
+      "id": "0011db19f1f01329",
+      "canonicalUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance",
+      "title": "Free Fall without Air Resistance",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 11 Dec 2026 17:04:40 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "000a85f7d486e82a": {
+      "id": "000a85f7d486e82a",
+      "canonicalUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance",
+      "title": "Falling Object with Air Resistance",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 11 Dec 2026 17:04:24 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "000cc156c3c88dd7": {
+      "id": "000cc156c3c88dd7",
+      "canonicalUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law",
+      "title": "Aircraft Motion – Newton’s first law",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 11 Dec 2026 17:03:30 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "0002f8e777855d38": {
+      "id": "0002f8e777855d38",
+      "canonicalUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function",
+      "title": "Airplane Parts and Function",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 11 Dec 2026 17:02:03 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "0018567025139a5a": {
+      "id": "0018567025139a5a",
+      "canonicalUrl": "https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all",
+      "title": "Not guilty! Black holes may not kill their galaxies after all",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 11 Dec 2026 17:00:00 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "000c697d70451dab": {
+      "id": "000c697d70451dab",
+      "canonicalUrl": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
+      "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 11 Dec 2026 15:33:42 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "001221f6fd995711": {
+      "id": "001221f6fd995711",
+      "canonicalUrl": "https://phys.org/news/2026-12-mars-earth-atmosphere-functions.html",
+      "title": "Mars can help us better understand how the Earth's atmosphere functions",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Fri, 11 Dec 2026 14:40:09 EST",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "001cd0c2f26dd84f": {
+      "id": "001cd0c2f26dd84f",
+      "canonicalUrl": "https://phys.org/news/2026-12-meteor-showers-year.html",
+      "title": "Why do meteor showers happen at the same time every year?",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Fri, 11 Dec 2026 12:00:01 EST",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-11T19:59:47.107Z"
     }
   }
 }

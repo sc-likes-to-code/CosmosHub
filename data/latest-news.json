@@ -1,8 +1,212 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T15:31:23.976Z",
+  "generatedAt": "2026-12-11T19:59:55.410Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0004140f231c461d",
+      "title": "Historical Wind Tunnel Gallery",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
+      "desc": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright ",
+      "pubDate": "Fri, 11 Dec 2026 19:22:28 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000c5053c43008e2",
+      "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
+      "link": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
+      "desc": "Happy Hanukkah!",
+      "pubDate": "Fri, 11 Dec 2026 19:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0001bd7fda929f70",
+      "title": "Watch the Geminid meteor shower peak online with these free livestreams",
+      "link": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
+      "desc": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
+      "pubDate": "Fri, 11 Dec 2026 18:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000c68bd58042cf6",
+      "title": "The Roman's Detailed View of a Changing Galaxy",
+      "link": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
+      "desc": "NASA's Nancy Grace Roman Space Telescope is living up to expectations. It was planned as a 'wide, fast, and deep' observatory that would require only few hours to gather detailed images that other telescopes would need months of observation time to capture. One of its first images, of the merging Fo",
+      "pubDate": "Fri, 11 Dec 2026 17:09:18 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000ba0e6b96bfa3e",
+      "title": "Basic Object Motion",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion",
+      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its ",
+      "pubDate": "Fri, 11 Dec 2026 17:05:34 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0011db19f1f01329",
+      "title": "Free Fall without Air Resistance",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance",
+      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the obje",
+      "pubDate": "Fri, 11 Dec 2026 17:04:40 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000a85f7d486e82a",
+      "title": "Falling Object with Air Resistance",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance",
+      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object",
+      "pubDate": "Fri, 11 Dec 2026 17:04:24 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000cc156c3c88dd7",
+      "title": "Aircraft Motion – Newton’s first law",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law",
+      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a strai",
+      "pubDate": "Fri, 11 Dec 2026 17:03:30 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0002f8e777855d38",
+      "title": "Airplane Parts and Function",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function",
+      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mis",
+      "pubDate": "Fri, 11 Dec 2026 17:02:03 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0018567025139a5a",
+      "title": "Not guilty! Black holes may not kill their galaxies after all",
+      "link": "https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all",
+      "desc": "Everyone loves a twist in a murder mystery, and this one is a doozy! Black holes may not cut off star formation, thus \"killing\" their host galaxies at all, 13 years of astronomical data have shown.",
+      "pubDate": "Fri, 11 Dec 2026 17:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000c697d70451dab",
+      "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
+      "link": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
+      "desc": "After unexpectedly going quiet last month, NASA's intrepid Voyager 1 probe has phoned home from interstellar space.",
+      "pubDate": "Fri, 11 Dec 2026 15:33:42 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "00095dfd856f7595",
       "title": "Europa Clipper probe looks back at Earth on its way to Jupiter system | Space photo of the day for Dec. 11, 2026",
@@ -103,44 +307,6 @@
       "desc": "BEGINNER’S GUIDE TO AERONAUTICS Rocket Modeler Interactive Simulator Model Rocket This simulation was developed at the NASA Glenn Research Center in an effort to foster hands-on, inquiry-based learning in science and math. RocketModeler is a simulator that models the design and flight of a model roc",
       "pubDate": "Fri, 11 Dec 2026 14:56:47 +0000",
       "category": "Space Industry & Policy",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001e7bb54272f796",
-      "title": "Basic Rocket Motion",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-rocket-motion",
-      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Basic Rocket Motion Dimensions We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes i",
-      "pubDate": "Fri, 11 Dec 2026 14:56:28 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001f48dbb4fdc892",
-      "title": "Free Falling Objects",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-falling-objects",
-      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Free Falling Objects Falling through Vacuum An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m ",
-      "pubDate": "Fri, 11 Dec 2026 14:55:55 +0000",
-      "category": "Research & Science",
       "source": {
         "name": "NASA",
         "key": "nasa",
@@ -354,6 +520,25 @@
       }
     },
     {
+      "id": "001221f6fd995711",
+      "title": "Mars can help us better understand how the Earth's atmosphere functions",
+      "link": "https://phys.org/news/2026-12-mars-earth-atmosphere-functions.html",
+      "desc": "Atmospheric turbulence is the irregular motion of air that forms vortices of varying sizes. By studying these vortices we can learn about the motion of the air and the exchange of heat and energy between the surface and the atmosphere, key processes for understanding the behavior of the Earth's atmo",
+      "pubDate": "Fri, 11 Dec 2026 14:40:09 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "001eab2e863d1490",
       "title": "The Sky This Week from December 11 to 18: The Geminid meteor shower peaks",
       "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-11-to-18-2026",
@@ -386,6 +571,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "001cd0c2f26dd84f",
+      "title": "Why do meteor showers happen at the same time every year?",
+      "link": "https://phys.org/news/2026-12-meteor-showers-year.html",
+      "desc": "If you lie beneath the stars on a clear night, you will eventually see a meteor—a brief flash of light as a grain of dust crashes into Earth's atmosphere. On any night of the year, once your eyes adjust to the darkness, you should see a handful of these \"shooting stars\" per hour.",
+      "pubDate": "Fri, 11 Dec 2026 12:00:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9085,208 +9289,6 @@
           "NASA",
           "Space",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "00041ebe2e14b2ed",
-      "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
-      "desc": "SpaceX launched a classified mission for the U.S. Space Force on Sunday night (Nov. 29), the company's second liftoff in less than 13 hours.",
-      "pubDate": "Mon, 30 Nov 2026 16:01:35 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001dfbfb2fc6fed2",
-      "title": "Fly high for less with the lowest DJI drone deal we’ve seen this Cyber Monday",
-      "link": "https://www.space.com/technology/drones/fly-high-for-less-with-the-lowest-dji-drone-deal-weve-seen-this-cyber-monday",
-      "desc": "Whether you're a first-time flyer or looking for a Christmas gift that won't break the bank, this expert-approved DJI Neo Fly More Combo bundle is the cheapest DJI drone deal out there.",
-      "pubDate": "Mon, 30 Nov 2026 15:30:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0008f4b88d61326c",
-      "title": "ISS astronauts watch the moon melt into Earth | Space photo of the day for Nov. 30, 2026",
-      "link": "https://www.space.com/astronomy/moon/iss-astronauts-watch-the-moon-melt-into-earth-space-photo-of-the-day-for-nov-30-2026",
-      "desc": "This series of images shows moonset from aboard the International Space Station on Nov. 24, 2026.",
-      "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0018b658de35c44f",
-      "title": "Shopping for a space fan this Cyber Monday? This scientifically accurate star projector is the perfect Christmas gift and it’s never been cheaper",
-      "link": "https://www.space.com/stargazing/skywatching-kit/shopping-for-a-space-fan-this-cyber-monday-this-scientifically-accurate-star-projector-is-the-perfect-christmas-gift-and-its-never-been-cheaper",
-      "desc": "Entertaining and educational, this expert-approved portable star projector is $24 off for Cyber Monday, making it a great Christmas present for knowledge-hungry stargazers. But hurry, this deal is nearly over!",
-      "pubDate": "Mon, 30 Nov 2026 14:35:44 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00132fa8f71e5764",
-      "title": "Nov. 30, 1954: The first known human injury via a meteorite",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/nov-30-1954-the-first-known-human-injury-via-a-meteorite",
-      "desc": "On Nov. 30, 1954, Ann Hodges was napping on the couch in the living room of her Sylacauga, Alabama, home. At 2:46 p.m., an 8.5-pound (3.85 kilograms) rock crashed through her roof, bounced off a console radio, and hit her hip, leaving a large bruise. The rock – which was at first turned over toConti",
-      "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000dc53b199f2c7c",
-      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
-      "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight",
-      "desc": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […]\nThe post OSSIE: From In-House Technology to Orbital Operations. UARX Space",
-      "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
-        ]
-      }
-    },
-    {
-      "id": "00143c094f1f9276",
-      "title": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
-      "link": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
-      "desc": "LISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.",
-      "pubDate": "Mon, 30 Nov 2026 13:00:54 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000c771c49aa15b2",
-      "title": "No smooth fluid with one pressure holds open the classic wormhole in the simplest gravity coupling curvature to matter",
-      "link": "https://phys.org/news/2026-11-smooth-fluid-pressure-classic-wormhole.html",
-      "desc": "Can a wormhole be held open by the simplest kind of matter, a fluid with the same pressure in every direction, if gravity is modified? My colleague Davide Batic, our doctoral student Mark Essa Sukaiti and I tested this in the simplest theory in which curvature and matter are multiplied together. In ",
-      "pubDate": "Mon, 30 Nov 2026 17:20:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00132a478530bb00",
-      "title": "A new legal framework for planet Earth",
-      "link": "https://phys.org/news/2026-11-legal-framework-planet-earth.html",
-      "desc": "Why does the moon have legal protections that Earth lacks? Dr. Justin Sobion explores the surprising gap in international law and makes the case for a new model of Earth trusteeship to protect the planet for future generations.",
-      "pubDate": "Mon, 30 Nov 2026 17:00:04 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000d8c8f47cecbdb",
-      "title": "Astronomers uncover new evidence in the hunt for a missing planet beyond Neptune",
-      "link": "https://www.space.com/astronomy/solar-system/astronomers-uncover-new-evidence-in-the-hunt-for-a-missing-planet-beyond-neptune",
-      "desc": "The concept of Planet Nine has caught the astronomical community’s imagination, but is the world we are looking for just a little more massive than Earth?",
-      "pubDate": "Mon, 30 Nov 2026 11:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0011ed1bbd1a80b6",
-      "title": "Six months in orbit will test whether wood can replace aluminum in satellites",
-      "link": "https://phys.org/news/2026-11-months-orbit-wood-aluminum-satellites.html",
-      "desc": "Can wood replace aluminium in satellites and thereby help protect the atmosphere? To answer this question, four samples of densified wood were sent to the International Space Station (ISS) over the weekend. They will spend half a year there, braving the vacuum, radiation and extreme temperatures.",
-      "pubDate": "Mon, 30 Nov 2026 15:00:10 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     }
