@@ -19,7 +19,7 @@ function runGit(cmd) {
 
 function getChangedFiles() {
   try {
-    const status = runGit('git status --porcelain')
+    const status = runGit('git status --porcelain -uall')
     if (!status) return []
     return status
       .split('\n')
