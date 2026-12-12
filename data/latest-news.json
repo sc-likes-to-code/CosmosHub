@@ -1,8 +1,100 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T19:59:55.410Z",
+  "generatedAt": "2026-12-12T03:31:19.934Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001370d740991630",
+      "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
+      "link": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
+      "desc": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa — but there's much, much more to come.",
+      "pubDate": "Sat, 12 Dec 2026 02:05:59 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001f617791bc8ada",
+      "title": "What comes next for the Space Development Agency",
+      "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
+      "desc": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […]\nThe post What comes next for the Space Development Agency appeared first on SpaceNews.",
+      "pubDate": "Sat, 12 Dec 2026 01:10:18 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "0003322f9d5afd0a",
+      "title": "Organization Release: DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
+      "link": "https://noirlab.edu/public/news/noirlab2631",
+      "desc": "NSF–DOE Vera C. Rubin Observatory was officially inaugurated today at its mountaintop site in Chile, celebrating a major milestone for the international effort behind the observatory and its decade-long survey of the southern sky. The celebration of recent successes includes the discovery of almost ",
+      "pubDate": "Fri, 11 Dec 2026 14:56:33 -0700",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NOIRLab News",
+        "key": "noirlab",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Observatories",
+          "Astronomy",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000e1baeb0cf3c55",
+      "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
+      "desc": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
+      "pubDate": "Fri, 11 Dec 2026 21:01:24 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001f324494de8cec",
+      "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
+      "link": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
+      "desc": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
+      "pubDate": "Fri, 11 Dec 2026 21:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "0004140f231c461d",
       "title": "Historical Wind Tunnel Gallery",
@@ -186,6 +278,44 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "001334f858c84d7a",
+      "title": "Roman's detailed view of a changing galaxy",
+      "link": "https://phys.org/news/2026-12-roman-view-galaxy.html",
+      "desc": "The Nancy Grace Roman Space Telescope's (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images of the Orion Nebula and the Carina Nebula Complex ignited our brains' wonder centers. However, one of the less colorful im",
+      "pubDate": "Fri, 11 Dec 2026 22:20:03 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "00181bffa54a1d96",
+      "title": "A lunar voyage, a dog's survival tale and other stories that made us smile in 2026",
+      "link": "https://phys.org/news/2026-12-lunar-voyage-dog-survival-tale.html",
+      "desc": "Between the wars, economic upheaval and political intrigue, 2026 also delivered moments of joy and wonder, both big and small.",
+      "pubDate": "Fri, 11 Dec 2026 22:00:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -502,6 +632,25 @@
       }
     },
     {
+      "id": "0008fdfe396f862b",
+      "title": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet",
+      "link": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
+      "desc": "Earth is a spacecraft instrument technician's dream. We understand our planet's properties so well that there's no better place to test and calibrate spacecraft instruments. Many spacecraft take advantage of this fact, and NASA's Europa Clipper is the most recent mission to do so on its recent flyby",
+      "pubDate": "Fri, 11 Dec 2026 16:40:02 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "000c32d2a674b8fb",
       "title": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made",
       "link": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
@@ -516,6 +665,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "00002a5124554584",
+      "title": "Hera's asteroids glimpsed in alignment",
+      "link": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
+      "desc": "Two asteroids seem to become one in these latest images from the European Space Agency's Hera mission for planetary defense. The 151-m-diameter (495-foot-diameter) Dimorphos moonlet appears like a mound on the surface of the 730-m-diameter (2,400-foot-diameter) Didymos asteroid it orbits—but in fact",
+      "pubDate": "Fri, 11 Dec 2026 16:20:04 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -4467,24 +4635,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "00042413e73447cf",
-      "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
-      "desc": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
-      "pubDate": "Mon, 07 Dec 2026 22:09:30 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     },
@@ -9143,152 +9293,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "0016156a02206b81",
-      "title": "Alpine glow",
-      "link": "https://www.astronomy.com/picture-of-the-day/photo/alpine-glow",
-      "desc": "Radoslav Zboran, taken from Gerlos, Austria The core of the Milky Way rises above snowcapped peaks and the Durlassboden reservoir in the Austrian Alps. At right glows the orange star Antares, the heart of Scorpius. Sigma 35 mm lens at f/2.2 · modified Canon 6D DSLR camera · 30-second exposure at ISO",
-      "pubDate": "Mon, 30 Nov 2026 18:22:46 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001b9885295330dc",
-      "title": "'Star Wars: Starfighter' gets its 1st teaser trailer, showing off Ryan Gosling in high-speed dogfights",
-      "link": "https://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights",
-      "desc": "After \"The Mandalorian & Grogu\" failed to impress, Star Wars is plotting a return to the big screen that’s leaving familiar territory behind.",
-      "pubDate": "Mon, 30 Nov 2026 18:11:28 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00025143e20f29ad",
-      "title": "On this day in space! Nov. 30, 1954: A 10-pound meteorite crashed through Alabama woman's roof while she was napping on the couch (and hit her!)",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-30-2026",
-      "desc": "On Nov. 30, 1954, an Alabama woman received an out-of-this-world surprise when a 10-pound meteorite crashed through her roof and hit her in the side while she was napping on the couch.",
-      "pubDate": "Mon, 30 Nov 2026 17:52:12 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000bd1663db48d2f",
-      "title": "This Year's Antarctic Ozone Hole Was One of the Largest in Almost 50 Years",
-      "link": "https://www.universetoday.com/articles/this-years-antarctic-ozone-hole-was-one-of-the-largest-in-almost-50-years",
-      "desc": "Antarctic ozone holes are seasonal and one forms every year. The 2025 seasonal ozone hole was pretty small, but this year’s ozone hole was one of the largest in 48 years. A particularly strong polar vortex was the cause, and the hole is now closing as warmer, ozone-rich air from mid-latitudes penetr",
-      "pubDate": "Mon, 30 Nov 2026 17:23:08 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000ba26be9b5455d",
-      "title": "Astronomers discover an 'invincible' star that survived its own supernova explosion",
-      "link": "https://www.space.com/astronomy/stars/astronomers-discover-an-invincible-star-that-survived-its-own-supernova-explosion",
-      "desc": "Astronomers have discovered a white dwarf star that is a real survivor. The star escaped thermonuclear doom when it went supernova after overfeeding on a companion star.",
-      "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001523b18e0e373a",
-      "title": "Nuclear pathfinder mission to Ceres could usher in era of interplanetary transport",
-      "link": "https://phys.org/news/2026-11-nuclear-pathfinder-mission-ceres-usher.html",
-      "desc": "The dwarf planet Ceres has long captivated astrobiologists with the possibility that its rich chemistry could have given rise to ancient microbial life. NASA's Dawn mission, which orbited this main-belt asteroid in 2015, found abundant subsurface water ice as well as ammonia, nitrogen and hydrogen.",
-      "pubDate": "Mon, 30 Nov 2026 22:20:04 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00190e7610c1184c",
-      "title": "Are you an astrophotographer looking to go pro? Save $500 with this Cyber Monday Sony mirrorless camera deal",
-      "link": "https://www.space.com/stargazing/skywatching-kit/astrophotographers-save-500-dollars-cyber-monday-sony-camera-deal",
-      "desc": "This Sony A7R V is a real powerhouse, with our experts ranking it as one of the best pro cameras. At over $500 off for Cyber Monday, it's one of the best cameras for astrophotography and a great all-rounder too.",
-      "pubDate": "Mon, 30 Nov 2026 16:45:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001eae84d895d0c2",
-      "title": "Hubble Studies Galaxy Similar to Milky Way",
-      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way",
-      "desc": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would loo",
-      "pubDate": "Mon, 30 Nov 2026 16:16:57 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     }

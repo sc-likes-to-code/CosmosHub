@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-11T19:59:47.107Z",
-  "lastRunId": "run-1797019184349-ft4rkz",
+  "lastUpdated": "2026-12-12T03:31:12.133Z",
+  "lastRunId": "run-1797046270225-ntgfhm",
   "stats": {
-    "totalStories": 2651,
-    "lastRunAdded": 13
+    "totalStories": 2660,
+    "lastRunAdded": 9
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"89f69169e2e8570bd1ecf8543483c834\"",
-    "https://www.universetoday.com/feed": "W/\"6b1c51e7-737b\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"89f69169e2e8570bd1ecf8543483c834\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"72d4f647ae50491cea629165cd966b03\"",
+    "https://www.universetoday.com/feed": "W/\"6b1cb47c-722a\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"72d4f647ae50491cea629165cd966b03\"",
     "http://arxiv.org/rss/astro-ph": "d206af6378d1e31dc893f3dd8dc4f0a6469b68ba6ec31d3528a76e6181cc98fc",
-    "https://spacenews.com/feed/": "W/\"d371bcecdbbf3c79b519d777329478a4\"",
+    "https://spacenews.com/feed/": "W/\"2365096b25b9dc0c71140ded60f7beb2\"",
     "https://www.astronomy.com/feed/": "W/\"b64e307e581947f3ffd765aa9da15af6\"",
     "https://spacepolicyonline.com/feed/": "\"ef345af15dc898e56e143cee5d79ae7b\""
   },
@@ -31827,6 +31827,114 @@
       "archivedDate": "2026-12-12",
       "collection": "morning",
       "archivedAt": "2026-12-11T19:59:47.107Z"
+    },
+    "001370d740991630": {
+      "id": "001370d740991630",
+      "canonicalUrl": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
+      "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 12 Dec 2026 02:05:59 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-12T03:31:12.133Z"
+    },
+    "001f617791bc8ada": {
+      "id": "001f617791bc8ada",
+      "canonicalUrl": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
+      "title": "What comes next for the Space Development Agency",
+      "source": "SpaceNews",
+      "sourceKey": "spacenews",
+      "category": "Space Industry & Policy",
+      "pubDate": "Sat, 12 Dec 2026 01:10:18 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-12T03:31:12.133Z"
+    },
+    "0003322f9d5afd0a": {
+      "id": "0003322f9d5afd0a",
+      "canonicalUrl": "https://noirlab.edu/public/news/noirlab2631",
+      "title": "Organization Release: DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
+      "source": "NOIRLab News",
+      "sourceKey": "noirlab",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 11 Dec 2026 14:56:33 -0700",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-12T03:31:12.133Z"
+    },
+    "000e1baeb0cf3c55": {
+      "id": "000e1baeb0cf3c55",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
+      "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 11 Dec 2026 21:01:24 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-12T03:31:12.133Z"
+    },
+    "001f324494de8cec": {
+      "id": "001f324494de8cec",
+      "canonicalUrl": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
+      "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 11 Dec 2026 21:00:00 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-12T03:31:12.133Z"
+    },
+    "001334f858c84d7a": {
+      "id": "001334f858c84d7a",
+      "canonicalUrl": "https://phys.org/news/2026-12-roman-view-galaxy.html",
+      "title": "Roman's detailed view of a changing galaxy",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 11 Dec 2026 22:20:03 EST",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-12T03:31:12.133Z"
+    },
+    "00181bffa54a1d96": {
+      "id": "00181bffa54a1d96",
+      "canonicalUrl": "https://phys.org/news/2026-12-lunar-voyage-dog-survival-tale.html",
+      "title": "A lunar voyage, a dog's survival tale and other stories that made us smile in 2026",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Fri, 11 Dec 2026 22:00:01 EST",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-12T03:31:12.133Z"
+    },
+    "0008fdfe396f862b": {
+      "id": "0008fdfe396f862b",
+      "canonicalUrl": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
+      "title": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 11 Dec 2026 16:40:02 EST",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-12T03:31:12.133Z"
+    },
+    "00002a5124554584": {
+      "id": "00002a5124554584",
+      "canonicalUrl": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
+      "title": "Hera's asteroids glimpsed in alignment",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 11 Dec 2026 16:20:04 EST",
+      "archivedDate": "2026-12-12",
+      "collection": "morning",
+      "archivedAt": "2026-12-12T03:31:12.133Z"
     }
   }
 }
