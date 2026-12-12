@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T03:31:12.133Z",
-  "lastRunId": "run-1797046270225-ntgfhm",
+  "lastUpdated": "2026-12-12T07:47:58.292Z",
+  "lastRunId": "run-1797061676429-01an3z",
   "stats": {
-    "totalStories": 2660,
-    "lastRunAdded": 9
+    "totalStories": 2662,
+    "lastRunAdded": 2
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"72d4f647ae50491cea629165cd966b03\"",
-    "https://www.universetoday.com/feed": "W/\"6b1cb47c-722a\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"72d4f647ae50491cea629165cd966b03\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"1d495c91797accee4f368b29d3a46c82\"",
+    "https://www.universetoday.com/feed": "W/\"6b1cfacc-722a\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"1d495c91797accee4f368b29d3a46c82\"",
     "http://arxiv.org/rss/astro-ph": "d206af6378d1e31dc893f3dd8dc4f0a6469b68ba6ec31d3528a76e6181cc98fc",
     "https://spacenews.com/feed/": "W/\"2365096b25b9dc0c71140ded60f7beb2\"",
     "https://www.astronomy.com/feed/": "W/\"b64e307e581947f3ffd765aa9da15af6\"",
-    "https://spacepolicyonline.com/feed/": "\"ef345af15dc898e56e143cee5d79ae7b\""
+    "https://spacepolicyonline.com/feed/": "\"0069127ca023cc3f29e0eaaae77b6d3b\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -31935,6 +31935,30 @@
       "archivedDate": "2026-12-12",
       "collection": "morning",
       "archivedAt": "2026-12-12T03:31:12.133Z"
+    },
+    "0015d875b60dffd3": {
+      "id": "0015d875b60dffd3",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Sat, 12 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "evening",
+      "archivedAt": "2026-12-12T07:47:58.292Z"
+    },
+    "00199cf359239afc": {
+      "id": "00199cf359239afc",
+      "canonicalUrl": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027",
+      "title": "Shutdown Averted as Senate Approves CR Through March 19, 2027",
+      "source": "SpacePolicyOnline",
+      "sourceKey": "spacepolicyonline",
+      "category": "Space Industry & Policy",
+      "pubDate": "Sat, 12 Dec 2026 03:58:54 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "evening",
+      "archivedAt": "2026-12-12T07:47:58.292Z"
     }
   }
 }
