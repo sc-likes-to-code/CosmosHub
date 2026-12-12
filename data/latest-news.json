@@ -1,8 +1,98 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T07:48:06.140Z",
+  "generatedAt": "2026-12-12T15:31:21.255Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000a47600e106788",
+      "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
+      "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
+      "desc": "Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.",
+      "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0002e7dc4b38f90a",
+      "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
+      "desc": "On Dec. 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff occurred on Dec. 13. Here's why it mattered.",
+      "pubDate": "Sat, 12 Dec 2026 14:28:24 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001b657bc8d7547f",
+      "title": "Dec. 12, 1921: The death of Henrietta Swan Leavitt",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-12-1921-the-death-of-henrietta-swan-leavitt",
+      "desc": "Born in Massachusetts on July 4, 1868, Henrietta Swan Leavitt attended the country’s first co-ed college, Oberlin, before completing her degree at the Society for Collegiate Instruction of Women (today, Radcliffe College). She studied astronomy only in her last year of school. But after she voluntee",
+      "pubDate": "Sat, 12 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0005b8f8e52cc295",
+      "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
+      "link": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
+      "desc": "'You really feel your place in the universe. How small of a speck we are in the universe.'",
+      "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001bf3349f43bc34",
+      "title": "The Sky Today on Saturday, December 12: Mercury passes Antares before dawn",
+      "link": "https://www.astronomy.com/observing/the-sky-today-saturday-december-12-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 11: Callisto and Io cross paths Mercury passes 5° north of Antares at 8 A.M. EST. However, the region they’re in rises only shortly before the Sun, so you’ll have only a brief window to catch a glimpse of the inner",
+      "pubDate": "Sat, 12 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0015d875b60dffd3",
       "title": "APOD: 2026 December 12 – Phaethon’s Brood",
@@ -23,6 +113,25 @@
       }
     },
     {
+      "id": "001e5f17ce15d5ff",
+      "title": "This autonomous hovering robot could explore lunar lava tubes",
+      "link": "https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html",
+      "desc": "Lava tubes could be the key to exploring the moon, and maybe Mars, too. They're natural, ready-made subsurface shelters that could be turned into habitable places, even laboratories, with some work. But they need more thorough exploration before we can know that for sure.",
+      "pubDate": "Sat, 12 Dec 2026 09:30:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "00199cf359239afc",
       "title": "Shutdown Averted as Senate Approves CR Through March 19, 2027",
       "link": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027",
@@ -38,6 +147,42 @@
           "Policy",
           "Law",
           "Industry"
+        ]
+      }
+    },
+    {
+      "id": "000ad91fc1bcdc3c",
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "desc": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of",
+      "pubDate": "Sat, 12 Dec 2026 08:10:49 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000af799c62ce7ad",
+      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+      "desc": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding",
+      "pubDate": "Sat, 12 Dec 2026 07:54:50 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
         ]
       }
     },
@@ -545,7 +690,7 @@
     },
     {
       "id": "001fa997b5d7460e",
-      "title": "SpaceX launches mysterious US spy satellite to orbit from California",
+      "title": "SpaceX launches mysterious US spy satellite to orbit from California (video)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
       "desc": "SpaceX sent a classified mission for the U.S. National Reconnaissance Office to orbit today (Dec. 11), continuing a string of national security launches for the company.",
       "pubDate": "Fri, 11 Dec 2026 14:21:20 +0000",
@@ -558,6 +703,24 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "00105ff70b0a436e",
+      "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
+      "desc": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into n",
+      "pubDate": "Fri, 11 Dec 2026 19:41:38 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
         ]
       }
     },
@@ -5195,24 +5358,6 @@
       }
     },
     {
-      "id": "001da970baa03809",
-      "title": "The Sky Today on Monday, December 7: The Moon joins Mercury before dawn",
-      "link": "https://www.astronomy.com/observing/the-sky-today-monday-december-7-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 6: Galaxy Perseus A glows Mercury is dropping lower day by day, hugging the horizon more closely when viewed at the same time each morning. Fortunately it’s also remained bright, which could help you find it even i",
-      "pubDate": "Mon, 07 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "001869ee9a6adea2",
       "title": "Gravity maps of the moon hint at four hidden lava tubes that could someday provide a safe haven for astronauts",
       "link": "https://phys.org/news/2026-12-gravity-moon-hint-hidden-lava.html",
@@ -9142,150 +9287,6 @@
       "desc": "Northrop Grumman's robotic Cygnus XL freighter arrived at the International Space Station early Tuesday morning (Dec. 1), two days after it launched atop a SpaceX rocket.",
       "pubDate": "Mon, 30 Nov 2026 23:00:00 +0000",
       "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00084e924c5cf4cd",
-      "title": "Faraway Object Beckons From The Very Infant Universe",
-      "link": "https://www.universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe",
-      "desc": "It took a little doing, but an international group of astronomers has measured the most distant Little Red Dot (LRD) known. It's actually a supermassive black hole existing in an infant galaxy at a time when the Universe was at most only 500 million years old. That's awfully early for such a massive",
-      "pubDate": "Mon, 30 Nov 2026 21:38:36 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001912cc926afa15",
-      "title": "These Celestron binoculars are great for hands-on stargazing — late Cyber Monday discounts are keeping prices low",
-      "link": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals",
-      "desc": "Cyber Monday binocular deals are still active on some of our favorite Celestron models. They're great for stargazing, birdwatching and taking out on adventures.",
-      "pubDate": "Mon, 30 Nov 2026 21:30:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0019b38eb6c41ae6",
-      "title": "Searching for Trapped Dark Matter in the Sun, Earth, Jupiter and White Dwarfs",
-      "link": "https://www.universetoday.com/articles/searching-for-trapped-dark-matter-in-the-sun-earth-jupiter-and-white-dwarfs",
-      "desc": "Physicists are searching everywhere for dark matter. If dark matter is weakly interacting massive particles (WIMPS), then it's theoretically possible they can become trapped in the Sun, Earth, Jupiter, even white dwarfs, and then be forced to self-annihilate. Physicists can't search for WIMPS direct",
-      "pubDate": "Mon, 30 Nov 2026 20:45:30 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00085efd1cd71709",
-      "title": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday",
-      "link": "https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday",
-      "desc": "The OG Canon EOS R5 is, insanely, $899 cheaper at Amazon this Cyber Monday and it's absolutely perfect for astrophotography and general shooting.",
-      "pubDate": "Mon, 30 Nov 2026 20:21:57 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000c9e1c13f00cab",
-      "title": "Could there be life on icy moons in our solar system like Europa?",
-      "link": "https://www.space.com/space-exploration/search-for-life/could-there-be-life-on-icy-moons-in-our-solar-system-like-europa",
-      "desc": "Given the evidence pointing to a liquid ocean beneath Europa's ice, scientists wonder whether life might potentially thrive beneath the moon's icy shell.",
-      "pubDate": "Mon, 30 Nov 2026 20:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0012d632e29cff3a",
-      "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
-      "link": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
-      "desc": "A new report claims that Iran has been using SpaceX's Starlink satellites to support attacks against U.S. troops. But the company says there's no evidence of this.",
-      "pubDate": "Mon, 30 Nov 2026 19:31:59 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0010f00a8bce2d8f",
-      "title": "I thought I'd missed this Cyber Monday smart telescope deal, but I'm kicking off my astrophotography journey by saving three figures now!",
-      "link": "https://www.space.com/stargazing/skywatching-kit/i-thought-id-missed-this-cyber-monday-deal-but-im-kicking-off-my-astrophotography-journey-by-saving-three-figures-on-this-smart-telescope",
-      "desc": "This Dwarflab Dwarf 3 smart telescope is £100 off in the UK this Cyber Monday and as a budding astrophotographer, I'm counting on it cutting through light pollution and letting me capture stunning hi-res images.",
-      "pubDate": "Mon, 30 Nov 2026 19:30:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00158f5750e9dcae",
-      "title": "'Ace Combat 8' offers a grim warning about space warfare and surrendering our future to corporations",
-      "link": "https://www.space.com/entertainment/space-games/ace-combat-8-offers-a-grim-warning-about-space-warfare-and-surrendering-our-future-to-corporations",
-      "desc": "The latest \"Ace Combat\" is as over-the-top as you'd expect, but its central conflicts take a prescient look to the stars.",
-      "pubDate": "Mon, 30 Nov 2026 19:00:00 +0000",
-      "category": "Other Space Transmissions",
       "source": {
         "name": "Space.com",
         "key": "spacedotcom",

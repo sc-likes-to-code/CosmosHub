@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T07:47:58.292Z",
-  "lastRunId": "run-1797061676429-01an3z",
+  "lastUpdated": "2026-12-12T15:31:11.006Z",
+  "lastRunId": "run-1797089468117-qj49xm",
   "stats": {
-    "totalStories": 2662,
-    "lastRunAdded": 2
+    "totalStories": 2671,
+    "lastRunAdded": 9
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"1d495c91797accee4f368b29d3a46c82\"",
-    "https://www.universetoday.com/feed": "W/\"6b1cfacc-722a\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"0c2e0337cd6300fef03384d67c5638b8\"",
+    "https://www.universetoday.com/feed": "W/\"6b1d5d05-722a\"",
     "https://blogs.nasa.gov/stationreport/feed/": "W/\"1d495c91797accee4f368b29d3a46c82\"",
     "http://arxiv.org/rss/astro-ph": "d206af6378d1e31dc893f3dd8dc4f0a6469b68ba6ec31d3528a76e6181cc98fc",
-    "https://spacenews.com/feed/": "W/\"2365096b25b9dc0c71140ded60f7beb2\"",
-    "https://www.astronomy.com/feed/": "W/\"b64e307e581947f3ffd765aa9da15af6\"",
+    "https://spacenews.com/feed/": "W/\"a300c2290a1cdd95cb605fd9c63b5fc8\"",
+    "https://www.astronomy.com/feed/": "W/\"92e54a2dbbc0f0d97e3755da8ef8f9fa\"",
     "https://spacepolicyonline.com/feed/": "\"0069127ca023cc3f29e0eaaae77b6d3b\""
   },
   "articles": {
@@ -31959,6 +31959,114 @@
       "archivedDate": "2026-12-12",
       "collection": "evening",
       "archivedAt": "2026-12-12T07:47:58.292Z"
+    },
+    "000a47600e106788": {
+      "id": "000a47600e106788",
+      "canonicalUrl": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
+      "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "evening",
+      "archivedAt": "2026-12-12T15:31:11.006Z"
+    },
+    "0002e7dc4b38f90a": {
+      "id": "0002e7dc4b38f90a",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
+      "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Sat, 12 Dec 2026 14:28:24 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "evening",
+      "archivedAt": "2026-12-12T15:31:11.006Z"
+    },
+    "001b657bc8d7547f": {
+      "id": "001b657bc8d7547f",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-12-1921-the-death-of-henrietta-swan-leavitt",
+      "title": "Dec. 12, 1921: The death of Henrietta Swan Leavitt",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 12 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "evening",
+      "archivedAt": "2026-12-12T15:31:11.006Z"
+    },
+    "0005b8f8e52cc295": {
+      "id": "0005b8f8e52cc295",
+      "canonicalUrl": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
+      "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "evening",
+      "archivedAt": "2026-12-12T15:31:11.006Z"
+    },
+    "001bf3349f43bc34": {
+      "id": "001bf3349f43bc34",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-saturday-december-12-2026",
+      "title": "The Sky Today on Saturday, December 12: Mercury passes Antares before dawn",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 12 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-12",
+      "collection": "evening",
+      "archivedAt": "2026-12-12T15:31:11.006Z"
+    },
+    "001e5f17ce15d5ff": {
+      "id": "001e5f17ce15d5ff",
+      "canonicalUrl": "https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html",
+      "title": "This autonomous hovering robot could explore lunar lava tubes",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Sat, 12 Dec 2026 09:30:01 EST",
+      "archivedDate": "2026-12-12",
+      "collection": "evening",
+      "archivedAt": "2026-12-12T15:31:11.006Z"
+    },
+    "000ad91fc1bcdc3c": {
+      "id": "000ad91fc1bcdc3c",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 12 Dec 2026 08:10:49 EST",
+      "archivedDate": "2026-12-12",
+      "collection": "evening",
+      "archivedAt": "2026-12-12T15:31:11.006Z"
+    },
+    "000af799c62ce7ad": {
+      "id": "000af799c62ce7ad",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 12 Dec 2026 07:54:50 EST",
+      "archivedDate": "2026-12-12",
+      "collection": "evening",
+      "archivedAt": "2026-12-12T15:31:11.006Z"
+    },
+    "00105ff70b0a436e": {
+      "id": "00105ff70b0a436e",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
+      "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Fri, 11 Dec 2026 19:41:38 EST",
+      "archivedDate": "2026-12-12",
+      "collection": "evening",
+      "archivedAt": "2026-12-12T15:31:11.006Z"
     }
   }
 }
