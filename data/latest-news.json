@@ -1,8 +1,116 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T06:02:35.084Z",
+  "generatedAt": "2026-12-13T15:31:19.005Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001b2efe917f14ec",
+      "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
+      "link": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
+      "desc": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
+      "pubDate": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001d0608347ca9a9",
+      "title": "Dec. 13, 2012: Chang’e 2 flies by Toutatis",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-13-2012-change-2-flies-by-toutatis",
+      "desc": "After the successful completion of its Moon mission, China’s Chang’e 2 probe departed lunar orbit on June 9, 2011, and began its trip to asteroid 4179 Toutatis. After a brief layover at the Sun-Earth L2 Lagranian point, Chang’e 2 executed its flyby of the asteroid on Dec. 13, 2012. The flyby itself ",
+      "pubDate": "Sun, 13 Dec 2026 14:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0011b50c3fe8aee8",
+      "title": "Could a Spacecraft Surf Its Own Gravitational Waves?",
+      "link": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
+      "desc": "The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That’s the case for rocket fuel, xenon, or even light itself in the case of a “photon rocket” that pushes itself by shining a laser beam as its engine. But there’s another potential method a rea",
+      "pubDate": "Sun, 13 Dec 2026 13:23:41 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0001416f47dd8179",
+      "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
+      "link": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
+      "desc": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
+      "pubDate": "Sun, 13 Dec 2026 13:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0001241a1e530983",
+      "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
+      "link": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
+      "desc": "Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.",
+      "pubDate": "Sun, 13 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00011157d94410ce",
+      "title": "The Sky Today on Sunday, December 13: Jupiter stands still",
+      "link": "https://www.astronomy.com/observing/the-sky-today-sunday-december-13-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 12: Mercury passes Antares before dawn Neptune stands stationary in Pisces at 6 A.M. EST this morning, an hour before Jupiter also reaches a stationary point in Leo at 7 A.M. EST, just over 3° northwest of the Lion",
+      "pubDate": "Sun, 13 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000c9281ca1040d5",
       "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
@@ -23,6 +131,25 @@
       }
     },
     {
+      "id": "001c7eb04ad58524",
+      "title": "An unusual gamma-ray burst challenges the distinction between long and short bursts",
+      "link": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
+      "desc": "Astronomers have discovered unusual properties in the gamma-ray burst GRB 261010A. Its long duration would normally suggest a collapsing massive star, but the uncovered properties hint that it may instead have come from a merger between compact objects. The paper was published in Progress in High En",
+      "pubDate": "Sun, 13 Dec 2026 09:40:02 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "00092341eb424e07",
       "title": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
       "link": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
@@ -36,6 +163,60 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001100a37c735225",
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "desc": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are fa",
+      "pubDate": "Sun, 13 Dec 2026 08:13:20 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0005cdddd0fcdb8c",
+      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+      "desc": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and",
+      "pubDate": "Sun, 13 Dec 2026 07:28:40 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0015e3173b7141f8",
+      "title": "Astronomers discover a record-breaking pair of supermassive black holes",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+      "desc": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
+      "pubDate": "Sun, 13 Dec 2026 07:14:08 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
           "Science"
         ]
       }
@@ -192,24 +373,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
       "desc": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of",
       "pubDate": "Sat, 12 Dec 2026 08:10:49 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000af799c62ce7ad",
-      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
-      "desc": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding",
-      "pubDate": "Sat, 12 Dec 2026 07:54:50 EST",
       "category": "Astronomy & Astrophysics",
       "source": {
         "name": "ScienceDaily Space",
@@ -6622,24 +6785,6 @@
       }
     },
     {
-      "id": "001a804b2e637c34",
-      "title": "The Sky Today on Sunday, December 6: Galaxy Perseus A glows",
-      "link": "https://www.astronomy.com/observing/the-sky-today-sunday-december-6-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 5: The Moon shares Virgo with Venus Just a few hours after sunset, you’ll find the constellation Perseus climbing high in the east, perfectly placed for diving deep among some extragalactic treasures. Second-magnit",
-      "pubDate": "Sun, 06 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "000fbfe166b0647a",
       "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
@@ -9147,154 +9292,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "001bf18e51059725",
-      "title": "December 2026: What’s in the sky this month?",
-      "link": "https://www.astronomy.com/observing/sky-this-month-december-2026",
-      "desc": "Planets, meteors, and an occultation greet us in the last month of the year. Saturn puts on a fine evening show, with Neptune nearby. It’s a great time to find Uranus in Taurus. Jupiter dominates the night and Mars is brightening — it’s time to refamiliarize yourself with its surface features. And b",
-      "pubDate": "Tue, 01 Dec 2026 06:01:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00034d7025c08e20",
-      "title": "Nor’easter Churns Atlantic Waters",
-      "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
-      "desc": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-      "pubDate": "Tue, 01 Dec 2026 05:00:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0017c440b6c99d92",
-      "title": "Enceladus' Icy Plumes Reveal Secrets Beneath Its Surface",
-      "link": "https://www.universetoday.com/articles/enceladus-icy-plumes-reveal-secrets-beneath-its-surface",
-      "desc": "The plumes of Saturn’s moon, Enceladus, are one of the most incredible spectacles in our solar system, as they have been observed shooting massive amounts of water, water ice, and other substances from Enceladus’ subsurface ocean. Discovered and studied by NASA’s now-retired Cassini spacecraft, Ence",
-      "pubDate": "Tue, 01 Dec 2026 04:11:36 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001af80e828dd205",
-      "title": "Astronomers find a little red dot blasting out a fast wind",
-      "link": "https://phys.org/news/2026-11-astronomers-red-dot-blasting-fast.html",
-      "desc": "Little red dots are a class of small, red objects discovered by the James Webb Space Telescope in the early universe. They show unique spectral features, and no single explanation has fully described their nature. Now, astronomers have spotted an early-universe galaxy that behaves like a little red ",
-      "pubDate": "Tue, 01 Dec 2026 09:00:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0016be795d6e91a0",
-      "title": "A star exploded nearly 850 years ago but somehow survived",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-      "desc": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar ",
-      "pubDate": "Tue, 01 Dec 2026 08:26:31 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000121d9c2312ea6",
-      "title": "Dark matter could have its own periodic table",
-      "link": "https://phys.org/news/2026-11-dark-periodic-table.html",
-      "desc": "Dark matter is thought to make up around 85% of all the matter in the universe, but its true nature still eludes astronomers after decades of searching. One possible answer comes from the \"Mirror Twin Higgs\" model. Originally suggested to explain why the Higgs boson is so much lighter than theorists",
-      "pubDate": "Tue, 01 Dec 2026 07:40:05 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0002e38f9eddf094",
-      "title": "German startup Isar Aerospace to build heavy-lift rockets",
-      "link": "https://phys.org/news/2026-12-german-startup-isar-aerospace-heavy.html",
-      "desc": "German startup Isar Aerospace said Monday it is developing a reusable heavy-lift launch vehicle with a capacity of up to 50 tonnes, as the Munich-based space company seeks to compete with established rivals such as Elon Musk's SpaceX.",
-      "pubDate": "Tue, 01 Dec 2026 05:40:01 EST",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000c3dbb2951ef34",
-      "title": "Falcon 9 to launch Canadian radar satellite",
-      "link": "https://www.astronomy.com/whats-launching-this-week/falcon-9-to-launch-canadian-radar-satellite",
-      "desc": "Rocket launches this week On Monday, Nov. 30, CAS Space, a commercial launch company spun off from the Chinese Academy of Sciences, is slated to launch a Kinetica 1 rocket from the Haiyang Oriental Spaceport in China’s Shandong province at 8:45 p.m. EST, according to Next Spaceflight. The payload ha",
-      "pubDate": "Mon, 30 Nov 2026 23:24:02 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     }
