@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-12T15:31:11.006Z",
-  "lastRunId": "run-1797089468117-qj49xm",
+  "lastUpdated": "2026-12-13T03:31:12.359Z",
+  "lastRunId": "run-1797132670400-isbf6g",
   "stats": {
-    "totalStories": 2671,
-    "lastRunAdded": 9
+    "totalStories": 2673,
+    "lastRunAdded": 2
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"0c2e0337cd6300fef03384d67c5638b8\"",
-    "https://www.universetoday.com/feed": "W/\"6b1d5d05-722a\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"1d495c91797accee4f368b29d3a46c82\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"4cfe691726b53e53cfb42509eaab0a1d\"",
+    "https://www.universetoday.com/feed": "W/\"6b1e08a7-6f17\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"4cfe691726b53e53cfb42509eaab0a1d\"",
     "http://arxiv.org/rss/astro-ph": "d206af6378d1e31dc893f3dd8dc4f0a6469b68ba6ec31d3528a76e6181cc98fc",
-    "https://spacenews.com/feed/": "W/\"a300c2290a1cdd95cb605fd9c63b5fc8\"",
+    "https://spacenews.com/feed/": "W/\"8a68533ed78a827a2bb3b63b6397115b\"",
     "https://www.astronomy.com/feed/": "W/\"92e54a2dbbc0f0d97e3755da8ef8f9fa\"",
-    "https://spacepolicyonline.com/feed/": "\"0069127ca023cc3f29e0eaaae77b6d3b\""
+    "https://spacepolicyonline.com/feed/": "\"234baf8de2aa50ae26ae9bc608f1f526\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -32067,6 +32067,30 @@
       "archivedDate": "2026-12-12",
       "collection": "evening",
       "archivedAt": "2026-12-12T15:31:11.006Z"
+    },
+    "00092341eb424e07": {
+      "id": "00092341eb424e07",
+      "canonicalUrl": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
+      "title": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 13 Dec 2026 02:46:37 +0000",
+      "archivedDate": "2026-12-13",
+      "collection": "morning",
+      "archivedAt": "2026-12-13T03:31:12.359Z"
+    },
+    "00149f824bf57d96": {
+      "id": "00149f824bf57d96",
+      "canonicalUrl": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+      "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 12 Dec 2026 22:33:34 +0000",
+      "archivedDate": "2026-12-13",
+      "collection": "morning",
+      "archivedAt": "2026-12-13T03:31:12.359Z"
     }
   }
 }

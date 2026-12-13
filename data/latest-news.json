@@ -1,8 +1,44 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T15:31:21.255Z",
+  "generatedAt": "2026-12-13T03:31:20.281Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00092341eb424e07",
+      "title": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
+      "link": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
+      "desc": "The role of artificial intelligence (AI) in astronomy and planetary science has drastically increased in the last few years, including for data analysis, spacecraft and telescope automation, image resolution, and exoplanet discovery. While the scientific community continues to hone and improve AI’s ",
+      "pubDate": "Sun, 13 Dec 2026 02:46:37 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00149f824bf57d96",
+      "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+      "link": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+      "desc": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.",
+      "pubDate": "Sat, 12 Dec 2026 22:33:34 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000a47600e106788",
       "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
@@ -9259,42 +9295,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "001fb79e51770c93",
-      "title": "Water Vapor Reveals Black Hole Characteristics",
-      "link": "https://www.universetoday.com/articles/water-vapor-reveals-black-hole-characteristics",
-      "desc": "Black holes aren't the easiest things to spot in the Universe. They suck in everything that gets too close, including light. However, astronomers have other ways of detecting these objects. For one, the material that spirals into a black hole gets superheated, and that gives off radiation, often in ",
-      "pubDate": "Mon, 30 Nov 2026 23:21:29 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0013655756737294",
-      "title": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
-      "desc": "Northrop Grumman's robotic Cygnus XL freighter arrived at the International Space Station early Tuesday morning (Dec. 1), two days after it launched atop a SpaceX rocket.",
-      "pubDate": "Mon, 30 Nov 2026 23:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     }
