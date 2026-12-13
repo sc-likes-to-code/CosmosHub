@@ -1,8 +1,64 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T15:31:19.005Z",
+  "generatedAt": "2026-12-13T18:17:14.851Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0005de6d53af9582",
+      "title": "What’s Happening in Space Policy December 13-19, 2026",
+      "link": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026",
+      "desc": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in session […]",
+      "pubDate": "Sun, 13 Dec 2026 17:08:30 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "001f97818f547efe",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
+      "desc": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026",
+      "pubDate": "Sun, 13 Dec 2026 16:59:26 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000062bde22dbf8c",
+      "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026",
+      "desc": "On Dec. 13, 2012, a Chinese spacecraft flew by the asteroid Toutatis. Here's why it mattered.",
+      "pubDate": "Sun, 13 Dec 2026 15:32:31 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "001b2efe917f14ec",
       "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
@@ -6638,25 +6694,6 @@
       }
     },
     {
-      "id": "0012660078650669",
-      "title": "What’s Happening in Space Policy December 6-12, 2026",
-      "link": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-6-12-2026",
-      "desc": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 6-12, 2026 and any insight we can offer about them. The House and Senate are in session […]",
-      "pubDate": "Sun, 06 Dec 2026 22:40:40 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
-        ]
-      }
-    },
-    {
       "id": "00085f9b42e95504",
       "title": "Webb finds signs that hot Jupiters swallowed asteroid-like debris as they formed",
       "link": "https://phys.org/news/2026-12-webb-hot-jupiters-swallowed-asteroid.html",
@@ -9245,43 +9282,6 @@
       "link": "https://phys.org/news/2026-12-side-moon-vast-layer-radioactive.html",
       "desc": "The moon harbors radioactive isotopes left over from its early formation. In particular, uranium-238 and thorium-232 have long enough half-lives (4.4 billion and 14 billion years, respectively) to remain in relatively high abundance. Past studies have detected these radioactive materials but have no",
       "pubDate": "Tue, 01 Dec 2026 13:40:11 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001e067493acc00e",
-      "title": "Exoplanet Hazes May Fuel Prebiotic Chemistry",
-      "link": "https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry",
-      "desc": "Insights into exoplanet habitability has grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was habitable exoplanets are Earth-sized and orbit in the habitable zone of their stars like Earth, planets and moons in our solar system combined with the thou",
-      "pubDate": "Tue, 01 Dec 2026 06:58:39 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00104d6a55182f87",
-      "title": "Could gravity ever be flipped? New study suggests it could be possible—in the quantum realm",
-      "link": "https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html",
-      "desc": "Fundamentally, gravity attracts. But what if it could repel? A new paper published Dec. 1 in Physical Review A suggests this could be possible. The idea relies on the phenomenon of quantum superposition, where a particle can exist in a combination of two different locations at the same time.",
-      "pubDate": "Tue, 01 Dec 2026 11:40:01 EST",
       "category": "Research & Science",
       "source": {
         "name": "Phys.org Space",

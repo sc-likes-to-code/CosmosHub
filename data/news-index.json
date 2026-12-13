@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-13T15:31:10.502Z",
-  "lastRunId": "run-1797175867934-6b6tve",
+  "lastUpdated": "2026-12-13T18:17:08.655Z",
+  "lastRunId": "run-1797185826228-pya4vg",
   "stats": {
-    "totalStories": 2684,
-    "lastRunAdded": 10
+    "totalStories": 2687,
+    "lastRunAdded": 3
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"45c59dd36617cb8a058f9201c31af4f9\"",
-    "https://www.universetoday.com/feed": "W/\"6b1eaebd-709d\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"45c59dd36617cb8a058f9201c31af4f9\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"3dd627ddf5dc1862d56b84b63375ecd5\"",
+    "https://www.universetoday.com/feed": "W/\"6b1ed8e6-709d\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"d479f7803e5c92813960f168005c8832\"",
     "http://arxiv.org/rss/astro-ph": "d206af6378d1e31dc893f3dd8dc4f0a6469b68ba6ec31d3528a76e6181cc98fc",
-    "https://spacenews.com/feed/": "W/\"8a68533ed78a827a2bb3b63b6397115b\"",
+    "https://spacenews.com/feed/": "W/\"d7a6a69ca6a1929daf5a563bff0996bb\"",
     "https://www.astronomy.com/feed/": "W/\"135f217e7812e427cdde2ad03dd1e337\"",
-    "https://spacepolicyonline.com/feed/": "\"234baf8de2aa50ae26ae9bc608f1f526\""
+    "https://spacepolicyonline.com/feed/": "\"79179d4e721b2f4e6c06a2fead3e24c4\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -32223,6 +32223,42 @@
       "archivedDate": "2026-12-13",
       "collection": "evening",
       "archivedAt": "2026-12-13T15:31:10.502Z"
+    },
+    "0005de6d53af9582": {
+      "id": "0005de6d53af9582",
+      "canonicalUrl": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026",
+      "title": "What’s Happening in Space Policy December 13-19, 2026",
+      "source": "SpacePolicyOnline",
+      "sourceKey": "spacepolicyonline",
+      "category": "Space Industry & Policy",
+      "pubDate": "Sun, 13 Dec 2026 17:08:30 +0000",
+      "archivedDate": "2026-12-13",
+      "collection": "morning",
+      "archivedAt": "2026-12-13T18:17:08.655Z"
+    },
+    "001f97818f547efe": {
+      "id": "001f97818f547efe",
+      "canonicalUrl": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Sun, 13 Dec 2026 16:59:26 +0000",
+      "archivedDate": "2026-12-13",
+      "collection": "morning",
+      "archivedAt": "2026-12-13T18:17:08.655Z"
+    },
+    "000062bde22dbf8c": {
+      "id": "000062bde22dbf8c",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026",
+      "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Sun, 13 Dec 2026 15:32:31 +0000",
+      "archivedDate": "2026-12-13",
+      "collection": "morning",
+      "archivedAt": "2026-12-13T18:17:08.655Z"
     }
   }
 }
