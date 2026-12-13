@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-13T03:31:12.359Z",
-  "lastRunId": "run-1797132670400-isbf6g",
+  "lastUpdated": "2026-12-13T06:02:29.549Z",
+  "lastRunId": "run-1797141747448-7tyglk",
   "stats": {
-    "totalStories": 2673,
-    "lastRunAdded": 2
+    "totalStories": 2674,
+    "lastRunAdded": 1
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"4cfe691726b53e53cfb42509eaab0a1d\"",
-    "https://www.universetoday.com/feed": "W/\"6b1e08a7-6f17\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"45c59dd36617cb8a058f9201c31af4f9\"",
+    "https://www.universetoday.com/feed": "W/\"6b1e302a-6f17\"",
     "https://blogs.nasa.gov/stationreport/feed/": "W/\"4cfe691726b53e53cfb42509eaab0a1d\"",
     "http://arxiv.org/rss/astro-ph": "d206af6378d1e31dc893f3dd8dc4f0a6469b68ba6ec31d3528a76e6181cc98fc",
     "https://spacenews.com/feed/": "W/\"8a68533ed78a827a2bb3b63b6397115b\"",
@@ -32091,6 +32091,18 @@
       "archivedDate": "2026-12-13",
       "collection": "morning",
       "archivedAt": "2026-12-13T03:31:12.359Z"
+    },
+    "000c9281ca1040d5": {
+      "id": "000c9281ca1040d5",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Sun, 13 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-13",
+      "collection": "evening",
+      "archivedAt": "2026-12-13T06:02:29.549Z"
     }
   }
 }
