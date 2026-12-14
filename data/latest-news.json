@@ -1,8 +1,135 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T15:31:20.495Z",
+  "generatedAt": "2026-12-14T19:55:19.128Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00144d9ba362af67",
+      "title": "Europe’s next weather satellite rides Ariane 6",
+      "link": "https://www.astronomy.com/whats-launching-this-week/europes-next-weather-satellite-rides-ariane-6",
+      "desc": "Rocket launches this week Early Monday, Dec. 14, at 2:25 a.m. EST, a Long March 12 lifted off from the commercial launch site at Wenchang carrying the 31st group of SatNet satellites for Guowang. A few hours later, at 7:34 a.m. EST, Rocket Lab launched an Electron on a mission called Insight In Shin",
+      "pubDate": "Mon, 14 Dec 2026 19:42:59 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001e4d1463c75b25",
+      "title": "Winning images from Astronomy’s past photo contests",
+      "link": "https://www.astronomy.com/observing/winning-images-from-astronomys-past-photo-contests",
+      "desc": "Photography has been linked to astronomy since the art form’s beginnings. British astronomer John Herschel coined the term photography — Greek for “light” and “to write” — and his first photograph captured his father William Herschel’s 40-foot telescope, the instrument used to discover Enceladus. As",
+      "pubDate": "Mon, 14 Dec 2026 19:20:43 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00094ab9618a2752",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions",
+      "desc": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the i",
+      "pubDate": "Mon, 14 Dec 2026 19:08:48 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000331d107ddb363",
+      "title": "Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives",
+      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives",
+      "desc": "Haven’t kept up with the MCU since Endgame? Don't worry, we've got your back with our Avengers: Doomsday homework guide.",
+      "pubDate": "Mon, 14 Dec 2026 19:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001a6f6f8d534255",
+      "title": "Surprise! Rocket Lab launches mystery satellite for confidential customer (photo)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor",
+      "desc": "Rocket Lab launched an Earth-imaging satellite to orbit for a confidential customer this morning (Dec. 14), in a surprise liftoff that we learned about after the fact.",
+      "pubDate": "Mon, 14 Dec 2026 17:06:23 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000d7ae5305bfa60",
+      "title": "Venus may have once been habitable  — but for 10 times shorter than we thought",
+      "link": "https://www.space.com/astronomy/venus/venus-may-have-once-been-habitable-but-for-10-times-shorter-than-we-thought",
+      "desc": "If life ever existed on Venus, it may only have lasted 300 million years, early in the planet's history.",
+      "pubDate": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00032e54e654db29",
+      "title": "This Galaxy Has Lots of Gas, But Refuses to Form Stars",
+      "link": "https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars",
+      "desc": "How can astronomers explain an ancient galaxy that's stopped forming stars, yet still retains a large amount of star-forming gas? For now, they can't, other than to conclude that quenching mechanisms are more effiecient than thought,and that they were in place only 700 million years after the Big Ba",
+      "pubDate": "Mon, 14 Dec 2026 16:16:36 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000eaa60a8a52278",
       "title": "Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026",
@@ -204,6 +331,25 @@
       }
     },
     {
+      "id": "0007f2981cc4cd29",
+      "title": "Dimorphos asteroid casts shade on its Didymos parent",
+      "link": "https://phys.org/news/2026-12-dimorphos-asteroid-didymos-parent.html",
+      "desc": "With its wide crater from a spacecraft impact clearly visible, the Dimorphos moonlet casts shade on its parent asteroid, Didymos, as it orbits in this animated sequence of images from the European Space Agency's Hera mission for planetary defense.",
+      "pubDate": "Mon, 14 Dec 2026 14:40:13 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "000132b68dc3510c",
       "title": "The Sky Today on Monday, December 14: Catch the year’s best meteor shower",
       "link": "https://www.astronomy.com/observing/the-sky-today-monday-december-14-2026",
@@ -218,6 +364,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "001509ad5351a8a0",
+      "title": "Bennu sample reveals life's phosphorus chemistry, answering a question pursued for nearly 30 years",
+      "link": "https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
+      "desc": "In the years since NASA's OSIRIS-REx mission, led by the University of Arizona, delivered a sample of the asteroid Bennu to Earth, hundreds of scientists from across the world have identified a suite of organic molecules.",
+      "pubDate": "Mon, 14 Dec 2026 13:20:01 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9121,171 +9286,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "001bf0631ceef74e",
-      "title": "On this day in space! Dec. 1, 2013: China launches its 1st moon rover Yutu on Chang'e-3 lunar landing mission",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-1-2026",
-      "desc": "On Dec. 1, 2013 Eastern Time, China launched its first-ever mission to land a rover on the moon. Here's why the Chang'e-3 lander and Yutu rover mattered.",
-      "pubDate": "Tue, 01 Dec 2026 19:29:31 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00096394c6e0e442",
-      "title": "Venus dazzles and Mars doubles in brightness — Don't miss December's planetary show",
-      "link": "https://www.space.com/stargazing/venus-dazzles-and-mars-doubles-in-brightness-dont-miss-decembers-planetary-show",
-      "desc": "From Saturn's rings after sunset to a brilliant Venus before dawn, December offers plenty of reasons to look up.",
-      "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000b4ccf0854be58",
-      "title": "A 30-Year Movie of Tycho's Supernova's Expanding Blast Wave",
-      "link": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave",
-      "desc": "Tycho Brahe was an astronomer from before the invention of the telescope, known for his strong observational skills. He observed a supernova explosion in 1572 and now it's named after him. Tycho's supernova remnant is only several thousand light years away and has been extensively observed as its sh",
-      "pubDate": "Tue, 01 Dec 2026 18:07:40 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000e5e6eea909bac",
-      "title": "The Rise of Astrosociology: How Can Archaeology and Inform Analog Astronaut Missions?",
-      "link": "https://www.universetoday.com/articles/the-rise-of-astrosociology-how-can-archaeology-and-inform-analog-astronaut-missions",
-      "desc": "The Astrosociology Research Institute was founded in 2008 as part of a growing movement dedicated to examining humanity's future in space through the lens of the social sciences and related disciplines. The goal is to approach human spaceflight with the intent of ensuring that humanity will not only",
-      "pubDate": "Tue, 01 Dec 2026 17:39:28 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0008de3f2cb029ab",
-      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa",
-      "desc": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers light",
-      "pubDate": "Tue, 01 Dec 2026 17:00:05 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000e2573f2bae3f4",
-      "title": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?",
-      "link": "https://www.space.com/astronomy/dark-universe/does-dark-matter-leave-fingerprints-that-could-reveal-the-universes-hidden-physics",
-      "desc": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
-      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0016890fe8f7cda9",
-      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-      "desc": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potat",
-      "pubDate": "Tue, 01 Dec 2026 22:25:23 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001a390a9e5d250e",
-      "title": "Hubble Spots Sea of Stars",
-      "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars",
-      "desc": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These H",
-      "pubDate": "Tue, 01 Dec 2026 16:13:32 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0010f31c90bb9aca",
-      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-      "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists",
-      "desc": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […]\nThe post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-      "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
         ]
       }
     }

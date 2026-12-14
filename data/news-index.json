@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-14T15:31:12.962Z",
-  "lastRunId": "run-1797262271096-u6a9d8",
+  "lastUpdated": "2026-12-14T19:55:09.623Z",
+  "lastRunId": "run-1797278106398-sp4ffy",
   "stats": {
-    "totalStories": 2706,
-    "lastRunAdded": 15
+    "totalStories": 2715,
+    "lastRunAdded": 9
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"29fcb808ef21852d0c8d814ba918d9dc\"",
-    "https://www.universetoday.com/feed": "W/\"6b200028-70dc\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"9d5edd88ab57db69e7874a0d1aeff107\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"d6c4cd8596a6933a82112c04cb9c6be5\"",
+    "https://www.universetoday.com/feed": "W/\"6b204657-7052\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"dc11e05d214eb413c0ea16b835906558\"",
     "http://arxiv.org/rss/astro-ph": "d206af6378d1e31dc893f3dd8dc4f0a6469b68ba6ec31d3528a76e6181cc98fc",
-    "https://spacenews.com/feed/": "W/\"02a89378e62d3c3f51785a5690ebdae2\"",
-    "https://www.astronomy.com/feed/": "W/\"bec2d5e62ceb413e145b494c0cb53944\"",
-    "https://spacepolicyonline.com/feed/": "\"79179d4e721b2f4e6c06a2fead3e24c4\""
+    "https://spacenews.com/feed/": "W/\"153a13b88cb47794fb48ada63caea331\"",
+    "https://www.astronomy.com/feed/": "W/\"6a8fa0c3094abe326a14220b48cd0639\"",
+    "https://spacepolicyonline.com/feed/": "\"1c30a4297a62b441880678443ff41a28\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -32487,6 +32487,114 @@
       "archivedDate": "2026-12-14",
       "collection": "evening",
       "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "00144d9ba362af67": {
+      "id": "00144d9ba362af67",
+      "canonicalUrl": "https://www.astronomy.com/whats-launching-this-week/europes-next-weather-satellite-rides-ariane-6",
+      "title": "Europe’s next weather satellite rides Ariane 6",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 14 Dec 2026 19:42:59 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T19:55:09.623Z"
+    },
+    "001e4d1463c75b25": {
+      "id": "001e4d1463c75b25",
+      "canonicalUrl": "https://www.astronomy.com/observing/winning-images-from-astronomys-past-photo-contests",
+      "title": "Winning images from Astronomy’s past photo contests",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 14 Dec 2026 19:20:43 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T19:55:09.623Z"
+    },
+    "00094ab9618a2752": {
+      "id": "00094ab9618a2752",
+      "canonicalUrl": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Space Industry & Policy",
+      "pubDate": "Mon, 14 Dec 2026 19:08:48 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T19:55:09.623Z"
+    },
+    "000331d107ddb363": {
+      "id": "000331d107ddb363",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives",
+      "title": "Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Mon, 14 Dec 2026 19:00:00 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T19:55:09.623Z"
+    },
+    "001a6f6f8d534255": {
+      "id": "001a6f6f8d534255",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor",
+      "title": "Surprise! Rocket Lab launches mystery satellite for confidential customer (photo)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Space Industry & Policy",
+      "pubDate": "Mon, 14 Dec 2026 17:06:23 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T19:55:09.623Z"
+    },
+    "000d7ae5305bfa60": {
+      "id": "000d7ae5305bfa60",
+      "canonicalUrl": "https://www.space.com/astronomy/venus/venus-may-have-once-been-habitable-but-for-10-times-shorter-than-we-thought",
+      "title": "Venus may have once been habitable  — but for 10 times shorter than we thought",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T19:55:09.623Z"
+    },
+    "00032e54e654db29": {
+      "id": "00032e54e654db29",
+      "canonicalUrl": "https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars",
+      "title": "This Galaxy Has Lots of Gas, But Refuses to Form Stars",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 14 Dec 2026 16:16:36 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T19:55:09.623Z"
+    },
+    "0007f2981cc4cd29": {
+      "id": "0007f2981cc4cd29",
+      "canonicalUrl": "https://phys.org/news/2026-12-dimorphos-asteroid-didymos-parent.html",
+      "title": "Dimorphos asteroid casts shade on its Didymos parent",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 14 Dec 2026 14:40:13 EST",
+      "archivedDate": "2026-12-15",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T19:55:09.623Z"
+    },
+    "001509ad5351a8a0": {
+      "id": "001509ad5351a8a0",
+      "canonicalUrl": "https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
+      "title": "Bennu sample reveals life's phosphorus chemistry, answering a question pursued for nearly 30 years",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 14 Dec 2026 13:20:01 EST",
+      "archivedDate": "2026-12-15",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T19:55:09.623Z"
     }
   }
 }
