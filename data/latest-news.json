@@ -1,11 +1,267 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T05:49:50.510Z",
+  "generatedAt": "2026-12-14T15:31:20.495Z",
   "count": 500,
   "articles": [
     {
+      "id": "000eaa60a8a52278",
+      "title": "Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026",
+      "link": "https://www.space.com/space-exploration/mars-rovers/sprawling-panorama-reveals-curiositys-big-year-on-mars-space-photo-of-the-day-for-dec-14-2026",
+      "desc": "A panorama of Mars' \"Mishe Mokwa\" captured by NASA's Curiosity rover.",
+      "pubDate": "Mon, 14 Dec 2026 15:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001a5eb0de3aa6be",
+      "title": "NASA Data to Discovery Challenge",
+      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge",
+      "desc": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "pubDate": "Mon, 14 Dec 2026 14:44:48 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000247e9cf7852df",
+      "title": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?",
+      "link": "https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of",
+      "desc": "The Canon EOS R1 is an impressive flagship camera built for sports and wildlife photography, but it’s no slouch for astrophotography.",
+      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000d73dff491204d",
+      "title": "Dec. 14, 1961: Mariner 2 flies by Venus",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-14-1961-mariner-2-flies-by-venus",
+      "desc": "Developed together, the twin Mariner 1 and 2 spacecraft were based on the Ranger lunar probe and planned for a joint mission to our closest neighboring planet. The probes featured seven instruments for studying Venus’ atmosphere, temperature, and magnetic field. On July 22, 1962, Mariner 1 launched,",
+      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00162762bd3e1d2e",
+      "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
+      "desc": "Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments 155 million km away from us?",
+      "pubDate": "Mon, 14 Dec 2026 15:00:00 +0100",
+      "category": "Research & Science",
+      "source": {
+        "name": "ESA",
+        "key": "esa",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "ESA",
+          "Europe",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0002e2e10761c1c5",
+      "title": "Is it possible to see meteors on Mars?",
+      "link": "https://www.astronomy.com/science/is-it-possible-to-see-meteors-on-mars",
+      "desc": "Is it possible to see meteors on Mars, or is the atmosphere too thin? Allan BurgerPassaic, New Jersey We use the term meteor to refer to the effect produced when material from space enters a planet’s atmosphere. Friction between the air and the fast-moving object creates light. If any part of the ob",
+      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00061da82c68d2a1",
+      "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
+      "link": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+      "desc": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
+      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00047841553483b5",
+      "title": "What causes the mysterious flashes of light seen in the moon's Aristarchus crater?",
+      "link": "https://www.space.com/astronomy/moon/what-causes-the-mysterious-flashes-of-light-seen-in-the-moons-aristarchus-crater",
+      "desc": "For centuries, observers have seen unusual brightness or flashes within the heart of the moon's Aristarchus crater. What might be the cause?",
+      "pubDate": "Mon, 14 Dec 2026 13:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Mon, 14 Dec 2026 12:30:11 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0019eb50dedc322d",
+      "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
+      "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos",
+      "desc": "See the best photos of the 2026 Geminid meteor shower.",
+      "pubDate": "Mon, 14 Dec 2026 11:03:32 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0006ed891359ffc5",
+      "title": "NASA maps previously unknown structures at the most distant edges of our solar system",
+      "link": "https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
+      "desc": "The boundary between the sun's influence and interstellar space creates all kinds of fascinating phenomena that have been detected by NASA's new IMAP mission.",
+      "pubDate": "Mon, 14 Dec 2026 11:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000132b68dc3510c",
+      "title": "The Sky Today on Monday, December 14: Catch the year’s best meteor shower",
+      "link": "https://www.astronomy.com/observing/the-sky-today-monday-december-14-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 13: Jupiter stands still This morning marks the peak of the annual Geminid meteor shower, one of the best of the year. The hourly rate when the radiant is highest overhead can reach up to 100 meteors per hour, thou",
+      "pubDate": "Mon, 14 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0016859fc441f724",
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula",
+      "desc": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
+      "pubDate": "Mon, 14 Dec 2026 05:05:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001aa7c71f5074b4",
+      "title": "Record Heat in California’s Coastal Waters",
+      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
+      "desc": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "pubDate": "Mon, 14 Dec 2026 05:01:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "001dea8f32f00bdb",
-      "title": "SpaceX launches classified Space Force mission from California (photos)",
+      "title": "SpaceX launches classified Space Force mission from California (video, photos)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
       "desc": "SpaceX launched the classified USSF-321 mission for the U.S. Space Force on Sunday (Dec. 13), perhaps lofting a set of satellites that will track missiles and other airborne threats.",
       "pubDate": "Mon, 14 Dec 2026 04:25:23 +0000",
@@ -18,6 +274,42 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "00123f5f876a6c93",
+      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "desc": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and ",
+      "pubDate": "Mon, 14 Dec 2026 08:02:35 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00113710876fee55",
+      "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+      "desc": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden c",
+      "pubDate": "Mon, 14 Dec 2026 07:54:38 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
         ]
       }
     },
@@ -237,25 +529,6 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000c9281ca1040d5",
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
-      "desc": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
-      "pubDate": "Sun, 13 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }
@@ -646,7 +919,7 @@
     },
     {
       "id": "0001bd7fda929f70",
-      "title": "Watch the Geminid meteor shower peak online with these free livestreams",
+      "title": "Watch the Geminid meteor shower online with these free livestreams",
       "link": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
       "desc": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
       "pubDate": "Fri, 11 Dec 2026 18:00:00 +0000",
@@ -1104,24 +1377,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Fri, 11 Dec 2026 13:27:19 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     },
@@ -6896,24 +7151,6 @@
       }
     },
     {
-      "id": "000fbfe166b0647a",
-      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-      "desc": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
-      "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
       "id": "001abe61c9c3ff75",
       "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
       "link": "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars",
@@ -9049,248 +9286,6 @@
           "Industry",
           "Policy",
           "Launches"
-        ]
-      }
-    },
-    {
-      "id": "000c7a3e7eadb256",
-      "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
-      "link": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
-      "desc": "On Oct. 20, U.S. company Varda Space Industries launched a small capsule into space with a special kind of cargo: a new drug to treat cancer.",
-      "pubDate": "Tue, 01 Dec 2026 21:00:03 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0011a1d3b2ce3959",
-      "title": "Galaxies collide in a heart-shaped meet cute | Space photo of the day for Dec. 1, 2026",
-      "link": "https://www.space.com/astronomy/galaxies/galaxies-collide-in-a-heart-shaped-meet-cute-space-photo-of-the-day-for-dec-1-2026",
-      "desc": "The \"Antennae Galaxies,\" as seen by the NSF's Dark Energy Camera.",
-      "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0017bd9276256102",
-      "title": "Chandra uncovers dust-shrouded details in a high-mass X-ray binary",
-      "link": "https://phys.org/news/2026-12-chandra-uncovers-shrouded-high-mass.html",
-      "desc": "We can thank visible light for showing us the beauty of distant nebulae and other objects. But astronomers are more concerned with what they call diagnostic light. This is light across the electromagnetic spectrum that reveals the physics of objects that are not encoded in visible light. X-rays are ",
-      "pubDate": "Tue, 01 Dec 2026 19:40:07 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0005189a9678864f",
-      "title": "Dec. 1, 2020: The Arecibo telescope collapses",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-1-2020-the-arecibo-telescope-collapses",
-      "desc": "On Dec. 1, 2020, the Arecibo telescope collapsed. The Puerto Rico facility had already suffered two cable failures – one in August and one in November – and engineers had predicted that the increased load would be too much for the remaining cables. The National Science Foundation announced on Nov. 1",
-      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000002b49bf969f3",
-      "title": "When sunspots collide: Simulation captures massive solar explosions",
-      "link": "https://phys.org/news/2026-12-sunspots-collide-simulation-captures-massive.html",
-      "desc": "Colliding sunspots create vast amounts of energy that can fuel some of the strongest explosions produced by the sun, according to a comprehensive new simulation of a series of solar flares that includes an incredibly powerful X-class flare.",
-      "pubDate": "Tue, 01 Dec 2026 19:00:08 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0010679ea83f4d80",
-      "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
-      "desc": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
-      "pubDate": "Tue, 01 Dec 2026 13:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00091e9634551b81",
-      "title": "Star cluster ages help reconstruct when one star engulfed its companion",
-      "link": "https://phys.org/news/2026-12-star-cluster-ages-reconstruct-engulfed.html",
-      "desc": "Most stars in the universe are not born alone but exist in pairs called binaries. Binary stars orbit each other, sometimes across great distances. Common envelope evolution is one of the most important, but least understood, phases in the lives of binary stars. Because the common envelope phase last",
-      "pubDate": "Tue, 01 Dec 2026 18:20:09 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00012f9a8219eaeb",
-      "title": "Simulated skies and real telescope data help AI pick out distant quasars",
-      "link": "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html",
-      "desc": "In many astronomical images, stars, distant galaxies and quasars (bright cores of galaxies) appear as points of light that are hard to tell apart by appearance alone. To identify them, researchers analyze how the radiation they receive is distributed across different wavelengths. This work requires ",
-      "pubDate": "Tue, 01 Dec 2026 18:00:02 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001fbc4fa5036d80",
-      "title": "ESA’s Hera Spies an Unusual ‘Asteroid Eclipse’",
-      "link": "https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse",
-      "desc": "ESA’s Hera mission team gave us our first good looks at asteroid Didymos and its moonlet Dimorphos last month, showing the handiwork of NASA’s DART mission, which impacted Dimorphos in 2022. To our eye, it looks like the impact took a good chunk off of the tiny moon Dimorphos during its historic imp",
-      "pubDate": "Tue, 01 Dec 2026 12:15:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001e78a49c3bedcc",
-      "title": "Chandra Uncovers Dust-Shrouded Details in a High-Mass X-ray Binary",
-      "link": "https://www.universetoday.com/articles/chandra-uncovers-dust-shrouded-details-in-a-high-mass-x-ray-binary",
-      "desc": "Astronomers used NASA's Chandra X-ray Observatory to examine a particularly dusty High-Mass X-ray Binary (HMXB). These systems feature a supergiant star and a compact companion, either a black hole or a neutron star. Their interactions create a dusty cocoon that shrouds both. Chandra can see through",
-      "pubDate": "Tue, 01 Dec 2026 12:14:33 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0011ce2c48d4bf80",
-      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-      "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering",
-      "desc": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […]\nThe post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonom",
-      "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
-        ]
-      }
-    },
-    {
-      "id": "000b23296c515346",
-      "title": "Tianma Radio Telescope uncovers a pulsar 'museum' of scintillation arcs",
-      "link": "https://phys.org/news/2026-12-tianma-radio-telescope-uncovers-pulsar.html",
-      "desc": "PSR B0355+54 resembles an unprecedented \"museum\" of scintillation arcs, exhibiting a wide range of arc morphologies previously observed across numerous pulsars, according to a new study.",
-      "pubDate": "Tue, 01 Dec 2026 15:40:12 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000e4e5c73c29765",
-      "title": "New model helps detect sources on degraded historical astronomical plates",
-      "link": "https://phys.org/news/2026-12-sources-degraded-historical-astronomical-plates.html",
-      "desc": "Researchers have recently developed Plate-YOLO (\"星鉴\" in Chinese), an object detection model designed to calibrate historical astronomical plates. They also developed a method that uses the Gaia reference catalog to fine-tune the model for new archives.",
-      "pubDate": "Tue, 01 Dec 2026 14:40:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     }

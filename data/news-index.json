@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-14T05:49:40.905Z",
-  "lastRunId": "run-1797227378382-2qxccf",
+  "lastUpdated": "2026-12-14T15:31:12.962Z",
+  "lastRunId": "run-1797262271096-u6a9d8",
   "stats": {
-    "totalStories": 2691,
-    "lastRunAdded": 1
+    "totalStories": 2706,
+    "lastRunAdded": 15
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"cc7d42df0bd487f4c96c679096443874\"",
-    "https://www.universetoday.com/feed": "W/\"6b1f8182-70dc\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"cc7d42df0bd487f4c96c679096443874\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"29fcb808ef21852d0c8d814ba918d9dc\"",
+    "https://www.universetoday.com/feed": "W/\"6b200028-70dc\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"9d5edd88ab57db69e7874a0d1aeff107\"",
     "http://arxiv.org/rss/astro-ph": "d206af6378d1e31dc893f3dd8dc4f0a6469b68ba6ec31d3528a76e6181cc98fc",
-    "https://spacenews.com/feed/": "W/\"d7a6a69ca6a1929daf5a563bff0996bb\"",
-    "https://www.astronomy.com/feed/": "W/\"135f217e7812e427cdde2ad03dd1e337\"",
+    "https://spacenews.com/feed/": "W/\"02a89378e62d3c3f51785a5690ebdae2\"",
+    "https://www.astronomy.com/feed/": "W/\"bec2d5e62ceb413e145b494c0cb53944\"",
     "https://spacepolicyonline.com/feed/": "\"79179d4e721b2f4e6c06a2fead3e24c4\""
   },
   "articles": {
@@ -32307,6 +32307,186 @@
       "archivedDate": "2026-12-14",
       "collection": "evening",
       "archivedAt": "2026-12-14T05:49:40.905Z"
+    },
+    "000eaa60a8a52278": {
+      "id": "000eaa60a8a52278",
+      "canonicalUrl": "https://www.space.com/space-exploration/mars-rovers/sprawling-panorama-reveals-curiositys-big-year-on-mars-space-photo-of-the-day-for-dec-14-2026",
+      "title": "Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 14 Dec 2026 15:00:00 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "001a5eb0de3aa6be": {
+      "id": "001a5eb0de3aa6be",
+      "canonicalUrl": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge",
+      "title": "NASA Data to Discovery Challenge",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 14 Dec 2026 14:44:48 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "000247e9cf7852df": {
+      "id": "000247e9cf7852df",
+      "canonicalUrl": "https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of",
+      "title": "Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "000d73dff491204d": {
+      "id": "000d73dff491204d",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-14-1961-mariner-2-flies-by-venus",
+      "title": "Dec. 14, 1961: Mariner 2 flies by Venus",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "00162762bd3e1d2e": {
+      "id": "00162762bd3e1d2e",
+      "canonicalUrl": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
+      "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
+      "source": "ESA",
+      "sourceKey": "esa",
+      "category": "Research & Science",
+      "pubDate": "Mon, 14 Dec 2026 15:00:00 +0100",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "0002e2e10761c1c5": {
+      "id": "0002e2e10761c1c5",
+      "canonicalUrl": "https://www.astronomy.com/science/is-it-possible-to-see-meteors-on-mars",
+      "title": "Is it possible to see meteors on Mars?",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "00061da82c68d2a1": {
+      "id": "00061da82c68d2a1",
+      "canonicalUrl": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+      "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "00047841553483b5": {
+      "id": "00047841553483b5",
+      "canonicalUrl": "https://www.space.com/astronomy/moon/what-causes-the-mysterious-flashes-of-light-seen-in-the-moons-aristarchus-crater",
+      "title": "What causes the mysterious flashes of light seen in the moon's Aristarchus crater?",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Mon, 14 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "0019eb50dedc322d": {
+      "id": "0019eb50dedc322d",
+      "canonicalUrl": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos",
+      "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Mon, 14 Dec 2026 11:03:32 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "0006ed891359ffc5": {
+      "id": "0006ed891359ffc5",
+      "canonicalUrl": "https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
+      "title": "NASA maps previously unknown structures at the most distant edges of our solar system",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 14 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "000132b68dc3510c": {
+      "id": "000132b68dc3510c",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-monday-december-14-2026",
+      "title": "The Sky Today on Monday, December 14: Catch the year’s best meteor shower",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 14 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "0016859fc441f724": {
+      "id": "0016859fc441f724",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula",
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 14 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "001aa7c71f5074b4": {
+      "id": "001aa7c71f5074b4",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
+      "title": "Record Heat in California’s Coastal Waters",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Mon, 14 Dec 2026 05:01:00 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "00123f5f876a6c93": {
+      "id": "00123f5f876a6c93",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Mon, 14 Dec 2026 08:02:35 EST",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
+    },
+    "00113710876fee55": {
+      "id": "00113710876fee55",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+      "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 14 Dec 2026 07:54:38 EST",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T15:31:12.962Z"
     }
   }
 }
