@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-13T18:17:08.655Z",
-  "lastRunId": "run-1797185826228-pya4vg",
+  "lastUpdated": "2026-12-14T03:31:07.805Z",
+  "lastRunId": "run-1797219065487-10t58j",
   "stats": {
-    "totalStories": 2687,
+    "totalStories": 2690,
     "lastRunAdded": 3
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"3dd627ddf5dc1862d56b84b63375ecd5\"",
-    "https://www.universetoday.com/feed": "W/\"6b1ed8e6-709d\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"d479f7803e5c92813960f168005c8832\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"cc7d42df0bd487f4c96c679096443874\"",
+    "https://www.universetoday.com/feed": "W/\"6b1f5777-70dc\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"cc7d42df0bd487f4c96c679096443874\"",
     "http://arxiv.org/rss/astro-ph": "d206af6378d1e31dc893f3dd8dc4f0a6469b68ba6ec31d3528a76e6181cc98fc",
     "https://spacenews.com/feed/": "W/\"d7a6a69ca6a1929daf5a563bff0996bb\"",
     "https://www.astronomy.com/feed/": "W/\"135f217e7812e427cdde2ad03dd1e337\"",
@@ -32259,6 +32259,42 @@
       "archivedDate": "2026-12-13",
       "collection": "morning",
       "archivedAt": "2026-12-13T18:17:08.655Z"
+    },
+    "001409e5c8502f9f": {
+      "id": "001409e5c8502f9f",
+      "canonicalUrl": "https://www.universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars",
+      "title": "A New Framework to Probe Short-Lived Phase of Binary Stars",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 13 Dec 2026 19:44:00 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T03:31:07.805Z"
+    },
+    "001b0ab8b10150fc": {
+      "id": "001b0ab8b10150fc",
+      "canonicalUrl": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 13 Dec 2026 17:00:04 EST",
+      "archivedDate": "2026-12-14",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T03:31:07.805Z"
+    },
+    "00061761ed6457f8": {
+      "id": "00061761ed6457f8",
+      "canonicalUrl": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+      "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 13 Dec 2026 17:00:01 EST",
+      "archivedDate": "2026-12-14",
+      "collection": "morning",
+      "archivedAt": "2026-12-14T03:31:07.805Z"
     }
   }
 }

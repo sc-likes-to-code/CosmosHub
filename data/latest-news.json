@@ -1,8 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T18:17:14.851Z",
+  "generatedAt": "2026-12-14T03:31:15.577Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001409e5c8502f9f",
+      "title": "A New Framework to Probe Short-Lived Phase of Binary Stars",
+      "link": "https://www.universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars",
+      "desc": "Researchers used star cluster ages as an independent clock to reconstruct the evolution of post-common envelope binaries. They applied this method to a binary in the Alessi 12 star cluster. The resulting framework can be used to study common envelope evolution across larger populations of binary sta",
+      "pubDate": "Sun, 13 Dec 2026 19:44:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0005de6d53af9582",
       "title": "What’s Happening in Space Policy December 13-19, 2026",
@@ -128,6 +146,44 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "001b0ab8b10150fc",
+      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+      "link": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+      "desc": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in orbit around our Milky Way galaxy. Roman",
+      "pubDate": "Sun, 13 Dec 2026 17:00:04 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "00061761ed6457f8",
+      "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+      "link": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+      "desc": "Newly released images from NASA's Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
+      "pubDate": "Sun, 13 Dec 2026 17:00:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9235,63 +9291,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "0008725aaa307050",
-      "title": "Video tracks Tycho's supernova shock wave with help from Chandra",
-      "link": "https://phys.org/news/2026-12-video-tracks-tycho-supernova-chandra.html",
-      "desc": "Four and a half centuries after light from a supernova reached Earth, astronomers have created a new video of the supernova's aftermath. They have shown that the blast wave from the supernova is rumbling outward at about 5 million miles per hour (8 million kilometers per hour) and have laid the basi",
-      "pubDate": "Tue, 01 Dec 2026 14:20:04 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0008fc345e7f1d88",
-      "title": "Project to explore in-space manufacturing, assembly of large antennas",
-      "link": "https://phys.org/news/2026-12-explore-space-large-antennas.html",
-      "desc": "Cornell researchers will investigate a new approach for manufacturing and assembling large antennas in space, including radar systems capable of monitoring broad areas between the moon and low Earth orbit.",
-      "pubDate": "Tue, 01 Dec 2026 14:00:14 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000d57a055220e80",
-      "title": "The near side of the moon may be heated by a vast layer of radioactive material between its crust and mantle",
-      "link": "https://phys.org/news/2026-12-side-moon-vast-layer-radioactive.html",
-      "desc": "The moon harbors radioactive isotopes left over from its early formation. In particular, uranium-238 and thorium-232 have long enough half-lives (4.4 billion and 14 billion years, respectively) to remain in relatively high abundance. Past studies have detected these radioactive materials but have no",
-      "pubDate": "Tue, 01 Dec 2026 13:40:11 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     }
