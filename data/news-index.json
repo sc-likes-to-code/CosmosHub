@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-14T03:31:07.805Z",
-  "lastRunId": "run-1797219065487-10t58j",
+  "lastUpdated": "2026-12-14T05:49:40.905Z",
+  "lastRunId": "run-1797227378382-2qxccf",
   "stats": {
-    "totalStories": 2690,
-    "lastRunAdded": 3
+    "totalStories": 2691,
+    "lastRunAdded": 1
   },
   "etags": {
     "https://www.nasa.gov/news-release/feed/": "W/\"cc7d42df0bd487f4c96c679096443874\"",
-    "https://www.universetoday.com/feed": "W/\"6b1f5777-70dc\"",
+    "https://www.universetoday.com/feed": "W/\"6b1f8182-70dc\"",
     "https://blogs.nasa.gov/stationreport/feed/": "W/\"cc7d42df0bd487f4c96c679096443874\"",
     "http://arxiv.org/rss/astro-ph": "d206af6378d1e31dc893f3dd8dc4f0a6469b68ba6ec31d3528a76e6181cc98fc",
     "https://spacenews.com/feed/": "W/\"d7a6a69ca6a1929daf5a563bff0996bb\"",
@@ -32295,6 +32295,18 @@
       "archivedDate": "2026-12-14",
       "collection": "morning",
       "archivedAt": "2026-12-14T03:31:07.805Z"
+    },
+    "001dea8f32f00bdb": {
+      "id": "001dea8f32f00bdb",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
+      "title": "SpaceX launches classified Space Force mission from California (photos)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 14 Dec 2026 04:25:23 +0000",
+      "archivedDate": "2026-12-14",
+      "collection": "evening",
+      "archivedAt": "2026-12-14T05:49:40.905Z"
     }
   }
 }
