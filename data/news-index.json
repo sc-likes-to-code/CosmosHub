@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-15T03:31:13.732Z",
-  "lastRunId": "run-1797305469883-ade06u",
+  "lastUpdated": "2026-12-15T12:08:58.680Z",
+  "lastRunId": "run-1797336536517-opzh00",
   "stats": {
-    "totalStories": 2773,
-    "lastRunAdded": 58
+    "totalStories": 2783,
+    "lastRunAdded": 10
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"549fcf15acf2714f843a4a2cbfdc5e79\"",
-    "https://www.universetoday.com/feed": "W/\"6b20a8cb-707d\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"549fcf15acf2714f843a4a2cbfdc5e79\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"ba0ecc94a3544075a7fc1f18c0f0b31b\"",
+    "https://www.universetoday.com/feed": "W/\"6b212741-6fd5\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"5d0ee38b786f37b3621a2922f62f88ed\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
-    "https://spacenews.com/feed/": "W/\"909ef5fe0e3dc24fa05ac927786cc02e\"",
-    "https://www.astronomy.com/feed/": "W/\"0a271604a874359cacb28ae6a0dceca3\"",
+    "https://spacenews.com/feed/": "W/\"171191566f2fa8a7a4c2e98aa01f350e\"",
+    "https://www.astronomy.com/feed/": "W/\"290493a3a44384372e8931c6cd92adc6\"",
     "https://spacepolicyonline.com/feed/": "\"8b40e6aeb20dd6106915539e4f3fd1c5\""
   },
   "articles": {
@@ -33291,6 +33291,126 @@
       "archivedDate": "2026-12-15",
       "collection": "morning",
       "archivedAt": "2026-12-15T03:31:13.732Z"
+    },
+    "00175b42aaab080a": {
+      "id": "00175b42aaab080a",
+      "canonicalUrl": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
+      "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T12:08:58.680Z"
+    },
+    "0003ba8874a56f9e": {
+      "id": "0003ba8874a56f9e",
+      "canonicalUrl": "https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper",
+      "title": "Trappist-1 System Could Be Plagued By False Positive Biosignatures, Says Paper",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 10:01:09 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T12:08:58.680Z"
+    },
+    "0000c331922f1de3": {
+      "id": "0000c331922f1de3",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-15-2026",
+      "title": "The Sky Today on Tuesday, December 15: Vesta slides through Cetus",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T12:08:58.680Z"
+    },
+    "0013b0fff5234c6f": {
+      "id": "0013b0fff5234c6f",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Tue, 15 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T12:08:58.680Z"
+    },
+    "00086ea9ec0eca53": {
+      "id": "00086ea9ec0eca53",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
+      "title": "Many Shades of Lake Magadi",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Tue, 15 Dec 2026 05:01:00 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T12:08:58.680Z"
+    },
+    "00135677dbba4fa0": {
+      "id": "00135677dbba4fa0",
+      "canonicalUrl": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
+      "title": "Europeans to allocate first funds for own space program",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Tue, 15 Dec 2026 06:00:01 EST",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T12:08:58.680Z"
+    },
+    "00168c5c1c9834e7": {
+      "id": "00168c5c1c9834e7",
+      "canonicalUrl": "https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html",
+      "title": "A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 05:00:03 EST",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T12:08:58.680Z"
+    },
+    "0002d5b607d8ba83": {
+      "id": "0002d5b607d8ba83",
+      "canonicalUrl": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
+      "title": "Stepping stone to amino acids discovered on Titan",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Tue, 15 Dec 2026 04:33:58 EST",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T12:08:58.680Z"
+    },
+    "001a5198d137a32f": {
+      "id": "001a5198d137a32f",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "title": "One of the biggest assumptions about dark matter may be wrong",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 14 Dec 2026 23:26:28 EST",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T12:08:58.680Z"
+    },
+    "00078bebb0754726": {
+      "id": "00078bebb0754726",
+      "canonicalUrl": "https://phys.org/news/2026-12-galaxy-lots-gas-stars.html",
+      "title": "This galaxy has lots of gas but refuses to form stars",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 14 Dec 2026 22:40:04 EST",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T12:08:58.680Z"
     }
   }
 }

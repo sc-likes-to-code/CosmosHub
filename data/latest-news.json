@@ -1,8 +1,100 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T03:31:25.709Z",
+  "generatedAt": "2026-12-15T12:09:05.167Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00175b42aaab080a",
+      "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
+      "link": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
+      "desc": "Using NASA's Chandra space telescope, astronomers have confirmed the existence of the tightest pair of binary supermassive black holes ever discovered at this stage of the universe's evolution.",
+      "pubDate": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0003ba8874a56f9e",
+      "title": "Trappist-1 System Could Be Plagued By False Positive Biosignatures, Says Paper",
+      "link": "https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper",
+      "desc": "The quest to find bonafide biosignatures on a planet in the Trappist-1 exoplanetary system could likely be fraught with false positives, says new paper.",
+      "pubDate": "Tue, 15 Dec 2026 10:01:09 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0000c331922f1de3",
+      "title": "The Sky Today on Tuesday, December 15: Vesta slides through Cetus",
+      "link": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-15-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 14: Catch the year’s best meteor shower Asteroid 4 Vesta is at its highest this evening around 7:30 P.M. local time, sharing Cetus the Whale with bright Saturn as well as fellow asteroid 2 Pallas. Vesta is not far ",
+      "pubDate": "Tue, 15 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0013b0fff5234c6f",
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
+      "desc": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
+      "pubDate": "Tue, 15 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00086ea9ec0eca53",
+      "title": "Many Shades of Lake Magadi",
+      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
+      "desc": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "pubDate": "Tue, 15 Dec 2026 05:01:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0017ff9460146abe",
       "title": "The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space",
@@ -22,6 +114,25 @@
       }
     },
     {
+      "id": "00135677dbba4fa0",
+      "title": "Europeans to allocate first funds for own space program",
+      "link": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
+      "desc": "European nations are set to allocate an initial budget for their human spaceflight program on Tuesday, a symbolic milestone for a continent that has never sent astronauts up independently.",
+      "pubDate": "Tue, 15 Dec 2026 06:00:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "001f4b822f9a208c",
       "title": "Kazakhstan Joins the Artemis Accords",
       "link": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords",
@@ -37,6 +148,44 @@
           "Policy",
           "Law",
           "Industry"
+        ]
+      }
+    },
+    {
+      "id": "00168c5c1c9834e7",
+      "title": "A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe",
+      "link": "https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html",
+      "desc": "A team of researchers worked with a multi-agent AI system to top the leaderboard at a cosmology competition, beating a field of human experts and demonstrating both the promise and the caveats of working with AI to solve scientific problems.",
+      "pubDate": "Tue, 15 Dec 2026 05:00:03 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "0002d5b607d8ba83",
+      "title": "Stepping stone to amino acids discovered on Titan",
+      "link": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
+      "desc": "For the first time, astronomers have detected the prebiotic molecule methanimine in the atmosphere of Titan using the Atacama Large Millimeter/submillimeter Array (ALMA). The results have been published in The Astrophysical Journal Letters. Molecules like this were predicted to exist on Titan but no",
+      "pubDate": "Tue, 15 Dec 2026 04:33:58 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -201,6 +350,43 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "001a5198d137a32f",
+      "title": "One of the biggest assumptions about dark matter may be wrong",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "desc": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
+      "pubDate": "Mon, 14 Dec 2026 23:26:28 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00078bebb0754726",
+      "title": "This galaxy has lots of gas but refuses to form stars",
+      "link": "https://phys.org/news/2026-12-galaxy-lots-gas-stars.html",
+      "desc": "Galaxies are like machines that take cold, dense molecular hydrogen and transform it into stars. Some galaxies are starburst galaxies, and they form stars at an extremely high rate, up to several hundred solar masses of stars every year. The Milky Way forms about 1 to 3 solar masses of stars per yea",
+      "pubDate": "Mon, 14 Dec 2026 22:40:04 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -529,25 +715,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "0016859fc441f724",
-      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula",
-      "desc": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
-      "pubDate": "Mon, 14 Dec 2026 05:05:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -9134,172 +9301,6 @@
       "desc": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
       "pubDate": "Thu, 03 Dec 2026 20:00:00 +0000",
       "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0016b7098697ffb1",
-      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-      "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat",
-      "desc": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-      "pubDate": "Thu, 03 Dec 2026 19:27:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001270d598fa8e16",
-      "title": "'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, '80s nostalgia, and Henry Cavill (video)",
-      "link": "https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video",
-      "desc": "\"The fate of the universe rests upon you and your team. Five champions to guard against evil.\"",
-      "pubDate": "Thu, 03 Dec 2026 19:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0005a71a4ec973be",
-      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware",
-      "desc": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […]\nThe post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeare",
-      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
-        ]
-      }
-    },
-    {
-      "id": "0019da7e0f05d877",
-      "title": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
-      "link": "https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing",
-      "desc": "Oxygen doesn’t usually seem like it’s heavy. But when you have to haul literal tons of it up to the Moon for astronauts to breathe and power their rockets, it quickly becomes apparent that it’d be better not to. Enter the idea of in-situ resource utilization (ISRU), where scientists and engineers ma",
-      "pubDate": "Thu, 03 Dec 2026 18:18:22 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00173b776c4ddcf7",
-      "title": "Colliding Sunspots Generate Powerful Flares",
-      "link": "https://www.universetoday.com/articles/colliding-sunspots-generate-powerful-flares",
-      "desc": "The Sun's magnetic fields drive its sunspots, flares, and coronal mass ejections. But how it all fits together has been difficult to understand in detail. New simulations based on real observations of one of the Sun's active periods show how colliding sunspots and the energy they concentrate are at ",
-      "pubDate": "Thu, 03 Dec 2026 18:04:41 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0006a51c4741e201",
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project",
-      "desc": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launc",
-      "pubDate": "Thu, 03 Dec 2026 18:00:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001ecb249adddd5e",
-      "title": "I Am Artemis: Patricia Ortiz",
-      "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz",
-      "desc": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is act",
-      "pubDate": "Thu, 03 Dec 2026 17:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0006970c062c1bf6",
-      "title": "Winter stars seem brighter — but not for the reason you might think",
-      "link": "https://www.space.com/stargazing/winter-stars-seem-brighter-but-not-for-the-reason-you-might-think",
-      "desc": "The winter sky has a reputation for sparkling stars, but does it deserve it?",
-      "pubDate": "Thu, 03 Dec 2026 17:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000f4f6f728ac8fc",
-      "title": "Watch the 'PC Gaming Show: Most Wanted' tonight for space and sci-fi game announcements, trailers, & more",
-      "link": "https://www.space.com/entertainment/space-games/watch-the-pc-gaming-show-most-wanted-tonight-for-space-and-sci-fi-game-announcements-trailers-and-more",
-      "desc": "Check out the PC Gaming Show: Most Wanted stream and see the sci-fi and space games you'll be playing in the near future!",
-      "pubDate": "Thu, 03 Dec 2026 16:51:43 +0000",
-      "category": "Other Space Transmissions",
       "source": {
         "name": "Space.com",
         "key": "spacedotcom",
