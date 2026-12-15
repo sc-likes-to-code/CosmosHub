@@ -1,8 +1,136 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T19:55:19.128Z",
+  "generatedAt": "2026-12-15T03:31:25.709Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0017ff9460146abe",
+      "title": "The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space",
+      "link": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space",
+      "desc": "The Astrosociology Research Institute presented numerous perspectives in its latest newsletter, including contributions from space medic Dr. Ilaria Cinelli and systems architect Christopher Aaron O'Hara, both veterans of analog spaceflight.",
+      "pubDate": "Tue, 15 Dec 2026 00:32:31 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001f4b822f9a208c",
+      "title": "Kazakhstan Joins the Artemis Accords",
+      "link": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords",
+      "desc": "Kazakhstan joined the Artemis Accords yesterday in Miami on the sidelines of the G-20 summit. Home to the historic Baikonur Cosmodrome where Yuri Gagarin became the first human to orbit […]",
+      "pubDate": "Mon, 14 Dec 2026 23:41:13 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "001e1877c30f972c",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch",
+      "desc": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the s",
+      "pubDate": "Mon, 14 Dec 2026 21:57:22 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001835609e508cd5",
+      "title": "Hunting Hidden Black Holes With Space-Based Atomic Clocks",
+      "link": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks",
+      "desc": "Ever since they were discovered more than a decade ago, scientists have been dreaming of new ways of detecting gravitational waves. A new paper in Physical Review D from researchers at UC Berkeley suggests using a new type of space-based detector that centers around ultra-precise atomic clocks float",
+      "pubDate": "Mon, 14 Dec 2026 21:28:05 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001a0f2bb730e370",
+      "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026",
+      "desc": "On Dec. 14, 1962, NASA's Mariner 2 spacecraft flew by Venus, but didn't snap any photos. Here's why it mattered anyway.",
+      "pubDate": "Mon, 14 Dec 2026 20:44:58 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0004ab91f809aa13",
+      "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
+      "desc": "SpaceX test-fired its Super Heavy booster ahead of the next Starship test flight, which could occur as soon as Dec. 20. The company is also gearing up for the first Starship launch from Florida.",
+      "pubDate": "Mon, 14 Dec 2026 20:36:19 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0000f7172767d6e6",
+      "title": "The JWST Spots Exomoons and Other Oddities in Orion",
+      "link": "https://www.universetoday.com/articles/the-jwst-spots-exomoons-and-other-oddities-in-orion",
+      "desc": "Astronomers working with the JWST have examined the Orion Nebula Cluster and made some surprising discoveries. There are three new exoplanets candidates, so young that they may still have their primordiat atmospheres. There are also variable planets, something no astronomer ever thought to even look",
+      "pubDate": "Mon, 14 Dec 2026 20:08:44 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "00144d9ba362af67",
       "title": "Europe’s next weather satellite rides Ariane 6",
@@ -350,6 +478,24 @@
       }
     },
     {
+      "id": "00070a890f73b8a2",
+      "title": "Leonids over Etna",
+      "link": "https://www.astronomy.com/picture-of-the-day/photo/leonids-over-etna",
+      "desc": "Massimo Tamajo from Syracuse, Sicily, Italy Meteors from the Leonid meteor shower streak above Mount Etna in this composite of three frames shot from Linguaglossa, Sicily, on the shower’s peak night of Nov. 17–18, 2026. The Leonids are debris shed by Comet 55P/Tempel-Tuttle. At left, a lenticular cl",
+      "pubDate": "Mon, 14 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "000132b68dc3510c",
       "title": "The Sky Today on Monday, December 14: Catch the year’s best meteor shower",
       "link": "https://www.astronomy.com/observing/the-sky-today-monday-december-14-2026",
@@ -421,6 +567,956 @@
           "NASA",
           "Space",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "00142394fe85cb44",
+      "title": "A High-Fidelity Radar Signal Simulator for LEO Space Surveillance",
+      "link": "https://arxiv.org/abs/2612.18306",
+      "desc": "arXiv:2612.18306v1 Announce Type: new \nAbstract: We present a high-fidelity radar signal simulator that generates synthetic Low Earth Orbit (LEO) object echoes at the antenna level for injection into real-time radar processing pipelines. Given a target's orbital elements, the simulator propagates it",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000f6841fe61edf3",
+      "title": "A Modern Approach to Studying Solar Plasmas: Integrating CMOS Detectors with Bragg Crystal Spectrometers",
+      "link": "https://arxiv.org/abs/2612.18384",
+      "desc": "arXiv:2612.18384v1 Announce Type: new \nAbstract: Bragg crystal spectrometers have played a crucial role in the study of solar X-ray emissions, providing insights into highly ionized elements in solar flares. This paper presents the development and testing of the BRAXIS (BRAgg Crystal X-ray Instrumen",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001097ce63ecf7ac",
+      "title": "A Multi-Component Calibration Framework for the Long-Term Stability of MAROON-X",
+      "link": "https://arxiv.org/abs/2612.17708",
+      "desc": "arXiv:2612.17708v1 Announce Type: new \nAbstract: The detection of Earth analogues with the radial velocity technique requires pushing wavelength calibration to new levels of stability. In principle, Laser Frequency Combs (LFCs) provide a stable and accurate source of wavelength calibration and there",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0019d5ed6d84eeb6",
+      "title": "A Performance-Portable, GPU-Accelerated Release of the GIZMO Code for Multi-Physics Astrophysical Simulations",
+      "link": "https://arxiv.org/abs/2612.17558",
+      "desc": "arXiv:2612.17558v1 Announce Type: new \nAbstract: We present a major new GIZMO code release, rewritten in C++ for performance-portability across CPU+GPU exascale architectures preserving GIZMO's flexibility in numerics+physics. The code is parallelized at all levels using KOKKOS to dispatch to differ",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000b0226ac41578c",
+      "title": "A Post-common envelope Brown Dwarf survivor can explain the Lithium Pollution in the White Dwarf J2317+1830",
+      "link": "https://arxiv.org/abs/2612.17803",
+      "desc": "arXiv:2612.17803v1 Announce Type: new \nAbstract: White Dwarf J231726.74+183052.75 (WD J2317+1830) is the most massive of seven polluted WDs with lithium (Li) in their atmospheres and the only one with infrared (IR) excess. Previous works propose that WD J2317+1830 accreted very Li-rich continental c",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0008916bdb211069",
+      "title": "A Prograde and Aligned Orbit for the Disintegrating sub-Martian Exoplanet BD+05 4868 Ab",
+      "link": "https://arxiv.org/abs/2612.17747",
+      "desc": "arXiv:2612.17747v1 Announce Type: new \nAbstract: The smallest detectable exoplanets are disintegrating planets: rocky worlds less massive than Mars orbiting so close to their stars that they shed comet-like tails of dust that obscure large fractions of the stellar surface. However, these worlds are ",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001803168f445a6b",
+      "title": "A Stochastic Framework for the Void Size Function",
+      "link": "https://arxiv.org/abs/2612.18086",
+      "desc": "arXiv:2612.18086v1 Announce Type: new \nAbstract: [abridged] We develop a stochastic framework for the abundance and large-scale clustering of cosmic voids. The void peak height, measuring the linear void-density threshold in units of the rms matter fluctuations on the corresponding Lagrangian scale,",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000eec20113aa37b",
+      "title": "Accretion-column structure and surface thermal emission in 1A 0535+262 near the critical luminosity: A Bayesian NuSTAR analysis with the Becker-Wolff model",
+      "link": "https://arxiv.org/abs/2612.17824",
+      "desc": "arXiv:2612.17824v1 Announce Type: new \nAbstract: We fit the accretion-column model of Becker & Wolff (2022, BW22) to a NuSTAR observation of the Be/X-ray pulsar 1A 0535+262 during the decay of its 2020 giant outburst, at $L(3-79\\,{\\rm keV}) \\simeq 5.6 \\times 10^{37}$ erg s$^{-1}$, close to the criti",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000747adc3e0a588",
+      "title": "An Imaging Benchmark for Gaia DR4 Recovery of Close Stellar Companions",
+      "link": "https://arxiv.org/abs/2612.17811",
+      "desc": "arXiv:2612.17811v1 Announce Type: new \nAbstract: High-resolution imaging has long been the standard method for finding close stellar companions, but each new Gaia data release resolves pairs at smaller separations. We measure how often the Gaia DR4 main catalog lists a close companion as a separate ",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0019f510f1dd0efe",
+      "title": "Assessing the Robustness of Polluted White Dwarf Analyses I: A new look at SDSS J0738+1835 and GD 424",
+      "link": "https://arxiv.org/abs/2612.17662",
+      "desc": "arXiv:2612.17662v1 Announce Type: new \nAbstract: We present revised atmospheric parameters and elemental abundances for two highly polluted helium-dominated white dwarfs, GD 424 and SDSS J0738+1835, using new observations to assess the robustness of previous analyses. For SDSS J0738+1835, previously",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00060ab89c16c49a",
+      "title": "Bayesian evidence and constraints on fermionic dark matter in ultramassive faint blue white dwarfs",
+      "link": "https://arxiv.org/abs/2612.17622",
+      "desc": "arXiv:2612.17622v1 Announce Type: new \nAbstract: Faint blue white dwarfs (FBWDs) include ultramassive and unusually compact objects. Because an admixed dark matter (DM) component makes a white dwarf more compact and raises its surface gravity at fixed mass, we test whether six FBWDs are compatible w",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00077c5a6df79875",
+      "title": "CO and [CI] ladders in $z\\sim 1.5$ star-forming galaxies: Molecular gas excitation and its connection to star formation activity",
+      "link": "https://arxiv.org/abs/2612.17548",
+      "desc": "arXiv:2612.17548v1 Announce Type: new \nAbstract: Understanding molecular gas excitation is essential for constraining the physical conditions of the ISM and their connection to star formation. We present ALMA+VLA observations of CO transitions spanning J=1-7 and [CI] lines in 20 galaxies on and abov",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000f16dbbbf7935e",
+      "title": "Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure",
+      "link": "https://arxiv.org/abs/2612.17819",
+      "desc": "arXiv:2612.17819v1 Announce Type: new \nAbstract: Many dark matter (DM) theories allow for non-gravitational interactions between DM particles. Such self-interacting dark matter (SIDM) models are a compelling alternative to collisionless, cold dark matter (CDM). SIDM models are typically characterize",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000a4546b906f8f9",
+      "title": "Deep H$\\alpha$ imaging of Stephan's Quintet: Extended Diffuse Ionized Gas in the Compact Galaxy Group",
+      "link": "https://arxiv.org/abs/2612.17874",
+      "desc": "arXiv:2612.17874v1 Announce Type: new \nAbstract: We present deep Subaru/Suprime-Cam H$\\alpha$+[NII], $B$-band, and $R_{\\rm C}$-band imaging of Stephan's Quintet (HCG~92), providing a wide-field view of the warm ionized gas associated with the compact galaxy group. The observations reveal that the we",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00046c654dcf21da",
+      "title": "Detecting Clouds with Night-Sky-Brightness Photometers",
+      "link": "https://arxiv.org/abs/2612.17608",
+      "desc": "arXiv:2612.17608v1 Announce Type: new \nAbstract: Ground-based night-sky-brightness photometers are widely used to monitor light pollution, and the same time series can be used to flag cloud cover. We evaluate a sliding-window $\\chi^2$ statistic, the summed squared residuals of the readings in a movi",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001614b5bdc9c857",
+      "title": "Do K-Dwarfs Really Stop Spinning Down? Insights from Zeeman Doppler Imaging of Hyades Stars",
+      "link": "https://arxiv.org/abs/2612.17537",
+      "desc": "arXiv:2612.17537v1 Announce Type: new \nAbstract: Cool stars lose angular momentum over their lifetimes through magnetized winds, producing a tight relationship between rotation period and age. At intermediate ages (0.6-3 Gyr), however, K-dwarfs in open clusters show an apparent stalling in this spin",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00093001a2a60e69",
+      "title": "Dynamical outflow for the origin of X-ray time delay in tidal disruption events",
+      "link": "https://arxiv.org/abs/2612.17967",
+      "desc": "arXiv:2612.17967v1 Announce Type: new \nAbstract: X-ray time delay (compared with the optical emission) is commonly observed in tidal disruption events (TDEs). Two main models, i.e., delayed accretion following debris circularization and the reprocessing of X-rays by an optically thick outflow have b",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0017dbe032907c61",
+      "title": "Equal- and unequal-mass subpopulations of binary black holes with distinct spins",
+      "link": "https://arxiv.org/abs/2612.18144",
+      "desc": "arXiv:2612.18144v1 Announce Type: new \nAbstract: The astrophysical processes leading to binary black-hole mergers imprint features in the underlying joint distribution of source properties that are measurable with gravitational waves, such as masses and spins. Uncovering these features requires flex",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00199b1fbcd6e2cd",
+      "title": "Exploring relativistic plasma astrophysics with the particle-in-cell code Zeltron++",
+      "link": "https://arxiv.org/abs/2612.17550",
+      "desc": "arXiv:2612.17550v1 Announce Type: new \nAbstract: Particle-in-cell simulations have become a central tool in studying relativistic plasmas from first principles across a wide range of high-energy astrophysical phenomena. The advent of exascale computing opens new avenues for exploring the parameter s",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001747e59ae0917f",
+      "title": "Exploring the precision limits of activity tracer measurements in spectra from the Habitable Zone Planet Finder",
+      "link": "https://arxiv.org/abs/2612.17626",
+      "desc": "arXiv:2612.17626v1 Announce Type: new \nAbstract: A rigorous understanding of instrumental limitations is necessary to accurately interpret low-level astrophysical signals in spectra obtained with stabilized, high-resolution radial velocity spectrograph systems. In particular, uncontrolled changes of",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001d759d9f8a5c5d",
+      "title": "First detection of the pure rotational spectrum of CH$_3^+$ from JWST/MIRI observations of HH 168",
+      "link": "https://arxiv.org/abs/2612.17528",
+      "desc": "arXiv:2612.17528v1 Announce Type: new \nAbstract: We report the first detection of the pure rotational spectrum of the methyl cation, CH$_3^+$, in JWST/MIRI observations of the Herbig-Haro object HH 168. CH$_3^+$ is planar and has no permanent dipole moment, but centrifugal distortion gives the rotat",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00045031062b8e99",
+      "title": "Frequency Averaging of the Opacity of Expanding Supernova Envelopes",
+      "link": "https://arxiv.org/abs/2612.17742",
+      "desc": "arXiv:2612.17742v1 Announce Type: new \nAbstract: We consider the frequency averaging of the radiative transfer equation in the comoving frame for freely and homologously expanding supernova envelopes. We show that the standard averaging over a frequency interval does not allow the Doppler term with ",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000b067338a26476",
+      "title": "Improved Constraints on the Central Intermediate-Mass Black Hole in Omega Centauri via an Expanded High-Velocity Stellar Sample",
+      "link": "https://arxiv.org/abs/2612.17784",
+      "desc": "arXiv:2612.17784v1 Announce Type: new \nAbstract: The massive star cluster Omega Centauri is a candidate for hosting an intermediate-mass black hole (IMBH). Previous proper-motion measurements revealed seven fast stars in the cluster centre, whose motions can be explained by an IMBH. We use JWST/NIRS",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000f13807e55041c",
+      "title": "It's only a paper MOND: Flat megaparsec-scale rotation curves as an artifact of photometric isolation",
+      "link": "https://arxiv.org/abs/2612.18036",
+      "desc": "arXiv:2612.18036v1 Announce Type: new \nAbstract: Flat rotation curves of galaxies at kpc scale have been interpreted as evidence for dark matter. An alternative phenomenology, Modified Newtonian Dynamics (MOND), predicts that the flatness extends to the Mpc scale, whose observational detection is cl",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0013181a3e5b3b98",
+      "title": "Large-scale metal enrichment by reionization-era dwarf galaxies in the VESTRAL simulation",
+      "link": "https://arxiv.org/abs/2612.17543",
+      "desc": "arXiv:2612.17543v1 Announce Type: new \nAbstract: Feedback-driven galactic outflows from early galaxies are thought to enrich the intergalactic medium (IGM) at high redshift. We study the spatial extent and efficiency of metal enrichment by low-mass reionization-era galaxies on large scales, i.e. sig",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0009d16b1be251ca",
+      "title": "Magnetars born late: a common mechanism for double-peaked stripped-envelope supernovae",
+      "link": "https://arxiv.org/abs/2612.17829",
+      "desc": "arXiv:2612.17829v1 Announce Type: new \nAbstract: A few stripped-envelope supernovae (SNe) show two peaks, weeks to months apart. A double nickel distribution, circumstellar interaction, and fallback accretion do not account for the group; a central engine that strengthens months later has been invok",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000cd4e1fd548aa2",
+      "title": "MeV Spectral Features from Electron Landau Transitions in Magnetar Environments",
+      "link": "https://arxiv.org/abs/2612.17991",
+      "desc": "arXiv:2612.17991v1 Announce Type: new \nAbstract: Electron Landau transitions in supercritical magnetic fields can produce spectrally concentrated MeV emission. We study their relativistic kinematics, excitation requirements, recoil-electron accumulation, and direct photon transmission in a uniform-f",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001403ad1d6f219e",
+      "title": "MIDIS: Probing Little Red Dots at the Highest Redshifts",
+      "link": "https://arxiv.org/abs/2612.17552",
+      "desc": "arXiv:2612.17552v1 Announce Type: new \nAbstract: JWST has revealed a population of compact sources in the early universe known as Little Red Dots (LRDs). Their V-shaped continua show features common to both active galactic nuclei (AGN) and non-AGN sources. The observed number density of LRDs decline",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00119d967f4c7852",
+      "title": "Prototyping Results of the Relay-Optics-Free Shack-Hartmann Wavefront Sensor for the GMT Laser Tomographic Adaptive Optics",
+      "link": "https://arxiv.org/abs/2612.17847",
+      "desc": "arXiv:2612.17847v1 Announce Type: new \nAbstract: The Giant Magellan Telescope Laser Tomographic Adaptive Optics (GMT-LTAO) system requires six Shack-Hartmann sensors for its wavefront sensing system called the Laser Tomography Wavefront Sensor (LTWS). To minimize the system size and complexity, we h",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0012cb6ea248fea1",
+      "title": "Scalar-Induced Gravitational Waves Across a Kination-Radiation Transition",
+      "link": "https://arxiv.org/abs/2612.17525",
+      "desc": "arXiv:2612.17525v1 Announce Type: new \nAbstract: Scalar-induced gravitational waves (SIGW) are a promising probe of the early Universe, carrying information about primordial scalar perturbations on sub-parsec length scales and the equation of state (EOS) of the pre-Big Bang Nucleosynthesis era. For ",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0015d6fba34a3b5a",
+      "title": "SIG4: A Public SIDM Simulation Package Based on GADGET-4",
+      "link": "https://arxiv.org/abs/2612.17603",
+      "desc": "arXiv:2612.17603v1 Announce Type: new \nAbstract: We present SIG4, a new self-interacting dark matter (SIDM) simulation module implemented in Gadget-4. SIG4 adopts a modified cumulative-probability neighbor-sampling algorithm, a root-worker parallelization framework for multi-rank execution, and a st",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000769a250fe47aa",
+      "title": "Stardust: small dust grain dynamics in debris discs",
+      "link": "https://arxiv.org/abs/2612.17879",
+      "desc": "arXiv:2612.17879v1 Announce Type: new \nAbstract: Debris discs are belts of planetesimals (asteroids and/or comets) undergoing collisional cascades that grind down into dust grains. Stellar radiation heats these grains, producing detectable thermal infrared emission. Radiation pressure pushes grains ",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0002e6fd5aa61138",
+      "title": "SW-CAST: Solar Wind Convolutional-Attention Spatio-Temporal Forecaster",
+      "link": "https://arxiv.org/abs/2612.18081",
+      "desc": "arXiv:2612.18081v1 Announce Type: new \nAbstract: Forecasts of the solar wind at Earth begin near the Sun, where heliospheric models require an inner boundary condition that no spacecraft measures routinely. Coronal models infer this boundary from photospheric magnetograms, which sample only the Eart",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000f44457a01a2f7",
+      "title": "The ALMaQUEST Survey XVIII. A tight link between Balmer-decrement-derived optical depth and molecular gas: The role of a variable $\\alpha_{CO}$",
+      "link": "https://arxiv.org/abs/2612.17538",
+      "desc": "arXiv:2612.17538v1 Announce Type: new \nAbstract: The Balmer decrement is a widely available tracer of dust extinction that correlates with molecular gas surface density on kpc scales. However, molecular gas estimates from CO observations depend on the uncertain CO-to-H$_2$ conversion factor, $\\alpha",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001d4279ce25d109",
+      "title": "The Cluster Evolutionary Reference Ensemble at Low-$z$ (CEREAL) Sample of Galaxy Clusters II: Thermodynamic Profiles and Cool Core Properties",
+      "link": "https://arxiv.org/abs/2612.17526",
+      "desc": "arXiv:2612.17526v1 Announce Type: new \nAbstract: Following a recent morphological study of the Cluster Evolutionary Reference Ensemble At Low-z (CEREAL) sample, we conduct a comprehensive thermodynamic analysis of galaxy clusters in the local Universe. CEREAL comprises 168 low-redshift ($z\\sim0.15$)",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000040378370c204",
+      "title": "The Disintegrating Planet BD+05 4868 A b: Constraints on Planetary Mass, Companions, Escaping Gas, and Stellar Obliquity",
+      "link": "https://arxiv.org/abs/2612.17542",
+      "desc": "arXiv:2612.17542v1 Announce Type: new \nAbstract: We present high-resolution optical spectroscopy of BD+05 4868 A, the brightest known star with a disintegrating planet. The star's brightness makes possible several forms of spectroscopic characterization that have been difficult for the other objects",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0016230331946339",
+      "title": "The HI mass function and overdensity across the obscured part of the Vela Supercluster",
+      "link": "https://arxiv.org/abs/2612.17640",
+      "desc": "arXiv:2612.17640v1 Announce Type: new \nAbstract: The obscured core of the Vela Supercluster (VSCL), located close to the direction of the Local Group (LG) residual bulk flow, is a likely candidate to contribute to the nearby gravitational field. We use HI detections from two deep blind MeerKAT surve",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000d57acf7b54dcb",
+      "title": "The High-Latitude Wide-Area Imaging Survey of the Nancy Grace Roman Space Telescope",
+      "link": "https://arxiv.org/abs/2612.17930",
+      "desc": "arXiv:2612.17930v1 Announce Type: new \nAbstract: During its five-year prime mission, the Nancy Grace Roman Space Telescope will devote 520 days to a high-latitude wide-area survey, with applications that include cosmology, galaxy and quasar evolution, the structure and stellar populations of the Mil",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000f74085363dad4",
+      "title": "The impact of synthetic filters on ZTF SN Ia light-curves",
+      "link": "https://arxiv.org/abs/2612.18184",
+      "desc": "arXiv:2612.18184v1 Announce Type: new \nAbstract: Historically, Type Ia Supernovae (SNe Ia) are cornerstone of modern cosmology because they are standardizable candles used to derive precise distances from their light-curves. The high statics of current and future surveys will allow to derive precisi",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0005d8517176fbde",
+      "title": "The low rotation speeds of gas-rich UDGs cannot be explained by non-circular gas orbits",
+      "link": "https://arxiv.org/abs/2612.18429",
+      "desc": "arXiv:2612.18429v1 Announce Type: new \nAbstract: A population of H\\,\\textsc{i}-rich ultra-diffuse galaxies (UDGs) apparently lie well off of the baryonic Tully-Fisher relation (BTFR). Taken at face value this leads to surprising conclusions, such as implied baryon fractions near unity. We adopt the ",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0017fd2ae338ad90",
+      "title": "The Mass Distributions and Metallicity Dependence of Sub-Neptunes and Super-Earths",
+      "link": "https://arxiv.org/abs/2612.18249",
+      "desc": "arXiv:2612.18249v1 Announce Type: new \nAbstract: The origin of the radius valley separating rocky super-Earths from lower-density sub-Neptunes remains a central question in planet formation. It is still unclear whether planets on either side of the radius valley exhibit distinct mass distributions a",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00153429b2218f90",
+      "title": "The non-thermal pressure profile of the Perseus cluster",
+      "link": "https://arxiv.org/abs/2612.18097",
+      "desc": "arXiv:2612.18097v1 Announce Type: new \nAbstract: We predict the non-thermal pressure (NTP) within the Perseus cluster, driven by gravitational processes such as mergers and accretion, and AGN feedback due to jet outbursts and bubble heating. We compare our predictions to the recent XRISM observation",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0019438dc7d7e092",
+      "title": "The Real-Bogus Machine Learning Model for the Vera C. Rubin Observatory",
+      "link": "https://arxiv.org/abs/2612.17547",
+      "desc": "arXiv:2612.17547v1 Announce Type: new \nAbstract: We present the machine learning reliability (Real/Bogus) model for the Vera C. Rubin Observatory. The model is a Convolutional Neural Network (CNN) that is applied to all image difference detections in the Rubin data. The model is trained as a binary ",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001bd60418d77aec",
+      "title": "The shape of broad Balmer lines in quasars: accretion, inclination, and everything in between",
+      "link": "https://arxiv.org/abs/2612.17577",
+      "desc": "arXiv:2612.17577v1 Announce Type: new \nAbstract: The shape of broad emission lines encodes the kinematics of the broad line region (BLR), yet single-epoch profiles are routinely reduced to simple analytical forms whose physical meaning is rarely tested. We present a systematic study of broad H$\\alph",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0000ad365eef4464",
+      "title": "The Spitzer Hot Jupiter Phase Curve Population in the Context of a Large GCM Grid",
+      "link": "https://arxiv.org/abs/2612.18427",
+      "desc": "arXiv:2612.18427v1 Announce Type: new \nAbstract: Thermal phase curves serve as a powerful observational tool to characterize the global heat distribution of exoplanets, especially when applied to high signal-to-noise targets like hot Jupiters. Together with predictions from 3D general circulation mo",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000a7ecf92a11acf",
+      "title": "The synchronized solar dynamo",
+      "link": "https://arxiv.org/abs/2612.18436",
+      "desc": "arXiv:2612.18436v1 Announce Type: new \nAbstract: We present a model of the solar dynamo which appears capable of consistently explaining its various periodicities across a wide range of timescales. This model is based on the tidal triggering of three magneto-Rossby waves in the solar tachocline with",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001cc248d8d4102a",
+      "title": "Transit Least Squares 2.0 with simultaneous GP detrending: A fast and sensitive transit search",
+      "link": "https://arxiv.org/abs/2612.17665",
+      "desc": "arXiv:2612.17665v1 Announce Type: new \nAbstract: Transit searches in stellar light curves are limited by stellar variability. Detrending filters applied before the search absorb part of the transit signal. Jointly modelling the variability and the transit avoids this loss, but has been considered to",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0009cf854ab0ef3e",
+      "title": "Two distinct mechanisms for radio pulsar emission: observational evidence from Murriyang and MeerKAT",
+      "link": "https://arxiv.org/abs/2612.17835",
+      "desc": "arXiv:2612.17835v1 Announce Type: new \nAbstract: After decades of studies, the mechanisms responsible for coherent radio emission from pulsars remain poorly understood. Recent observations and theoretical considerations suggest that there are at least two distinct regions producing radio waves: abov",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00137512f7ea4e05",
+      "title": "Wide Area VISTA Extragalactic Survey (WAVES): photometric redshift catalogue and target selection for spectroscopy",
+      "link": "https://arxiv.org/abs/2612.18367",
+      "desc": "arXiv:2612.18367v1 Announce Type: new \nAbstract: Aims. The 4MOST WAVES survey will obtain a detailed and highly complete view of the Cosmic Web by delivering $\\sim$2M galaxy spectra. The galaxies to be observed have to be pre-selected from a target catalogue. We produce the photometric redshift cata",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000bf7f25ae232b9",
+      "title": "X-shaped Radio Galaxies in the MeerKAT - South Pole Telescope survey",
+      "link": "https://arxiv.org/abs/2612.18340",
+      "desc": "arXiv:2612.18340v1 Announce Type: new \nAbstract: X-shaped radio galaxies (XRGs) provide critical insights into radio galaxy evolution, yet historical samples are heavily biased toward high radio flux densities, leaving faint secondary jets undetected. We present a multi-faceted analysis of 14 bona f",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
         ]
       }
     },
@@ -3900,24 +4996,6 @@
       }
     },
     {
-      "id": "0012b07323b69a4b",
-      "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
-      "desc": "SpaceX is sending a Super Heavy booster to Florida ahead of Starship's first launch from the Sunshine State, which is targeted for January 2027.",
-      "pubDate": "Wed, 09 Dec 2026 19:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
       "id": "0004623c40d4e042",
       "title": "A Colorful View from the International Space Station",
       "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station",
@@ -6297,25 +7375,6 @@
       }
     },
     {
-      "id": "001dc28ca02c9879",
-      "title": "Bayesian Inference of Fermionic Dark Matter in White Dwarfs",
-      "link": "https://arxiv.org/abs/2612.06711",
-      "desc": "arXiv:2612.06711v1 Announce Type: new \nAbstract: We test whether white dwarfs contain a cold fermionic dark-matter core coupled to ordinary matter only through gravity. Applying radius ratios from general-relativistic two-fluid equilibria to finite-temperature reference models, we analyze the radii ",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
       "id": "000a8b4495efe359",
       "title": "BOWIE-ALIGN: Comparing the atmospheric composition of seven hot Jupiters using retrievals on JWST NIRSpec/G395H spectra",
       "link": "https://arxiv.org/abs/2612.07155",
@@ -8241,1043 +9300,6 @@
       "desc": "Check out the PC Gaming Show: Most Wanted stream and see the sci-fi and space games you'll be playing in the near future!",
       "pubDate": "Thu, 03 Dec 2026 16:51:43 +0000",
       "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0006081d45b68e4a",
-      "title": "The threats to space and the space industry in 2027",
-      "link": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027",
-      "desc": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […]\nThe post The threats to space and the space industry in 2027 appeared first on SpaceNews.",
-      "pubDate": "Thu, 03 Dec 2026 16:44:38 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
-        ]
-      }
-    },
-    {
-      "id": "001fd8d82f34bcaf",
-      "title": "Astronaut Installs IROSA",
-      "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa",
-      "desc": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more t",
-      "pubDate": "Thu, 03 Dec 2026 15:40:36 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000cf74b8512d152",
-      "title": "Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026",
-      "link": "https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026",
-      "desc": "Hanging in the balance between Earth and the final frontier, astronauts watch the complicated dance of a spacecraft arriving at the International Space Station.",
-      "pubDate": "Thu, 03 Dec 2026 15:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0015ee17449c92ac",
-      "title": "Dec. 3, 1973: Pioneer 10’s jovian flyby",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-3-1973-pioneer-10s-jovian-flyby",
-      "desc": "When its Atlas Centaur rocket rose from Cape Canaveral’s Launch Complex 36A at 8:49 P.M. EST on March 2, 1972, Pioneer 10 started knocking down records right off the bat. It became the fastest human-made object to leave our planet, barreling away from Earth at 32,000 mph (51,500 km/h) and passing th",
-      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001cff399fe41d20",
-      "title": "A Dim, Long-Lasting Supernova That Defies Expectations",
-      "link": "https://www.universetoday.com/articles/a-dim-long-lasting-supernova-that-defies-expectations",
-      "desc": "When white dwarfs explode, they're called Type Ia supernovae. Astronomers use them as standard candles in the cosmic distance ladder because they know they're all the same brightness. But they've found one extraordinarily dim, long-lasting one. Is it time to rethink their utility as standard candles",
-      "pubDate": "Thu, 03 Dec 2026 13:52:45 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00046a6d29a3c7be",
-      "title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
-      "link": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement",
-      "desc": "\"This is a very clear statement that they don't want to play anymore.\"",
-      "pubDate": "Thu, 03 Dec 2026 13:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000e8254c150f16b",
-      "title": "NASA's Europa Clipper slingshots around Earth on its way to the Jupiter system",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
-      "desc": "Europa Clipper will fly by Earth on Thursday (Dec. 3) and test out its instruments ahead of its historic arrival at Jupiter’s moon.",
-      "pubDate": "Thu, 03 Dec 2026 11:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0016d973b64f6f92",
-      "title": "Swarm unveils the impacts of different geomagnetic storms",
-      "link": "https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html",
-      "desc": "The sun is far more than a blazing ball of light. It is a dynamic and constantly changing star, capable of hurling enormous bursts of energy and electrically charged particles into space. These events, collectively known as solar activity, include solar flares—sudden bursts of energy and radiation; ",
-      "pubDate": "Thu, 03 Dec 2026 15:00:06 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001e414b7ba8d045",
-      "title": "Eye of the croc",
-      "link": "https://www.astronomy.com/picture-of-the-day/photo/eye-of-the-croc",
-      "desc": "Patrick Cosgrove from Honeoye Falls, New York Messier 94 is sometimes called the Croc’s Eye Galaxy or the Cat’s Eye Galaxy. It’s a spiral galaxy about 16 million light-years away in Canes Venatici with a bright inner ring that blazes with star formation. The faint outer ring is likely two tightly wo",
-      "pubDate": "Thu, 03 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0018437e4c4b20f6",
-      "title": "The Sky Today on Thursday, December 3: Sail through the stars",
-      "link": "https://www.astronomy.com/observing/the-sky-today-thursday-december-3-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 2: Vesta stands still Look north a few hours after sunset to find the W-shaped star pattern of Cassiopeia on her head, looking more like the letter M as this circumpolar constellation swings above the North Celesti",
-      "pubDate": "Thu, 03 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001def81571ea5fa",
-      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science",
-      "desc": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends",
-      "pubDate": "Thu, 03 Dec 2026 07:56:43 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0003ef9224e4d230",
-      "title": "Simulations reveal the likely fate of Mercury's ejected mantle",
-      "link": "https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html",
-      "desc": "Through new simulations, a team of astronomers in the U.K. has gathered promising evidence that Mercury was once far more massive than it is today and that much of its mantle was stripped away by a dramatic impact in the distant past. Led by Tuhin Ghosh at the University of Cambridge, the team's cal",
-      "pubDate": "Thu, 03 Dec 2026 13:10:04 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00121011ea5a8363",
-      "title": "Milky Way's gravity is quietly making 'hot Jupiters,' study finds",
-      "link": "https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html",
-      "desc": "The gentle gravitational pull of the galaxy on widely separated pairs of stars could explain up to 40% of \"hot Jupiters\" and some of the planets that drift between the stars, according to astronomers from Monash University and Australian Astronomical Optics, Macquarie University.",
-      "pubDate": "Thu, 03 Dec 2026 13:10:02 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000e40a21f6fd440",
-      "title": "America’s First Homestead Claim",
-      "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim",
-      "desc": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-      "pubDate": "Thu, 03 Dec 2026 05:01:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000b8b4cd953cacc",
-      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-      "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy",
-      "desc": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […]\nThe post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy app",
-      "pubDate": "Thu, 03 Dec 2026 02:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
-        ]
-      }
-    },
-    {
-      "id": "001058ca9b37f3f8",
-      "title": "Greek astronaut shoots for the stars with first space foray",
-      "link": "https://phys.org/news/2026-12-greek-astronaut-stars-space-foray.html",
-      "desc": "When he was little, the man destined to become Greece's first astronaut would ask his parents to wake him at night so he wouldn't miss shooting stars over the family home.",
-      "pubDate": "Thu, 03 Dec 2026 06:00:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000bf8ab1131546d",
-      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-      "desc": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbita",
-      "pubDate": "Thu, 03 Dec 2026 04:34:08 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0007c7462422b47a",
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "link": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth",
-      "desc": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and",
-      "pubDate": "Wed, 02 Dec 2026 20:22:56 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000b25aeb00946e1",
-      "title": "A Supernova's First Flash Lights Up Its Complex Surroundings",
-      "link": "https://www.universetoday.com/articles/a-supernovas-first-flash-lights-up-its-complex-surroundings",
-      "desc": "A supernova's first light is called its shock breakout. It's extremely hard to observe, so astrophysicists ran some detailed simulations of supernova explosions. The simulations were the most detailed yet, and they showed how the SBO is altered by its surroundings, resulting in a new understanding o",
-      "pubDate": "Wed, 02 Dec 2026 20:00:37 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0017a3a5ce8efeaa",
-      "title": "Dark energy may emerge from the same force that holds the universe together",
-      "link": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
-      "desc": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
-      "pubDate": "Wed, 02 Dec 2026 20:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0007e63c3438813c",
-      "title": "On this day in space! Dec. 2, 1995: NASA launches SOHO satellite to watch the sun like never before",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-2-2026",
-      "desc": "On Dec. 2, 1995, NASA launched the Solar and Heliospheric Observatory, also known as SOHO, on an ongoing mission to study the sun. Here's why it still matters.",
-      "pubDate": "Wed, 02 Dec 2026 19:25:07 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000a993f1f4c8be2",
-      "title": "Approach Above Africa",
-      "link": "https://www.nasa.gov/image-article/approach-above-africa",
-      "desc": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m.",
-      "pubDate": "Wed, 02 Dec 2026 18:18:09 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001fa2367ef01f8a",
-      "title": "How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway",
-      "link": "https://www.universetoday.com/articles/how-an-ancient-asteroid-cooked-interstellar-chemicals-before-crashing-onto-a-uk-driveway",
-      "desc": "On February 28th, 2021, a massive fireball streaked across the skies of Gloucestershire in the UK. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and thousands of doorbell videos, before finally crashing to Earth after 4.6 billion years floating through the emptines",
-      "pubDate": "Wed, 02 Dec 2026 18:05:41 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001e931cd0ef7448",
-      "title": "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
-      "link": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
-      "desc": "Compressed wood could one day replace aluminum in satellites, reducing the amount of toxic reentry pollution.",
-      "pubDate": "Wed, 02 Dec 2026 18:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00198cb3b6ef0340",
-      "title": "NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos",
-      "link": "https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos",
-      "desc": "After NASA launched its DART mission to slam into the asteroid Dimorphos, the ESA launched its complementary Hera mission. Hera has now reached Dimorphos and its larger binary partner Didymos, and has returned its first images. The images show that DART flatttened one side of Dimorphos, left a stadi",
-      "pubDate": "Wed, 02 Dec 2026 17:56:17 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0007ed94841f3f27",
-      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-      "link": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline",
-      "desc": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawl",
-      "pubDate": "Wed, 02 Dec 2026 17:55:37 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0019c4cdb1926c62",
-      "title": "Designing the \"Eyes\" of NASA’s Next Great Space Telescope",
-      "link": "https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope",
-      "desc": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it wi",
-      "pubDate": "Wed, 02 Dec 2026 17:55:33 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000ee184cc2371c2",
-      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-      "link": "https://www.jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline",
-      "desc": "The U.S.-French SWOT satellite captured higher-than-usual waters spreading across the Pacific Ocean over the past seven months.",
-      "pubDate": "Wed, 02 Dec 2026 09:30:00 -0800",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA JPL",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "JPL",
-          "Missions"
-        ]
-      }
-    },
-    {
-      "id": "001bcab08d232938",
-      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-      "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting",
-      "desc": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Isaacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (S",
-      "pubDate": "Wed, 02 Dec 2026 17:04:56 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001dc9bdea764a6f",
-      "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
-      "link": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
-      "desc": "The latest data release from the now-retired spacecraft Gaia contains billions of stars, thousands of exoplanets, a \"desert\" of failed stars, and a multitude of dormant black holes.",
-      "pubDate": "Wed, 02 Dec 2026 16:14:31 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0008bec08f549dca",
-      "title": "Galileo may have built a remarkable telescope that history forgot",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
-      "desc": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of ",
-      "pubDate": "Wed, 02 Dec 2026 20:50:52 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0004b5f9a34d40bd",
-      "title": "Kids find alien Earths through art | Space photo of the day for Dec. 2, 2026",
-      "link": "https://www.space.com/space-exploration/kids-find-alien-earths-through-art-space-photo-of-the-day-for-dec-2-2026",
-      "desc": "Using the power of art, kids used their creativity to imagine other worlds out in the cosmos.",
-      "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001ead61e18c1f02",
-      "title": "Hundreds of black holes are revealing secrets of the universe",
-      "link": "https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html",
-      "desc": "Gravitational waves are ripples in spacetime, created by massive accelerating objects. They are particularly powerful when extremely dense objects, like black holes, orbit one another and collide. These waves were long deemed undetectable. They were even dismissed as mathematical coordinate artifact",
-      "pubDate": "Wed, 02 Dec 2026 20:20:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0003e63a99a2ffa4",
-      "title": "Basalt Space: Why we’re here.",
-      "link": "https://spacenews.com/basalt-space-why-were-here",
-      "desc": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […]\nThe post Basalt Space: Why we’re here. appeared first on SpaceNews.",
-      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
-        ]
-      }
-    },
-    {
-      "id": "000e998e9bdb540b",
-      "title": "Dec. 2, 1971: Mars 3 lands on the Red Planet",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-2-1971-mars-3-lands-on-the-moon",
-      "desc": "In May 1971, the Soviet Union launched twin missions to Mars: Mars 2 and 3. Both spacecraft made it to the Red Planet, arriving a little less than a week apart. But the Mars 2 lander crashed into the martian surface on Nov. 27 when its parachute failed to deploy. Mars 3’s lander separated from itsCo",
-      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000d540a635132e3",
-      "title": "Phosphorus compounds in Bennu samples hint at how organic molecules may have formed for life on Earth",
-      "link": "https://phys.org/news/2026-12-phosphorus-compounds-bennu-samples-hint.html",
-      "desc": "Samples from asteroid Bennu contain an important compound for the formation of life, according to international researchers, who say the presence of phosphorus compounds on Bennu provides more evidence that they can be created inorganically. The compounds, known as phosphoesters, are important compo",
-      "pubDate": "Wed, 02 Dec 2026 19:10:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0003db63fd4bdc86",
-      "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
-      "link": "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission",
-      "desc": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter.",
-      "pubDate": "Wed, 02 Dec 2026 13:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00186340e2d1605a",
-      "title": "How dark matter could hide in cosmic reionization",
-      "link": "https://phys.org/news/2026-12-dark-cosmic-reionization.html",
-      "desc": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic reionization. The researchers tested the framework's physical implica",
-      "pubDate": "Wed, 02 Dec 2026 17:20:06 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001f321c61c6bc83",
-      "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
-      "link": "https://phys.org/news/2026-12-dehydrated-survive-millennium-mars.html",
-      "desc": "A stubby creature no bigger than the period at the end of this sentence is a pioneer for life beyond Earth, according to a team co-led by scientists at Penn State. The lumbering, microscopic animals called tardigrades, which are studied by the researchers to test the limits of survival across the co",
-      "pubDate": "Wed, 02 Dec 2026 17:00:07 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0016b49d621d566c",
-      "title": "China just tested a mysterious satellite-smashing weapon in Earth orbit: report",
-      "link": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
-      "desc": "China tried out a new space weapon high above Earth in in October, according to Reuters. Details about the weapon and the test are scarce at the moment.",
-      "pubDate": "Wed, 02 Dec 2026 11:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0009de6a6db0af0d",
-      "title": "Multi-tier Newtonian Gravity models the universe's expansion as a network of interacting cosmic-web nodes",
-      "link": "https://phys.org/news/2026-12-multi-tier-newtonian-gravity-universe.html",
-      "desc": "Dr. Thomas J. Buckholtz, a fellow of the Ronin Institute for Independent Scholarship 2.0, has posted a preprint that asks whether the expansion history of the universe can be reproduced from forces between massive structures in the cosmic web, rather than from a smooth, universe-filling dark energy.",
-      "pubDate": "Wed, 02 Dec 2026 15:00:04 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0003b75c41d4acd0",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "desc": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
-      "pubDate": "Wed, 02 Dec 2026 10:00:00 +0100",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "ESA",
-        "key": "esa",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "ESA",
-          "Europe",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001cc0c9c5f29595",
-      "title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
-      "link": "https://phys.org/news/2026-12-astronomers-unveil-precise-3d-milky.html",
-      "desc": "Our galaxy, the Milky Way, home to more than 100 billion stars and a trillion planets, emerged from the hot Big Bang more than 13 billion years ago. How that happened is one of the big questions in modern astrophysics.",
-      "pubDate": "Wed, 02 Dec 2026 13:20:04 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001c9864b53b9ff0",
-      "title": "DART shaved 33 minutes off Dimorphos's orbit. Now Hera shows the crater",
-      "link": "https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html",
-      "desc": "A clearly visible crater, approximately the size of the hemisphere impacted by DART. The photographs, captured by the European Hera spacecraft and unveiled for the first time in Berlin by ESA, the European Space Agency, show what happened to the asteroid Dimorphos after its 2022 impact with NASA's D",
-      "pubDate": "Wed, 02 Dec 2026 13:20:02 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0001f495b2242ed4",
-      "title": "Gaia catalog adds stars, exoplanets and black holes",
-      "link": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html",
-      "desc": "Launched in 2013 by the European Space Agency (ESA), the Gaia space telescope has observed more than 2 billion sources of light to create a three-dimensional map of the Milky Way. The data collected are processed, analyzed and classified by the mission's six research centers, including the Universit",
-      "pubDate": "Wed, 02 Dec 2026 11:20:01 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001b4171d22dc7e6",
-      "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
-      "link": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
-      "desc": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
-      "pubDate": "Wed, 02 Dec 2026 05:05:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001ee23981c24601",
-      "title": "Shades of Autumn and Winter in Japan",
-      "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan",
-      "desc": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
-      "pubDate": "Wed, 02 Dec 2026 05:01:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0012d04963c94a62",
-      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-      "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit",
-      "desc": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […]\nThe post Tyvak International Completes LIDE Mission Following Succes",
-      "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
-        ]
-      }
-    },
-    {
-      "id": "00161c6933f0202f",
-      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
-      "desc": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photography create the extraordinary illusion o",
-      "pubDate": "Wed, 02 Dec 2026 07:58:22 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001467ecf042eb59",
-      "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
-      "desc": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rare opportunity to test and calibrate all nine of the spacecra",
-      "pubDate": "Wed, 02 Dec 2026 07:40:02 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0009502449a51d3d",
-      "title": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope",
-      "link": "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html",
-      "desc": "Europe's retired space telescope Gaia is finally getting its due with the long-awaited release of a Milky Way map beyond compare, revealing billions of stars, thousands of potential new worlds and dozens of lightless black holes.",
-      "pubDate": "Wed, 02 Dec 2026 05:19:40 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000ffe2919d4d204",
-      "title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
-      "link": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot",
-      "desc": "The name's Raker. Moonraker.",
-      "pubDate": "Tue, 01 Dec 2026 22:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0015bec8500da273",
-      "title": "Organization Release: Exploring the Hidden Universe",
-      "link": "https://noirlab.edu/public/news/noirlab2630",
-      "desc": "The night sky holds far more than our eyes can see. Stars emerge inside clouds of dust, stellar explosions leave behind extraordinary remnants, and colliding galaxies trigger new generations of stars. Using previously unreleased images from NSF NOIRLab, funded by the U.S. National Science Foundation",
-      "pubDate": "Tue, 01 Dec 2026 14:30:00 -0700",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NOIRLab News",
-        "key": "noirlab",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Observatories",
-          "Astronomy",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00107f3867d52754",
-      "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
-      "link": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
-      "desc": "NVIDIA just unveiled a new orbital-compute platform, which will be integrated into SpaceX's Starmind satellites and, potentially, other AI spacecraft as well.",
-      "pubDate": "Tue, 01 Dec 2026 21:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0011a4053a3176e9",
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source",
-      "desc": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-      "pubDate": "Tue, 01 Dec 2026 20:00:48 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0002e5d6772f5344",
-      "title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket",
-      "desc": "The German company Isar Aerospace announced on Nov. 30 that it's developing a partially reusable heavy-lift rocket called Spectrum Super Heavy, which it expects to start flying within five years.",
-      "pubDate": "Tue, 01 Dec 2026 20:00:00 +0000",
-      "category": "Space Industry & Policy",
       "source": {
         "name": "Space.com",
         "key": "spacedotcom",
