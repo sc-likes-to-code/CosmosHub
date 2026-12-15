@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-15T12:08:58.680Z",
-  "lastRunId": "run-1797336536517-opzh00",
+  "lastUpdated": "2026-12-15T15:31:14.220Z",
+  "lastRunId": "run-1797348670992-7jcwhh",
   "stats": {
-    "totalStories": 2783,
-    "lastRunAdded": 10
+    "totalStories": 2790,
+    "lastRunAdded": 7
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"ba0ecc94a3544075a7fc1f18c0f0b31b\"",
-    "https://www.universetoday.com/feed": "W/\"6b212741-6fd5\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"5d0ee38b786f37b3621a2922f62f88ed\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"6241a505749ea618e89d9dcd4f742091\"",
+    "https://www.universetoday.com/feed": "W/\"6b215178-6fd5\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"044b75718a1d5fb245c0f3d0bb57f976\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
-    "https://spacenews.com/feed/": "W/\"171191566f2fa8a7a4c2e98aa01f350e\"",
-    "https://www.astronomy.com/feed/": "W/\"290493a3a44384372e8931c6cd92adc6\"",
-    "https://spacepolicyonline.com/feed/": "\"8b40e6aeb20dd6106915539e4f3fd1c5\""
+    "https://spacenews.com/feed/": "W/\"459666e6d2234dcce1a2fd20f7f1b4e3\"",
+    "https://www.astronomy.com/feed/": "W/\"f5947f899495ecb830f51ab03a9c0be0\"",
+    "https://spacepolicyonline.com/feed/": "\"1e8836775c7480ba06b8c465cd43b945\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -33411,6 +33411,90 @@
       "archivedDate": "2026-12-15",
       "collection": "evening",
       "archivedAt": "2026-12-15T12:08:58.680Z"
+    },
+    "0009797a4dda512e": {
+      "id": "0009797a4dda512e",
+      "canonicalUrl": "https://www.space.com/space-exploration/asteroid-comet-missions/two-asteroids-snuggle-close-together-space-photo-of-the-day-for-dec-15-2026",
+      "title": "Two asteroids snuggle close together | Space photo of the day for Dec. 15, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Tue, 15 Dec 2026 15:00:00 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T15:31:14.220Z"
+    },
+    "001ee89b57a2cefc": {
+      "id": "001ee89b57a2cefc",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-15-1970-venera-7-lands-on-venus",
+      "title": "Dec. 15, 1970: Venera 7 lands on Venus",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T15:31:14.220Z"
+    },
+    "0007d6c5fef02a79": {
+      "id": "0007d6c5fef02a79",
+      "canonicalUrl": "https://www.astronomy.com/science/ngc-1792-glows-warmly-in-columba-the-dove",
+      "title": "NGC 1792 glows warmly in Columba the Dove",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T15:31:14.220Z"
+    },
+    "001a6acf995634ae": {
+      "id": "001a6acf995634ae",
+      "canonicalUrl": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 13:25:33 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T15:31:14.220Z"
+    },
+    "0003bba45d52c21f": {
+      "id": "0003bba45d52c21f",
+      "canonicalUrl": "https://www.space.com/space-exploration/artemis/kazakhstan-home-of-baikonur-cosmodrome-signs-us-led-artemis-accords-for-moon-exploration",
+      "title": "Kazakhstan, home of Baikonur Cosmodrome, signs US-led Artemis Accords for moon exploration",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 15 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T15:31:14.220Z"
+    },
+    "000ff0631baf599f": {
+      "id": "000ff0631baf599f",
+      "canonicalUrl": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html",
+      "title": "A massive galaxy cluster discovered in the early universe sets a new distance record",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 08:00:04 EST",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T15:31:14.220Z"
+    },
+    "0014258b7393caf8": {
+      "id": "0014258b7393caf8",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+      "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 06:21:03 EST",
+      "archivedDate": "2026-12-15",
+      "collection": "evening",
+      "archivedAt": "2026-12-15T15:31:14.220Z"
     }
   }
 }

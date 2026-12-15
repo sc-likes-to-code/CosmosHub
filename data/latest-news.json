@@ -1,8 +1,99 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T12:09:05.167Z",
+  "generatedAt": "2026-12-15T15:31:24.425Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0009797a4dda512e",
+      "title": "Two asteroids snuggle close together | Space photo of the day for Dec. 15, 2026",
+      "link": "https://www.space.com/space-exploration/asteroid-comet-missions/two-asteroids-snuggle-close-together-space-photo-of-the-day-for-dec-15-2026",
+      "desc": "The Didymos asteroid with the Dimorphos moonlet looking very close in an image snapped by Hera on Dec. 7, 2026.",
+      "pubDate": "Tue, 15 Dec 2026 15:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001ee89b57a2cefc",
+      "title": "Dec. 15, 1970: Venera 7 lands on Venus",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-15-1970-venera-7-lands-on-venus",
+      "desc": "On Dec. 15, 1970, the Soviet Venera 7 probe became the first spacecraft to soft land on another planet when it set down on the surface of Venus. Equipped with temperature and pressure gauges and tools to measure atmospheric density, Venera 7 had been painstakingly designed to withstand the extremes ",
+      "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0007d6c5fef02a79",
+      "title": "NGC 1792 glows warmly in Columba the Dove",
+      "link": "https://www.astronomy.com/science/ngc-1792-glows-warmly-in-columba-the-dove",
+      "desc": "On the western edge of Columba the Dove, just across its border with Caelum the Chisel, sit two remarkable spiral galaxies. NGC 1792 (seen here) recently had a distant encounter with its slightly larger neighbor, NGC 1808, which initiated a firestorm of star formation in both. According to radio obs",
+      "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001a6acf995634ae",
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
+      "desc": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+      "pubDate": "Tue, 15 Dec 2026 13:25:33 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0003bba45d52c21f",
+      "title": "Kazakhstan, home of Baikonur Cosmodrome, signs US-led Artemis Accords for moon exploration",
+      "link": "https://www.space.com/space-exploration/artemis/kazakhstan-home-of-baikonur-cosmodrome-signs-us-led-artemis-accords-for-moon-exploration",
+      "desc": "Kazakhstan, which has a strong, decades-long connection to the Russian space program, just signed on to the U.S.-led Artemis Accords.",
+      "pubDate": "Tue, 15 Dec 2026 13:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "00175b42aaab080a",
       "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
@@ -91,6 +182,43 @@
         "tags": [
           "NASA",
           "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000ff0631baf599f",
+      "title": "A massive galaxy cluster discovered in the early universe sets a new distance record",
+      "link": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html",
+      "desc": "The study of galaxy clusters reveals how large structures formed in the universe. Massive galaxies in the cores of local galaxy clusters are mostly \"quiet\" because they don't make new stars so often. Studies suggest that most of the star formation in a typical galaxy cluster happened in the early un",
+      "pubDate": "Tue, 15 Dec 2026 08:00:04 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "0014258b7393caf8",
+      "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+      "desc": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and p",
+      "pubDate": "Tue, 15 Dec 2026 06:21:03 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
           "Science"
         ]
       }
@@ -9180,135 +9308,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "000ad0a5fb49caaf",
-      "title": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
-      "link": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire",
-      "desc": "NASA announced this afternoon that Lori Glaze will retire at the end of the month. Glaze heads the Human Spaceflight Mission Directorate that oversees the Artemis lunar program, the International […]",
-      "pubDate": "Thu, 03 Dec 2026 23:34:08 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
-        ]
-      }
-    },
-    {
-      "id": "001b80769fad20f9",
-      "title": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
-      "link": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
-      "desc": "NASA's Europa Clipper buzzed Earth on Thursday on its way to Jupiter's icy moon, where an underground ocean could hold the tantalizing ingredients for life.",
-      "pubDate": "Fri, 04 Dec 2026 04:19:27 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000283792bc2790c",
-      "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
-      "link": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
-      "desc": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions.",
-      "pubDate": "Thu, 03 Dec 2026 22:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00127a11cadeb5bd",
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years",
-      "desc": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the ",
-      "pubDate": "Thu, 03 Dec 2026 21:14:28 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000b4e6c52e8076b",
-      "title": "After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury",
-      "link": "https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury",
-      "desc": "Bepi-Colombo is finally in orbit around Mercury. The combined ESA/JAXA mission features a unique two-orbiter design. Among the many question it hopes to answer is the mystery of Mercury's shrinkage.",
-      "pubDate": "Thu, 03 Dec 2026 20:57:35 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001d12e7576aa01c",
-      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
-      "desc": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
-      "pubDate": "Thu, 03 Dec 2026 20:54:01 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0015845519e6bcfe",
-      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-      "desc": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
-      "pubDate": "Thu, 03 Dec 2026 20:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     }
