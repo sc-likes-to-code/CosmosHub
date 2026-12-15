@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-15T15:31:14.220Z",
-  "lastRunId": "run-1797348670992-7jcwhh",
+  "lastUpdated": "2026-12-15T23:41:32.467Z",
+  "lastRunId": "run-1797378089525-17yyyt",
   "stats": {
-    "totalStories": 2790,
-    "lastRunAdded": 7
+    "totalStories": 2807,
+    "lastRunAdded": 17
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"6241a505749ea618e89d9dcd4f742091\"",
-    "https://www.universetoday.com/feed": "W/\"6b215178-6fd5\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"044b75718a1d5fb245c0f3d0bb57f976\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"ea37ce87a599fa2b18826714c5852337\"",
+    "https://www.universetoday.com/feed": "W/\"6b21c261-719a\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"ea37ce87a599fa2b18826714c5852337\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
-    "https://spacenews.com/feed/": "W/\"459666e6d2234dcce1a2fd20f7f1b4e3\"",
-    "https://www.astronomy.com/feed/": "W/\"f5947f899495ecb830f51ab03a9c0be0\"",
-    "https://spacepolicyonline.com/feed/": "\"1e8836775c7480ba06b8c465cd43b945\""
+    "https://spacenews.com/feed/": "W/\"b415612b36597d595c65162ee3560867\"",
+    "https://www.astronomy.com/feed/": "W/\"14535fb80d2830f6db3e3e01055fa661\"",
+    "https://spacepolicyonline.com/feed/": "\"369b112931851ec1954cc83b01a365ac\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -33495,6 +33495,210 @@
       "archivedDate": "2026-12-15",
       "collection": "evening",
       "archivedAt": "2026-12-15T15:31:14.220Z"
+    },
+    "00092be3fd9e44d4": {
+      "id": "00092be3fd9e44d4",
+      "canonicalUrl": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
+      "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Tue, 15 Dec 2026 22:00:00 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "0009221d1b0448ac": {
+      "id": "0009221d1b0448ac",
+      "canonicalUrl": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
+      "title": "Lightning on Venus? Good Question",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 21:07:53 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "001e1fe198b18294": {
+      "id": "001e1fe198b18294",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video",
+      "title": "'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Tue, 15 Dec 2026 20:00:00 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "00198f24f7a35b2d": {
+      "id": "00198f24f7a35b2d",
+      "canonicalUrl": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor",
+      "title": "Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 19:51:38 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "0007ec878706e8f9": {
+      "id": "0007ec878706e8f9",
+      "canonicalUrl": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
+      "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 19:42:00 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "0002b31bc38cc7bc": {
+      "id": "0002b31bc38cc7bc",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026",
+      "title": "On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 19:39:38 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "00177cfa932926cc": {
+      "id": "00177cfa932926cc",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld",
+      "title": "'Avengers: Doomsday': What is Battleworld?",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Tue, 15 Dec 2026 19:00:00 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "0014558d299bd0b7": {
+      "id": "0014558d299bd0b7",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 15 Dec 2026 18:21:41 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "001e028c63be04e2": {
+      "id": "001e028c63be04e2",
+      "canonicalUrl": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
+      "title": "Satellites Can Detect AI Data Center Pollution From Space",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 18:05:22 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "001e13bcc7ea7817": {
+      "id": "001e13bcc7ea7817",
+      "canonicalUrl": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
+      "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "0019afba95bcd5c2": {
+      "id": "0019afba95bcd5c2",
+      "canonicalUrl": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-on-nintendo-switch-2",
+      "title": "The 8 best space and sci-fi games on Nintendo Switch 2",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Tue, 15 Dec 2026 17:00:00 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "00188064ec0345d4": {
+      "id": "00188064ec0345d4",
+      "canonicalUrl": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy",
+      "title": "Great Egret at NASA Kennedy",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Tue, 15 Dec 2026 16:32:13 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "0007ae2429c80d35": {
+      "id": "0007ae2429c80d35",
+      "canonicalUrl": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 15 Dec 2026 14:49:30 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "0000516276481bed": {
+      "id": "0000516276481bed",
+      "canonicalUrl": "https://phys.org/news/2026-12-nasa-narrowing-potential-sites-lunar.html",
+      "title": "NASA is narrowing down potential sites for its lunar return—here's how space agencies decide where to land",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 15 Dec 2026 17:50:01 EST",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "00030d5102f10d41": {
+      "id": "00030d5102f10d41",
+      "canonicalUrl": "https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html",
+      "title": "Hubble reveals the darker side of star formation",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 16:40:06 EST",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "000d591667344124": {
+      "id": "000d591667344124",
+      "canonicalUrl": "https://phys.org/news/2026-12-astrosociology-human-condition-ai-stress.html",
+      "title": "The rise of astrosociology: The human condition and AI stress tools in space",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Space Industry & Policy",
+      "pubDate": "Tue, 15 Dec 2026 13:00:05 EST",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "001d76d1b0b7dfce": {
+      "id": "001d76d1b0b7dfce",
+      "canonicalUrl": "https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html",
+      "title": "Asteroid sleuths identify 6,200 new prospects in Rubin Observatory data",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Fri, 11 Dec 2026 16:00:06 EST",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-15T23:41:32.467Z"
     }
   }
 }

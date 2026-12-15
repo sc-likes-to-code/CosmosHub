@@ -1,8 +1,226 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T15:31:24.425Z",
+  "generatedAt": "2026-12-15T23:41:43.195Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00092be3fd9e44d4",
+      "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+      "link": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
+      "desc": "Life on Mars is not guaranteed, but we can keep searching. Odyssey's 25 years of data could include evidence of hotspots with potentially habitable conditions.",
+      "pubDate": "Tue, 15 Dec 2026 22:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0009221d1b0448ac",
+      "title": "Lightning on Venus? Good Question",
+      "link": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
+      "desc": "When we think of hellish places in the solar system, the planet Venus comes to mind (along with the moon Io). It's often been called Earth's \"evil twin\" because it extremely high temperatures, volcanism that spews material out from beneath the surface under a heavy, smothering CO2 atmosphere. Not on",
+      "pubDate": "Tue, 15 Dec 2026 21:07:53 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001e1fe198b18294",
+      "title": "'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video)",
+      "link": "https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video",
+      "desc": "“You still don't get it... You’re not the scariest thing out here anymore.\"",
+      "pubDate": "Tue, 15 Dec 2026 20:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00198f24f7a35b2d",
+      "title": "Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor",
+      "link": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor",
+      "desc": "Enceladus has been a focal point of astrobiological research for years. Its liquid subsurface ocean is one of the most likely spots for life off of Earth in the solar system. But so far we’ve only been able to take a passing glance at it via flybys and remote sensing. To come up with a clearer pictu",
+      "pubDate": "Tue, 15 Dec 2026 19:51:38 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0007ec878706e8f9",
+      "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
+      "link": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
+      "desc": "Nothing seems to spur on astronomical interest more than an out-sized ‘supermoon’ rising. The good news is, we’re currently in the second act of a triple cycle of Full Moons occurring near perigee next week. Perigee marks the Moon’s closest point to Earth in its orbit. This also has the distinction ",
+      "pubDate": "Tue, 15 Dec 2026 19:42:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0002b31bc38cc7bc",
+      "title": "On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026",
+      "desc": "On Dec. 15, 1612, the Andromeda galaxy was seen through a telescope for the first time by a German astronomer named Simon Marius. Here's why it mattered.",
+      "pubDate": "Tue, 15 Dec 2026 19:39:38 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00177cfa932926cc",
+      "title": "'Avengers: Doomsday': What is Battleworld?",
+      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld",
+      "desc": "Battleworld is set to be the new battleground in the Avengers saga, but what is this place, and do you need a passport for it?",
+      "pubDate": "Tue, 15 Dec 2026 19:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0014558d299bd0b7",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation",
+      "desc": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the ",
+      "pubDate": "Tue, 15 Dec 2026 18:21:41 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001e028c63be04e2",
+      "title": "Satellites Can Detect AI Data Center Pollution From Space",
+      "link": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
+      "desc": "Satellite monitoring shows that SpaceX's Colossus 2 AI data center and its natural gas powerplants emitted damaging levels of nitrogen oxides (NOx). These atmospheric pollutants create acid rain and smog, and are recognized causes of respiratory illness. SpaceX is in the process of elimination most ",
+      "pubDate": "Tue, 15 Dec 2026 18:05:22 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001e13bcc7ea7817",
+      "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
+      "link": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
+      "desc": "Fresh off the rush of its incredible first images, NASA's latest space telescope has reached its deep-space destination.",
+      "pubDate": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0019afba95bcd5c2",
+      "title": "The 8 best space and sci-fi games on Nintendo Switch 2",
+      "link": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-on-nintendo-switch-2",
+      "desc": "Enjoy some sci-fi gaming on the go with these 8 excellent space and sci-fi games on Nintendo Switch 2.",
+      "pubDate": "Tue, 15 Dec 2026 17:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00188064ec0345d4",
+      "title": "Great Egret at NASA Kennedy",
+      "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy",
+      "desc": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bi",
+      "pubDate": "Tue, 15 Dec 2026 16:32:13 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0009797a4dda512e",
       "title": "Two asteroids snuggle close together | Space photo of the day for Dec. 15, 2026",
@@ -18,6 +236,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "0007ae2429c80d35",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+      "desc": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation an",
+      "pubDate": "Tue, 15 Dec 2026 14:49:30 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
         ]
       }
     },
@@ -95,6 +332,44 @@
       }
     },
     {
+      "id": "0000516276481bed",
+      "title": "NASA is narrowing down potential sites for its lunar return—here's how space agencies decide where to land",
+      "link": "https://phys.org/news/2026-12-nasa-narrowing-potential-sites-lunar.html",
+      "desc": "During the Apollo missions of the late 1960s and early 1970s, most planetary scientists didn't think of astronauts or their equipment getting hit by a meteorite as a potential danger.",
+      "pubDate": "Tue, 15 Dec 2026 17:50:01 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "00030d5102f10d41",
+      "title": "Hubble reveals the darker side of star formation",
+      "link": "https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html",
+      "desc": "This new image from the NASA/ESA Hubble Space Telescope features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan), and it's inhabited by two remarkable concentrations of gas and dust above and to the rig",
+      "pubDate": "Tue, 15 Dec 2026 16:40:06 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "00175b42aaab080a",
       "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
       "link": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
@@ -145,6 +420,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "000d591667344124",
+      "title": "The rise of astrosociology: The human condition and AI stress tools in space",
+      "link": "https://phys.org/news/2026-12-astrosociology-human-condition-ai-stress.html",
+      "desc": "Today, it is considered a foregone conclusion that humanity's future lies in space. That's the takeaway when one considers the growing number of space agencies sending robotic missions and crews into orbit, the next great leaps planned by major space agencies, and the growth of the commercial space ",
+      "pubDate": "Tue, 15 Dec 2026 13:00:05 EST",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -243,9 +537,9 @@
     },
     {
       "id": "00135677dbba4fa0",
-      "title": "Europeans to allocate first funds for own space program",
+      "title": "Europeans allocate first funds for own space program",
       "link": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
-      "desc": "European nations are set to allocate an initial budget for their human spaceflight program on Tuesday, a symbolic milestone for a continent that has never sent astronauts up independently.",
+      "desc": "European nations on Tuesday approved an initial budget for their human spaceflight program, a \"historic\" milestone for a continent that has never sent astronauts up independently.",
       "pubDate": "Tue, 15 Dec 2026 06:00:01 EST",
       "category": "Research & Science",
       "source": {
@@ -6162,25 +6456,6 @@
       }
     },
     {
-      "id": "000babeb470b1378",
-      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
-      "desc": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and pa",
-      "pubDate": "Tue, 08 Dec 2026 18:00:51 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "00049c66372c5255",
       "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
       "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia",
@@ -9031,283 +9306,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "00127704be687ef3",
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans",
-      "desc": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
-      "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0006bf19b29f1ff7",
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
-      "desc": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
-      "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0003630550122e5d",
-      "title": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
-      "link": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027",
-      "desc": "The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.",
-      "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0019e1b5c00b0ae8",
-      "title": "Dec. 4, 1998: The Unity Module launches",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-4-1998-the-unity-module-launches",
-      "desc": "The first module of the International Space Station (ISS), the Russian-built Zarya Control Module, was launched on Nov. 20, 1998. Two weeks later, on Dec. 4, the STS-88 mission launched on Space Shuttle Endeavor with the Unity Module, the first U.S.-built piece. The 12.8-ton component would be the c",
-      "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00150d054f882eaf",
-      "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
-      "desc": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.",
-      "pubDate": "Fri, 04 Dec 2026 13:41:46 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000818726b7d8c7f",
-      "title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
-      "link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
-      "desc": "The Geminid meteor shower is active from Dec. 4-20, bringing the possibility of shooting stars to the autumn night sky.",
-      "pubDate": "Fri, 04 Dec 2026 11:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00053bcd602ca734",
-      "title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
-      "link": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
-      "desc": "From electrical power grids to phone signals, from GPS satellites to radio communications, much of the infrastructure we rely on is vulnerable to high-speed solar wind streams. These streams occur when portions of the solar wind—charged particles constantly emitted by the sun in all directions—fly i",
-      "pubDate": "Fri, 04 Dec 2026 16:20:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00118fad85aa7f07",
-      "title": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
-      "link": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html",
-      "desc": "Astronomers have a long-standing suspect for why some galaxies stop making new stars: the supermassive black hole at their center. When a black hole is actively feeding on surrounding material, it can blast out radiation and winds powerful enough to push gas out of the galaxy entirely. In fact, comp",
-      "pubDate": "Fri, 04 Dec 2026 15:00:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00171827e1364268",
-      "title": "The Sky Today on Friday, December 4: Elliptical galaxy NGC 7426",
-      "link": "https://www.astronomy.com/observing/the-sky-today-friday-december-4-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 3: Sail through the stars The waning Moon puts even faint deep-sky objects within reach on these early December evenings. Tonight, let’s look toward a distant elliptical galaxy nestled in the far southeastern corne",
-      "pubDate": "Fri, 04 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0018476922e4249a",
-      "title": "BepiColombo orbiters to separate on 9–10 December",
-      "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-      "desc": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one",
-      "pubDate": "Fri, 04 Dec 2026 09:05:56 +0100",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "ESA",
-        "key": "esa",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "ESA",
-          "Europe",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001106fe146302e4",
-      "title": "The Sky This Week from December 4 to 11: Catch Mercury and the Moon",
-      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-4-to-11-2026",
-      "desc": "Friday, December 4Last week, we viewed the Winter Hexagon, which has cleared the eastern horizon by 10 P.M. local time. This week, we’re looking within this large asterism for a smaller one: the Winter Triangle, the cold-weather counterpart of the more famous Summer Triangle that is now setting in t",
-      "pubDate": "Fri, 04 Dec 2026 06:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001d4a9a2e35d5cb",
-      "title": "The changing habitability of Mars and implications for finding life beyond Earth",
-      "link": "https://phys.org/news/2026-12-habitability-mars-implications-life-earth.html",
-      "desc": "Sixty years of scientific exploration have established that Mars once hosted multiple environments capable of supporting living organisms and that the planet might still be habitable in localized environments today. A better understanding of the processes that control habitability is crucial to adva",
-      "pubDate": "Fri, 04 Dec 2026 10:40:03 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0003d61e025b5e50",
-      "title": "Major Storm Soaks Southern California",
-      "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
-      "desc": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "pubDate": "Fri, 04 Dec 2026 05:01:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00093752293092f3",
-      "title": "Searching for the \"Fingerprints\" of Dark Matter in the Universe",
-      "link": "https://www.universetoday.com/articles/searching-for-the-fingerprints-of-dark-matter-in-the-universe",
-      "desc": "Dark matter may reveal itself through fingerprints left behind in galaxies and galaxy clusters. Physicists have now developed new tools to investigate what such signatures might look like, potentially bringing us a step closer to understanding the elusive nature of dark matter.",
-      "pubDate": "Fri, 04 Dec 2026 01:30:50 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00197ee7fd1b16d6",
-      "title": "Long Live the Water Bears, Maybe!",
-      "link": "https://www.universetoday.com/articles/long-live-the-water-bears-maybe",
-      "desc": "The search for life in the Universe always faces a fundamental question: where are the safest habitats for life? The answer depends on what kind of life you're talking about and the habitats where it's already been found. For now, the safest one is still the only one we know about: Earth. And, at th",
-      "pubDate": "Fri, 04 Dec 2026 00:59:24 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     }
