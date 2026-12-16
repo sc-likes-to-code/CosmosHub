@@ -1,8 +1,64 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T14:46:10.796Z",
+  "generatedAt": "2026-12-16T15:31:29.497Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000c77f602064cf2",
+      "title": "Astronaut captures rare red sprite from ISS | Space photo of the day for Dec. 16, 2026",
+      "link": "https://www.space.com/stargazing/meteor-showers/astronaut-captures-rare-red-sprite-from-iss-space-photo-of-the-day-for-dec-16-2026",
+      "desc": "NASA astronaut Luke Delaney captured this moment from the ISS, which includes a Geminid meteor and a bright red sprite in the atmosphere.",
+      "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000ebd28b23ae762",
+      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+      "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities",
+      "desc": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […]\nThe post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared ",
+      "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "000f039cfc5b29fb",
+      "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+      "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue",
+      "desc": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program.\nThe post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews.",
+      "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
     {
       "id": "0008d8a7f59b8b19",
       "title": "Dec. 16, 1857: The birth of Edward E. Barnard",
@@ -9252,61 +9308,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "0014e1802ffcc723",
-      "title": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
-      "link": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
-      "desc": "The haze that conceals many exoplanet surfaces could also offer important clues — and may even contribute — to their habitability, a new study reports.",
-      "pubDate": "Sat, 05 Dec 2026 11:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000868ef40c69a36",
-      "title": "The Sky Today on Saturday, December 5: The Moon shares Virgo with Venus",
-      "link": "https://www.astronomy.com/observing/the-sky-today-saturday-december-5-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 4: Elliptical galaxy NGC 7426 Venus remains a bright morning star, rising some 3.5 hours before dawn in eastern Virgo, about 7.7° east of the Maiden’s luminary, Spica. The Moon passes 7° south of Venus at 6 A.M. ES",
-      "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0010f700b035d791",
-      "title": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
-      "link": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored",
-      "desc": "A new report from the National Academies of Sciences, Engineering, and Medicine calls on NASA’s Goddard Space Flight Center to focus on restoring trust after the past two years of […]",
-      "pubDate": "Sat, 05 Dec 2026 03:05:15 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
         ]
       }
     }
