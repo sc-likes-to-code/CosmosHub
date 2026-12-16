@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-16T03:31:10.757Z",
-  "lastRunId": "run-1797391868863-wzsfwk",
+  "lastUpdated": "2026-12-16T07:26:08.705Z",
+  "lastRunId": "run-1797405966297-y5yx8j",
   "stats": {
-    "totalStories": 2808,
-    "lastRunAdded": 1
+    "totalStories": 2812,
+    "lastRunAdded": 4
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"90df8006531bdc92db0db65889e2966f\"",
-    "https://www.universetoday.com/feed": "W/\"6b21fa7a-719a\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"90df8006531bdc92db0db65889e2966f\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"5708f88dcd5a884d49c46f8dfb8bf0e9\"",
+    "https://www.universetoday.com/feed": "W/\"6b22334b-719a\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"5708f88dcd5a884d49c46f8dfb8bf0e9\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
     "https://spacenews.com/feed/": "W/\"bef25b0ae755b3da77e3d907166f3002\"",
     "https://www.astronomy.com/feed/": "W/\"14535fb80d2830f6db3e3e01055fa661\"",
-    "https://spacepolicyonline.com/feed/": "\"369b112931851ec1954cc83b01a365ac\""
+    "https://spacepolicyonline.com/feed/": "\"776ff466b14ebb0cc092dfd8cf7a2368\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -33711,6 +33711,54 @@
       "archivedDate": "2026-12-16",
       "collection": "morning",
       "archivedAt": "2026-12-16T03:31:10.757Z"
+    },
+    "001e2d0d7d552b32": {
+      "id": "001e2d0d7d552b32",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
+      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 16 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "evening",
+      "archivedAt": "2026-12-16T07:26:08.705Z"
+    },
+    "001ee240c4d8f413": {
+      "id": "001ee240c4d8f413",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Space Industry & Policy",
+      "pubDate": "Wed, 16 Dec 2026 05:01:00 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "evening",
+      "archivedAt": "2026-12-16T07:26:08.705Z"
+    },
+    "0010a7f9e321354e": {
+      "id": "0010a7f9e321354e",
+      "canonicalUrl": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight",
+      "title": "ESA Makes “Historic Decision” For Future Spaceflight",
+      "source": "SpacePolicyOnline",
+      "sourceKey": "spacepolicyonline",
+      "category": "Space Industry & Policy",
+      "pubDate": "Wed, 16 Dec 2026 00:57:43 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "evening",
+      "archivedAt": "2026-12-16T07:26:08.705Z"
+    },
+    "0007418d239ce5b3": {
+      "id": "0007418d239ce5b3",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 15 Dec 2026 19:19:24 EST",
+      "archivedDate": "2026-12-16",
+      "collection": "evening",
+      "archivedAt": "2026-12-16T07:26:08.705Z"
     }
   }
 }
