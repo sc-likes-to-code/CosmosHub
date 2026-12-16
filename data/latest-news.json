@@ -1,8 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T23:41:43.195Z",
+  "generatedAt": "2026-12-16T03:31:18.705Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000b887079de67e3",
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
+      "desc": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.   The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who dem",
+      "pubDate": "Wed, 16 Dec 2026 00:30:35 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "00092be3fd9e44d4",
       "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
@@ -9288,24 +9307,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "000131ef0791f148",
-      "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
-      "link": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
-      "desc": "A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.",
-      "pubDate": "Fri, 04 Dec 2026 15:23:43 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     }

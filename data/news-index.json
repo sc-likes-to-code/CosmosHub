@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-15T23:41:32.467Z",
-  "lastRunId": "run-1797378089525-17yyyt",
+  "lastUpdated": "2026-12-16T03:31:10.757Z",
+  "lastRunId": "run-1797391868863-wzsfwk",
   "stats": {
-    "totalStories": 2807,
-    "lastRunAdded": 17
+    "totalStories": 2808,
+    "lastRunAdded": 1
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"ea37ce87a599fa2b18826714c5852337\"",
-    "https://www.universetoday.com/feed": "W/\"6b21c261-719a\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"ea37ce87a599fa2b18826714c5852337\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"90df8006531bdc92db0db65889e2966f\"",
+    "https://www.universetoday.com/feed": "W/\"6b21fa7a-719a\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"90df8006531bdc92db0db65889e2966f\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
-    "https://spacenews.com/feed/": "W/\"b415612b36597d595c65162ee3560867\"",
+    "https://spacenews.com/feed/": "W/\"bef25b0ae755b3da77e3d907166f3002\"",
     "https://www.astronomy.com/feed/": "W/\"14535fb80d2830f6db3e3e01055fa661\"",
     "https://spacepolicyonline.com/feed/": "\"369b112931851ec1954cc83b01a365ac\""
   },
@@ -33699,6 +33699,18 @@
       "archivedDate": "2026-12-16",
       "collection": "morning",
       "archivedAt": "2026-12-15T23:41:32.467Z"
+    },
+    "000b887079de67e3": {
+      "id": "000b887079de67e3",
+      "canonicalUrl": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Wed, 16 Dec 2026 00:30:35 +0000",
+      "archivedDate": "2026-12-16",
+      "collection": "morning",
+      "archivedAt": "2026-12-16T03:31:10.757Z"
     }
   }
 }
