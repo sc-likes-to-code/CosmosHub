@@ -1,8 +1,136 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T07:26:16.662Z",
+  "generatedAt": "2026-12-16T14:46:10.796Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0008d8a7f59b8b19",
+      "title": "Dec. 16, 1857: The birth of Edward E. Barnard",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-16-1857-the-birth-of-edward-e-barnard",
+      "desc": "On Dec. 16, 1857, Edward Emerson Barnard was born in Nashville, Tennessee. His beginnings were humble. Raised in poverty, a condition exacerbated by the Civil War and the occupation of Nashville, Barnard survived cholera and received almost no education. Instead, it was the job he began at age 9, as",
+      "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Wed, 16 Dec 2026 13:30:54 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001009e553e5d4f2",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones",
+      "desc": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex sys",
+      "pubDate": "Wed, 16 Dec 2026 13:16:11 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00168199691e0dac",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
+      "desc": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+      "pubDate": "Wed, 16 Dec 2026 13:06:22 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00161ce70fabe195",
+      "title": "Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission'",
+      "link": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
+      "desc": "New studies of asteroid samples brought to Earth by NASA's OSIRIS-REx mission uncover crucial, life-friendly phosphorus compounds that formed naturally in space.",
+      "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000c4847132fe9a2",
+      "title": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
+      "link": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
+      "desc": "You may have heard there is a new space telescope on the block, the Nancy Grace Roman Space Telescope, and astronomers think it could be the key to solving the James Webb Space Telescope's Little Red Dots..",
+      "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000f07bcab2da0f9",
+      "title": "The Sky Today on Wednesday, December 16: Gas giant moons on display",
+      "link": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-16-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 15: Vesta slides through Cetus Saturn remains a prominent point of light in the evening sky. Pull out your telescope to watch the small moon Dione transit the planet this evening, traveling across its northern hemi",
+      "pubDate": "Wed, 16 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "001e2d0d7d552b32",
       "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
@@ -37,6 +165,24 @@
         "tags": [
           "NASA",
           "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00159cc15a425d51",
+      "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+      "desc": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could reveal some of the deepest secrets of our galaxy.",
+      "pubDate": "Wed, 16 Dec 2026 07:03:20 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
           "Science"
         ]
       }
@@ -1084,24 +1230,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Mon, 14 Dec 2026 12:30:11 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     },
@@ -9179,135 +9307,6 @@
           "Policy",
           "Law",
           "Industry"
-        ]
-      }
-    },
-    {
-      "id": "0006616185db54f0",
-      "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
-      "link": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
-      "desc": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more about the planet's climatic past. Understanding these ice deposits may also help iden",
-      "pubDate": "Sat, 05 Dec 2026 06:00:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001277dc25b59173",
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
-      "desc": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the desce",
-      "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0007ed492a3fdb2d",
-      "title": "NASA astronaut gears up to run a marathon on the space station",
-      "link": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html",
-      "desc": "NASA astronaut Anil Menon may be speeding around Earth, but he'll have to grind it out like any other runner when he competes in the St. Jude Memphis Marathon this weekend from the International Space Station.",
-      "pubDate": "Sat, 05 Dec 2026 05:27:21 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0016326b125e2d3a",
-      "title": "Astronomers catch a comet masquerading as an asteroid",
-      "link": "https://www.astronomy.com/science/astronomers-catch-a-comet-masquerading-as-an-asteroid",
-      "desc": "For nearly 30 years, the near-Earth object 1998 SH2 appeared to be an ordinary asteroid: a 1,250-foot-wide (380 meters) chunk of rock orbiting the Sun. Then astronomers aimed radar at it in August 2025 as it passed close to Earth — and found nothing where predictions said the object should be. A few",
-      "pubDate": "Fri, 04 Dec 2026 22:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001ca67077c14177",
-      "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
-      "link": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
-      "desc": "'The idea of doing a retrofuturistic, Art Deco, film noir combination and the visual possibilities of it was a big draw for me.'",
-      "pubDate": "Fri, 04 Dec 2026 22:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00196584c818a6cc",
-      "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
-      "link": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video",
-      "desc": "'It's frosty magic. We’ve got the glow grapes up here in the Great Hall and the pond is almost frozen'",
-      "pubDate": "Fri, 04 Dec 2026 21:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001b90b56e5d6d32",
-      "title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
-      "link": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
-      "desc": "The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one.",
-      "pubDate": "Fri, 04 Dec 2026 20:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     }
