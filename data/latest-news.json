@@ -1,8 +1,357 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T15:31:29.497Z",
+  "generatedAt": "2026-12-16T22:43:48.221Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001b989940a69115",
+      "title": "ToupTek’s ATLAS SH20 brings strain wave drive precision to heavy imaging rigs",
+      "link": "https://www.astronomy.com/uncategorized/toupteks-atlas-sh20-brings-strain-wave-drive-precision-to-heavy-imaging-rigs",
+      "desc": "A conventional equatorial mount handles a heavy telescope with counterweights. Load a long refractor or a big reflector onto a worm-gear mount, and you’ll need several pounds of steel on the counterweight shaft to balance it. Every bit of that weight has to be hauled out, set up and packed away agai",
+      "pubDate": "Wed, 16 Dec 2026 22:32:37 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000b82b92bdb8548",
+      "title": "A Dead White Dwarf and a Failed Brown Dwarf Make an Unlikely Pair",
+      "link": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair",
+      "desc": "An amateur astronomer spotted a brightly flaring star in 2019 and alerted astronomers at Warwick University in the UK. They used the Hubble to observe it and determined it was a cataclysmic variable, a binary star with a white dwarf primary and a lower-mass brown dwarf donor star. More detailed work",
+      "pubDate": "Wed, 16 Dec 2026 21:31:23 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0004fc8cd190a8ed",
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
+      "desc": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power t",
+      "pubDate": "Wed, 16 Dec 2026 21:08:26 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001a9cd7ec2e2c8a",
+      "title": "'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold?",
+      "link": "https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold",
+      "desc": "The 'how we stole the Death Star plans' movie may just be the boldest movie in the franchise's history.",
+      "pubDate": "Wed, 16 Dec 2026 21:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000e69eb8e1e6cbf",
+      "title": "On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026",
+      "desc": "On Dec. 16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth. Here's why it mattered.",
+      "pubDate": "Wed, 16 Dec 2026 20:59:15 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00125a64bf16ccf5",
+      "title": "Could Hungry Martian Microbes Be Breathing in the Red Planet's Thin Air?",
+      "link": "https://www.universetoday.com/articles/could-hungry-martian-microbes-be-breathing-in-the-red-planets-thin-air",
+      "desc": "Follow the water. That has been the mantra of NASA’s search for life on Mars for decades. Rovers have driven through dried-up lakebeds and river deltas, looking for signs of life. So far, they have effectively found none. But, according to a new hypothesis in a paper available in preprint on arXiv f",
+      "pubDate": "Wed, 16 Dec 2026 20:58:44 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0015bdd002f467c9",
+      "title": "Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
+      "link": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests",
+      "desc": "Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say.",
+      "pubDate": "Wed, 16 Dec 2026 20:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00049e5b748563ca",
+      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit",
+      "desc": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […]\nThe post MVPCU: The Game-Changing Centra",
+      "pubDate": "Wed, 16 Dec 2026 19:02:39 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "001fedfbcd7bafeb",
+      "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
+      "link": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
+      "desc": "Starlight from TRAPPIST-1 can mimic gold-standard signs of alien life on its planets and trick astronomers into detecting biology where none exists, a new study finds.",
+      "pubDate": "Wed, 16 Dec 2026 19:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000b96fa8f1da055",
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
+      "desc": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the pote",
+      "pubDate": "Wed, 16 Dec 2026 18:53:01 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0017bd931bf3a7b3",
+      "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
+      "link": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
+      "desc": "The startup Lore Space plans to establish a pipeline of scientific space exploration, beginning in 2028 with the launch of the Mars-1 orbiter.",
+      "pubDate": "Wed, 16 Dec 2026 18:25:37 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000760713a14f6e4",
+      "title": "'War in space is not inevitable' despite weapons in orbit, head of US Space Command says",
+      "link": "https://www.space.com/space-exploration/satellites/war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-command-says",
+      "desc": "The final frontier is becoming increasingly contested, as the U.S., China and Russia ramp up their off-Earth capabilities. But a space war is not inevitable, said the head of U.S. Space Command.",
+      "pubDate": "Wed, 16 Dec 2026 18:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000b80cc2be2548a",
+      "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
+      "link": "https://www.jpl.nasa.gov/news/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing",
+      "desc": "This series of tests represents SkyFall’s first opportunity to evaluate its rotor design in the full set of intended Mars flight conditions.",
+      "pubDate": "Wed, 16 Dec 2026 10:00:00 -0800",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA JPL",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "JPL",
+          "Missions"
+        ]
+      }
+    },
+    {
+      "id": "0005958df47f5dc1",
+      "title": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life",
+      "link": "https://www.space.com/astronomy/exoplanets/astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life",
+      "desc": "A carbon-based compound called benzonitrile has been discovered in a pre-stellar core, which is a collapsing clump of gas that will one day condense into a star.",
+      "pubDate": "Wed, 16 Dec 2026 17:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0014ad83a4336a86",
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance",
+      "desc": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-",
+      "pubDate": "Wed, 16 Dec 2026 16:45:01 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0002ee8b60b3cf0c",
+      "title": "The Importance of Finding Carbon in a Prestellar Core",
+      "link": "https://www.universetoday.com/articles/the-importance-of-finding-carbon-in-a-prestellar-core",
+      "desc": "For the first time, scientists have identified the large carbon-ring benzonitrile molecule in the contracting dense core where a new stellar system will be born. It's a proxy for benzene, which is important in the chain of carbon chemistry that eventually leads to carbon on planets like Earth.",
+      "pubDate": "Wed, 16 Dec 2026 16:37:19 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0016e6b2990a34b7",
+      "title": "Astronomy Magazine’s 2026 Astrophotography Contest",
+      "link": "https://www.astronomy.com/observing/astronomy-magazines-2026-astrophotography-contest",
+      "desc": "BroadbandNarrowbandSolar SystemSolar ImagingNightscapesSmartscopesProcessingNewcomerGrand Prize From the December 2026 issue Astronomy Magazine’s 2026 Astrophotography Contest From more than 1,400 entries, our judges chose winners in eight categories — and a grand-prize image of a supernova remnant ",
+      "pubDate": "Wed, 16 Dec 2026 16:31:38 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0015a66cb16b2c99",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
+      "desc": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Reso",
+      "pubDate": "Wed, 16 Dec 2026 16:00:54 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0019fd8ff7cc62e3",
+      "title": "Science Release: Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
+      "link": "https://noirlab.edu/public/news/noirlab2632",
+      "desc": "Using the Gemini South telescope in Chile, an international team of astronomers has discovered the most chemically pristine galaxy ever. Named UMP-DLA-1, this galaxy has a chemical composition consisting almost entirely of hydrogen and helium created in the Big Bang. This makes it the first galaxy o",
+      "pubDate": "Wed, 16 Dec 2026 09:00:00 -0700",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NOIRLab News",
+        "key": "noirlab",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Observatories",
+          "Astronomy",
+          "Research"
+        ]
+      }
+    },
     {
       "id": "000c77f602064cf2",
       "title": "Astronaut captures rare red sprite from ISS | Space photo of the day for Dec. 16, 2026",
@@ -152,6 +501,25 @@
       }
     },
     {
+      "id": "000b1c61cadf724c",
+      "title": "Global experts publish roadmap to strengthen resilience against space weather",
+      "link": "https://phys.org/news/2026-12-global-experts-publish-roadmap-resilience.html",
+      "desc": "More than 300 experts from six continents have contributed to a new international roadmap that sets key priorities for strengthening society's resilience to space weather and details its impacts on critical technologies. Published through the Committee on Space Research (COSPAR), the updated Space W",
+      "pubDate": "Wed, 16 Dec 2026 17:10:06 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "000c4847132fe9a2",
       "title": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
       "link": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
@@ -184,6 +552,101 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "00046cda33cf210b",
+      "title": "An unexpected radio signal from one of our nearest planet-hosting stars",
+      "link": "https://phys.org/news/2026-12-unexpected-radio-nearest-planet-hosting.html",
+      "desc": "Astronomers have detected an unexpected radio signal from a nearby planet-hosting star, GJ 725A, just 11.5 light-years from Earth. The international team, led by the Dutch radio astronomy research institute ASTRON, observed the star at 45 megahertz using the LOFAR telescope. The researchers say this",
+      "pubDate": "Wed, 16 Dec 2026 12:20:04 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "0003723e277ecdbf",
+      "title": "Clearest evidence yet of Milky Way's last 'galactic firework'",
+      "link": "https://phys.org/news/2026-12-clearest-evidence-milky-galactic-firework.html",
+      "desc": "Around 11 billion years ago, the Milky Way experienced one of the most dramatic events in its history: a collision with another galaxy known as Gaia-Sausage-Enceladus. Now, a new study published in Monthly Notices of the Royal Astronomical Society has uncovered evidence that this ancient impact trig",
+      "pubDate": "Wed, 16 Dec 2026 12:00:06 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001f3c61ad1e9dc6",
+      "title": "Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint",
+      "link": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
+      "desc": "Light reflected from shimmering seas of exoplanets could signal habitability. Scientists tested the technique by turning the robotic gaze of NASA's OSIRIS-APEX spacecraft to Earth. The results were published in Nature.",
+      "pubDate": "Wed, 16 Dec 2026 11:00:28 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000825a92a3c9804",
+      "title": "Surprise find of pristine galaxy promises insights into first star formation",
+      "link": "https://phys.org/news/2026-12-pristine-galaxy-insights-star-formation.html",
+      "desc": "A team led by Sarah Bosman (Max Planck Institute for Astronomy and Heidelberg University) and Frederick Davies (Max Planck Institute for Astronomy) has discovered the most pristine galaxy in the early universe that has yet been observed. The findings are published in Nature.",
+      "pubDate": "Wed, 16 Dec 2026 11:00:15 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001c0b35df88612b",
+      "title": "Of 10 Dyson sphere candidates, two still show unexplained infrared signals",
+      "link": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+      "desc": "In 1960, Freeman Dyson introduced the captivating concept of a structure that entirely encircles a star, harvesting much of the radiation it emits as usable energy. Now dubbed a \"Dyson sphere,\" such a megastructure could only be built by an advanced alien civilization—and could be detectable from th",
+      "pubDate": "Wed, 16 Dec 2026 10:40:08 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -7422,25 +7885,6 @@
       }
     },
     {
-      "id": "001c4d4fb43474b9",
-      "title": "NASA’s Roman Space Telescope First Images Revealed",
-      "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed",
-      "desc": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed",
-      "pubDate": "Mon, 07 Dec 2026 23:12:16 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "000d83aa4184027f",
       "title": "Falcon 9 kicks off OneWeb’s fleet renewal",
       "link": "https://www.astronomy.com/whats-launching-this-week/falcon-9-kicks-off-onewebs-fleet-renewal",
@@ -8865,449 +9309,6 @@
           "Astronomy",
           "Research",
           "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000f5357c150db6a",
-      "title": "The single-cloud star formation law: a natural consequence of the filamentary structure of molecular clouds",
-      "link": "https://arxiv.org/abs/2612.06450",
-      "desc": "arXiv:2612.06450v1 Announce Type: new \nAbstract: The origin of the observed correlations between star formation rate column density, $\\Sigma_{SFR}$, and gas column density, $\\Sigma_{gas}$ (Kennicutt-Schmidt relations), from galactic disks to molecular cloud cores, remains debated. Their form depends",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0016b1713c90c2cf",
-      "title": "Three-dimensional Architecture of a Candidate Solar System Analog",
-      "link": "https://arxiv.org/abs/2612.07086",
-      "desc": "arXiv:2612.07086v1 Announce Type: new \nAbstract: HD 50554 is a Sun-like star hosting two close-in transiting small planets, a cold gas giant, and a resolved debris disk, making it a rare candidate Solar System analog. We revisit its age and three-dimensional architecture using updated stellar parame",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0006d1519d716929",
-      "title": "VESTRAL: resolved ISM, sub-parsec, star-by-star cosmological simulations of high-redshift galaxy formation",
-      "link": "https://arxiv.org/abs/2612.06398",
-      "desc": "arXiv:2612.06398v1 Announce Type: new \nAbstract: We introduce VESTRAL, a new series of high-resolution cosmological hydrodynamical simulations of high-redshift galaxy formation. This simulation suite includes ~35 galaxies across ~11 zooms, evolved down to z=5.5 with stellar masses from 10^5 Msun to ",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001422bcdaf50694",
-      "title": "What could we learn from the anisotropies of the cosmic neutrino background? A look into the far, far future",
-      "link": "https://arxiv.org/abs/2612.06633",
-      "desc": "arXiv:2612.06633v1 Announce Type: new \nAbstract: The cosmic neutrino background (C$\\nu$B) should carry anisotropies analogous to those of the CMB. Measuring them would require directional detection, which no known technique provides beyond the dipole, and up to $10^{16}$ captured neutrinos: neither ",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001b905005f7692a",
-      "title": "XRISM/Resolve spectroscopy of the black hole X-ray binary GS 1354-645 during its 2026 outburst: Possible Fe K Absorption Features",
-      "link": "https://arxiv.org/abs/2612.06933",
-      "desc": "arXiv:2612.06933v1 Announce Type: new \nAbstract: We report on the observation of the black hole X-ray binary GS 1354-645 with XRISM during its 2026 outburst. During the observation, the source was in the hard-intermediate state, exhibiting a power-law-dominated spectrum with relativistic disk-reflec",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001c30a5de566fe3",
-      "title": "ZENITH: Spectroscopic confirmation of a UV-luminous galaxy at $z \\approx 13.47$ in the COSMOS field",
-      "link": "https://arxiv.org/abs/2612.06395",
-      "desc": "arXiv:2612.06395v1 Announce Type: new \nAbstract: We present JWST/NIRSpec PRISM spectroscopy of ZENITH-z13, a luminous galaxy in the COSMOS-Web field observed as part of the ZENITH survey. While ZENITH-z13 was selected as only a tentative $z\\approx 14$ candidate, a sharp continuum break at 1.75 $\\mu$",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001b9f2c263ed109",
-      "title": "Sound waves may give solar wind its first burst of heat",
-      "link": "https://phys.org/news/2026-12-solar.html",
-      "desc": "For more than 50 years, astronomers have wrestled with an enigma. Plasma streaming away from the sun's surface should get cooler as it moves through the corona, the outermost layer of the sun's atmosphere.",
-      "pubDate": "Mon, 07 Dec 2026 10:20:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001de5f0136b0d0e",
-      "title": "Does hellish Venus have lightning? Scientists zap a 50-year-old theory",
-      "link": "https://phys.org/news/2026-12-hellish-venus-lightning-scientists-zap.html",
-      "desc": "Lightning is the flashiest of all Earth's natural wonders. But if it exists on Venus, it's staying coy.",
-      "pubDate": "Mon, 07 Dec 2026 09:40:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0015514c23363de8",
-      "title": "The Rise of Astrosociology: The Societal Benefits of Analog Missions",
-      "link": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions",
-      "desc": "In its latest newsletter, the Astrosociology Research Institute (ARI) shares stories that show how analog astronaut missions could have broader societal benefits. The missions not only prepare potential astronauts for space exploration but could also lead to a brighter future here on Earth.",
-      "pubDate": "Sun, 06 Dec 2026 23:52:44 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00147b066903607a",
-      "title": "NASA to unveil first images from new wide-eyed space telescope",
-      "link": "https://phys.org/news/2026-12-nasa-unveil-images-wide-eyed.html",
-      "desc": "NASA is set to open a new, extra-wide window into the universe Monday when it releases the first images from the Nancy Grace Roman Space Telescope.",
-      "pubDate": "Mon, 07 Dec 2026 04:28:55 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0019208385cc9ca8",
-      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
-      "desc": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of researchers discovered that Neptune’s deep atmosphere appears significantly richer ",
-      "pubDate": "Mon, 07 Dec 2026 04:28:44 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00085f9b42e95504",
-      "title": "Webb finds signs that hot Jupiters swallowed asteroid-like debris as they formed",
-      "link": "https://phys.org/news/2026-12-webb-hot-jupiters-swallowed-asteroid.html",
-      "desc": "\"Hot Jupiters\"—massive exoplanets that orbit their stars at really short distances—pose something of a challenge for models of planet formation. Planets form within a protoplanetary disk of gas and dust that surrounds the young star. Dust within the disk clumps, forming larger and larger structures ",
-      "pubDate": "Mon, 07 Dec 2026 03:00:02 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0004cdfc7eeb1fc9",
-      "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
-      "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
-      "desc": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
-      "pubDate": "Sun, 06 Dec 2026 15:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001b24d74aed5dd7",
-      "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
-      "desc": "On Dec. 6, 1998, astronauts on the space shuttle Endeavour officially began the construction of the International Space Station. Here's why it mattered.",
-      "pubDate": "Sun, 06 Dec 2026 14:07:22 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0002e18d5c10c728",
-      "title": "Dec. 6, 1957: Vanguard TV3 explodes",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-6-1957-vanguard-tv3-explodes",
-      "desc": "On Dec. 6, 1957, the Naval Research Laboratory attempted to launch Vanguard Test Vehicle 3, an answer to Sputnik and part of the American effort to put a satellite in orbit during the International Geophysical Year (July 1957-December 1958). Vanguard TV3 was diminutive, weighing only 3 pounds (1.36 ",
-      "pubDate": "Sun, 06 Dec 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000e1254d2b634e3",
-      "title": "Do black holes destroy information?",
-      "link": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
-      "desc": "The universe needs to conserve information to satisfy quantum physics, and the loss of that information down black holes is a paradox that has puzzled theoretical physicists for decades.",
-      "pubDate": "Sun, 06 Dec 2026 11:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001f7826fe388b6c",
-      "title": "Gaia observes the movements of galaxies—millions of light-years away",
-      "link": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
-      "desc": "Two billion stars. Hidden black holes and thousands of new exoplanets. Now the European Space Agency (ESA) is releasing the most detailed map of the Milky Way to date. The measurements even make it possible to study the movements of stars in galaxies millions of light-years away. Behind this mapping",
-      "pubDate": "Sun, 06 Dec 2026 16:20:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0015713c1d80c07f",
-      "title": "Astronomers are running out of time to study a bizarre giant planet",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
-      "desc": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve, but scientists only have until around 2033 to observe its transits.",
-      "pubDate": "Sun, 06 Dec 2026 16:13:51 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001abe61c9c3ff75",
-      "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
-      "link": "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars",
-      "desc": "An international team of scientists has developed a method that can find pulsars in publicly available NASA data about a million times faster than before. This opens the door to discovering many more of these rapidly spinning objects, including pulsars in binary systems.",
-      "pubDate": "Sat, 05 Dec 2026 21:54:24 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001a0b5e6872c63a",
-      "title": "The same physics that holds matter together could be driving the universe apart",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
-      "desc": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the sam",
-      "pubDate": "Sun, 06 Dec 2026 02:34:35 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000d8e3eac640ef4",
-      "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
-      "link": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
-      "desc": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet they've been found orbiting really old stars. New research can explain many of them, and the Milky Way's g",
-      "pubDate": "Sat, 05 Dec 2026 16:33:29 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0012fa3d4fed44fd",
-      "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
-      "desc": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
-      "pubDate": "Sat, 05 Dec 2026 15:50:33 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000d651e2af8cab9",
-      "title": "Where do fast radio bursts come from?",
-      "link": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
-      "desc": "Fast radio bursts are rapid blasts of radio waves that come from somewhere deep in the universe and are so powerful that they almost defy belief – and explanation.",
-      "pubDate": "Sat, 05 Dec 2026 15:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00187503f9a472bf",
-      "title": "Dec. 5, 1993: Service on the Hubble begins",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-5-1993-service-on-the-hubble-begins",
-      "desc": "After the Hubble Space Telescope was launched in 1990, the discovery that the primary mirror suffered from spherical aberration (i.e., it had been ground to the wrong specs) was a scientific – not to mention PR – disaster. An error as big as a $1.5-billion telescope that returned blurry, fuzzy image",
-      "pubDate": "Sat, 05 Dec 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     }
