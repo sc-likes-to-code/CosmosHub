@@ -1,8 +1,100 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T03:31:23.892Z",
+  "generatedAt": "2026-12-17T10:22:06.227Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0011c070717b88a0",
+      "title": "Swaddled in dust",
+      "link": "https://www.astronomy.com/picture-of-the-day/photo/swaddled-in-dust",
+      "desc": "Maxime Senes, taken from Pic du Midi Observatory, France The Embryo Nebula (NGC 1333), some 1,000 light-years away in Perseus, is the most active star-forming region in the Perseus molecular cloud. The blue glow of an embedded star is scattered by fine dust, while small red knots mark regions where ",
+      "pubDate": "Thu, 17 Dec 2026 09:07:24 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00059c4bd2eff694",
+      "title": "The Sky Today on Thursday, December 17: The Charioteer’s brightest cluster",
+      "link": "https://www.astronomy.com/observing/the-sky-today-thursday-december-17-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 16: Gas giant moons on display In the east this evening, the large constellation Auriga is anchored by its bright luminary Capella, shining at magnitude 0.1 high above the horizon around 9 P.M. local time. Open clu",
+      "pubDate": "Thu, 17 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000bfefc2e6405c9",
+      "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
+      "desc": "SpaceX launched the classified USSF-491 mission for the U.S. Space Force early this morning (Dec. 17), sending mystery payloads to orbit from California's central coast.",
+      "pubDate": "Thu, 17 Dec 2026 06:38:48 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001e80ffe3ecf4a7",
+      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees",
+      "desc": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
+      "pubDate": "Thu, 17 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000205c3f309c7ba",
+      "title": "Terra’s Parting Shot",
+      "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
+      "desc": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "pubDate": "Thu, 17 Dec 2026 05:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "001ebb0e1591e620",
       "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
@@ -740,25 +832,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "001e2d0d7d552b32",
-      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
-      "desc": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
-      "pubDate": "Wed, 16 Dec 2026 05:05:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -2921,24 +2994,6 @@
           "Astronomy",
           "Research",
           "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001dea8f32f00bdb",
-      "title": "SpaceX launches classified Space Force mission from California (video, photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
-      "desc": "SpaceX launched the classified USSF-321 mission for the U.S. Space Force on Sunday (Dec. 13), perhaps lofting a set of satellites that will track missiles and other airborne threats.",
-      "pubDate": "Mon, 14 Dec 2026 04:25:23 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     },
@@ -6772,24 +6827,6 @@
       }
     },
     {
-      "id": "001b750c48e28987",
-      "title": "The Sky Today on Wednesday, December 9: Catch Pazmino’s Cluster",
-      "link": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-9-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 8: Io and Europa cross Jupiter Sitting right at the border of Camelopardalis and Cassiopeia in the north, open cluster Stock 23 (also known as Pazmino’s Cluster) is perfectly placed in a dark sky for observers toni",
-      "pubDate": "Wed, 09 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "0017f49595b56047",
       "title": "How matter moves around a neutron star's powerful magnetic field",
       "link": "https://phys.org/news/2026-12-neutron-star-powerful-magnetic-field.html",
@@ -9258,44 +9295,6 @@
       "title": "Probing Neutrino Physics and Gravity with Large-Scale Structure and Beyond",
       "link": "https://arxiv.org/abs/2612.07022",
       "desc": "arXiv:2612.07022v1 Announce Type: new \nAbstract: The large-scale structure of the Universe provides a powerful laboratory for testing fundamental physics. This thesis investigates two phenomena that govern cosmic structure formation: the suppression of growth by massive and interacting neutrinos, an",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0010aa1b6583b4f6",
-      "title": "Probing the optical astrometric stability of ICRF3 active galactic nuclei with Gaia DR4 epoch astrometry",
-      "link": "https://arxiv.org/abs/2612.07042",
-      "desc": "arXiv:2612.07042v1 Announce Type: new \nAbstract: Active galactic nuclei (AGNs) link the optical and radio celestial reference frames, but changes in their unresolved optical emission can shift the measured photocentre. Catalog positions alone cannot show whether this happens during the Gaia mission.",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001d5ad9541d10c3",
-      "title": "Runaway and High Velocity Stars from Black Hole-Binary Star Scattering",
-      "link": "https://arxiv.org/abs/2612.07045",
-      "desc": "arXiv:2612.07045v1 Announce Type: new \nAbstract: Hypervelocity stars and runaway stars exceeding the escape velocity threshold have been identified in large astrometric and spectroscopic surveys, and are usually attributed to the Hills mechanism and supernovae. The Milky Way's $\\sim 2\\times 10^8$ st",
       "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
