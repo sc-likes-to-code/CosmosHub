@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-16T22:43:40.534Z",
-  "lastRunId": "run-1797461018105-gaqg1r",
+  "lastUpdated": "2026-12-17T03:31:16.367Z",
+  "lastRunId": "run-1797478274424-npah6h",
   "stats": {
-    "totalStories": 2849,
-    "lastRunAdded": 25
+    "totalStories": 2854,
+    "lastRunAdded": 5
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"045d30512c67e69bba6a0b23f9305332\"",
-    "https://www.universetoday.com/feed": "W/\"6b231399-73cf\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"968336d93fa21c22701172c7273f6cfb\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"10b26b3b1a4520d8e1f3db65621d0026\"",
+    "https://www.universetoday.com/feed": "W/\"6b234be6-737d\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"10b26b3b1a4520d8e1f3db65621d0026\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
-    "https://spacenews.com/feed/": "W/\"68b6651a35a4e74845ab40b3577b5a41\"",
+    "https://spacenews.com/feed/": "W/\"94cbd745a59da58d37dde90ad2a8752d\"",
     "https://www.astronomy.com/feed/": "W/\"2ad44cdf374ae92ec582ab15746310b4\"",
     "https://spacepolicyonline.com/feed/": "\"776ff466b14ebb0cc092dfd8cf7a2368\""
   },
@@ -34203,6 +34203,66 @@
       "archivedDate": "2026-12-16",
       "collection": "evening",
       "archivedAt": "2026-12-16T22:43:40.534Z"
+    },
+    "001ebb0e1591e620": {
+      "id": "001ebb0e1591e620",
+      "canonicalUrl": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 16 Dec 2026 23:03:19 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "morning",
+      "archivedAt": "2026-12-17T03:31:16.367Z"
+    },
+    "0000a2959145b73b": {
+      "id": "0000a2959145b73b",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series",
+      "title": "'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 16 Dec 2026 23:00:00 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "morning",
+      "archivedAt": "2026-12-17T03:31:16.367Z"
+    },
+    "00048ff3302dd2a4": {
+      "id": "00048ff3302dd2a4",
+      "canonicalUrl": "https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-v-meti-as-its-own-field-of-study",
+      "title": "A Brief-ish History of METI. Part V: METI as its Own Field of Study",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 16 Dec 2026 19:17:00 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "morning",
+      "archivedAt": "2026-12-17T03:31:16.367Z"
+    },
+    "0010f9e7f60bf5f5": {
+      "id": "0010f9e7f60bf5f5",
+      "canonicalUrl": "https://phys.org/news/2026-12-star-december-supermoon.html",
+      "title": "Before you wish on a star, check out December's supermoon",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 16 Dec 2026 19:40:06 EST",
+      "archivedDate": "2026-12-17",
+      "collection": "morning",
+      "archivedAt": "2026-12-17T03:31:16.367Z"
+    },
+    "0015b2f0afd4ede6": {
+      "id": "0015b2f0afd4ede6",
+      "canonicalUrl": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html",
+      "title": "Semiconductor technology heads into space aboard new European weather satellite",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Space Industry & Policy",
+      "pubDate": "Wed, 16 Dec 2026 18:10:02 EST",
+      "archivedDate": "2026-12-17",
+      "collection": "morning",
+      "archivedAt": "2026-12-17T03:31:16.367Z"
     }
   }
 }

@@ -1,8 +1,45 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T22:43:48.221Z",
+  "generatedAt": "2026-12-17T03:31:23.892Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001ebb0e1591e620",
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
+      "desc": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investig",
+      "pubDate": "Wed, 16 Dec 2026 23:03:19 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0000a2959145b73b",
+      "title": "'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series",
+      "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series",
+      "desc": "\"His impact extends well beyond the vibrant worlds he’s helped build, to the countless writers, producers and directors he has championed and mentored along the way\"",
+      "pubDate": "Wed, 16 Dec 2026 23:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "001b989940a69115",
       "title": "ToupTek’s ATLAS SH20 brings strain wave drive precision to heavy imaging rigs",
@@ -127,6 +164,24 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "00048ff3302dd2a4",
+      "title": "A Brief-ish History of METI. Part V: METI as its Own Field of Study",
+      "link": "https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-v-meti-as-its-own-field-of-study",
+      "desc": "In recent decades, Messaging Extraterrestrial Intelligence (METI) has emerged as a distinct field of study, separate from its sister field, the Search for Extraterrestrial Intelligence (SETI). Numerous experiments were conducted during that time, which reflected the increasingly open and accessible ",
+      "pubDate": "Wed, 16 Dec 2026 19:17:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
         ]
       }
     },
@@ -409,6 +464,25 @@
       }
     },
     {
+      "id": "0010f9e7f60bf5f5",
+      "title": "Before you wish on a star, check out December's supermoon",
+      "link": "https://phys.org/news/2026-12-star-december-supermoon.html",
+      "desc": "There's an extra reason to look up at the night sky this month. December's full moon will also be a supermoon, appearing slightly larger and brighter than an average full moon because it occurs close to the moon's nearest point to Earth.",
+      "pubDate": "Wed, 16 Dec 2026 19:40:06 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "0008d8a7f59b8b19",
       "title": "Dec. 16, 1857: The birth of Edward E. Barnard",
       "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-16-1857-the-birth-of-edward-e-barnard",
@@ -497,6 +571,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "0015b2f0afd4ede6",
+      "title": "Semiconductor technology heads into space aboard new European weather satellite",
+      "link": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html",
+      "desc": "The European weather satellite Metop-SGB1 is set to launch in the coming days, carrying advanced semiconductor components developed and manufactured at Chalmers University of Technology. The technology will help collect vital data about Earth's atmosphere, contributing to more accurate weather forec",
+      "pubDate": "Wed, 16 Dec 2026 18:10:02 EST",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9203,101 +9296,6 @@
       "title": "Runaway and High Velocity Stars from Black Hole-Binary Star Scattering",
       "link": "https://arxiv.org/abs/2612.07045",
       "desc": "arXiv:2612.07045v1 Announce Type: new \nAbstract: Hypervelocity stars and runaway stars exceeding the escape velocity threshold have been identified in large astrometric and spectroscopic surveys, and are usually attributed to the Hills mechanism and supernovae. The Milky Way's $\\sim 2\\times 10^8$ st",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0015977d541a10b4",
-      "title": "Spin-spin effects on continuous gravitational waves from a triaxial neutron star in a compact binary",
-      "link": "https://arxiv.org/abs/2612.06776",
-      "desc": "arXiv:2612.06776v1 Announce Type: new \nAbstract: We investigate how spin-spin interactions modulate continuous gravitational waves emitted by a precessing, triaxial neutron star in a compact binary. We extend the previous spin-orbit-modulated waveform model to include spin-spin coupling and spin-dow",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0003ab6dde7f690f",
-      "title": "Starburst in Pieces at High Redshift: A Sub-kpc View of Stars, Dust, Ionized, and Molecular Gas in GN20",
-      "link": "https://arxiv.org/abs/2612.06410",
-      "desc": "arXiv:2612.06410v1 Announce Type: new \nAbstract: The dusty, infrared-luminous phase hosts the most intense star formation in galaxies and is a key stage in the growth of massive galaxies, but before JWST the stellar emission of dusty star-forming galaxies (DSFGs) could not be resolved together with ",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000d98b8d6192f4d",
-      "title": "The JCMT BISTRO Survey: Magnetic Fields across Multiple Scales in the Massive Protostellar System G192.16-03.82",
-      "link": "https://arxiv.org/abs/2612.07071",
-      "desc": "arXiv:2612.07071v1 Announce Type: new \nAbstract: We present JCMT POL-2 polarization observations at 450 and 850$\\mu$m toward G192.16$-$03.82, a massive star-forming region hosting a B-type young stellar object with a $\\sim7$pc bipolar outflow and a $\\sim70$AU accretion disk. We investigate magnetic-",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0019780913ec491d",
-      "title": "The Magpie project: simulating the faintest satellite galaxies around the Milky Way with hydrodynamical and semi-analytical methods",
-      "link": "https://arxiv.org/abs/2612.06626",
-      "desc": "arXiv:2612.06626v1 Announce Type: new \nAbstract: We introduce the MilkyWay-Alike Galaxies' Population Inventory and Environment (MAGPIE) project, a suite of high-resolution hydrodynamical zoom-in simulations of Milky Way analogues. We investigate the properties and dynamics of their satellite galaxi",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0002780a6611eebe",
-      "title": "The Multimessenger Treasure TROVE: A Community Tool for Quantitative, Real-time Vetting of Candidate Counterparts",
-      "link": "https://arxiv.org/abs/2612.06408",
-      "desc": "arXiv:2612.06408v1 Announce Type: new \nAbstract: A combination of low event rates, incomplete searches of localization volumes, and sparse follow-up of viable candidates has contributed to a $\\sim$decade-long drought in joint gravitational wave (GW)-electromagnetic (EM) counterpart detection. To emp",
       "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
