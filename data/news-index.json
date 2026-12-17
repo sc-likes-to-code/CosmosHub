@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-17T10:21:56.104Z",
-  "lastRunId": "run-1797502913173-h4aaww",
+  "lastUpdated": "2026-12-17T15:31:18.080Z",
+  "lastRunId": "run-1797521475149-tyx1hi",
   "stats": {
-    "totalStories": 2859,
-    "lastRunAdded": 5
+    "totalStories": 2868,
+    "lastRunAdded": 9
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"25f7b5cef370488317aaca0b93c2c9dc\"",
-    "https://www.universetoday.com/feed": "W/\"6b23ae2c-737d\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"25f7b5cef370488317aaca0b93c2c9dc\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"358736b662d19ae37e8c45c22c391090\"",
+    "https://www.universetoday.com/feed": "W/\"6b23f4d5-737d\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"358736b662d19ae37e8c45c22c391090\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
-    "https://spacenews.com/feed/": "W/\"143379b55852b9e896f8f1b3e17a9c03\"",
-    "https://www.astronomy.com/feed/": "W/\"8960571571251c68ea6b1631fbd9ac6c\"",
+    "https://spacenews.com/feed/": "W/\"9e28e17e855459f01532ca77d984b962\"",
+    "https://www.astronomy.com/feed/": "W/\"fb2d0ab4327eed0aceab6bb043585d90\"",
     "https://spacepolicyonline.com/feed/": "\"776ff466b14ebb0cc092dfd8cf7a2368\""
   },
   "articles": {
@@ -34323,6 +34323,114 @@
       "archivedDate": "2026-12-17",
       "collection": "morning",
       "archivedAt": "2026-12-17T10:21:56.104Z"
+    },
+    "00156ed69f8b4a49": {
+      "id": "00156ed69f8b4a49",
+      "canonicalUrl": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
+      "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T15:31:18.080Z"
+    },
+    "000e75860417c9ef": {
+      "id": "000e75860417c9ef",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-17-2017-arecibo-images-a-near-earth-asteroid",
+      "title": "Dec. 17, 2017: Arecibo images a Near-Earth asteroid",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T15:31:18.080Z"
+    },
+    "0003efb33ebb2b43": {
+      "id": "0003efb33ebb2b43",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
+      "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T15:31:18.080Z"
+    },
+    "000ad6709292fc0a": {
+      "id": "000ad6709292fc0a",
+      "canonicalUrl": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
+      "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 11:09:01 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T15:31:18.080Z"
+    },
+    "0011eaa7eaf5fc48": {
+      "id": "0011eaa7eaf5fc48",
+      "canonicalUrl": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
+      "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T15:31:18.080Z"
+    },
+    "001543110594c02b": {
+      "id": "001543110594c02b",
+      "canonicalUrl": "https://phys.org/news/2026-12-stellar-impossible-galaxy.html",
+      "title": "New stellar model makes sense of an 'impossible' galaxy",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 08:40:04 EST",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T15:31:18.080Z"
+    },
+    "00078e7bbe1e9041": {
+      "id": "00078e7bbe1e9041",
+      "canonicalUrl": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html",
+      "title": "Heaviest known 'sleeping' black hole may be a relic of the young Milky Way",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 07:40:04 EST",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T15:31:18.080Z"
+    },
+    "001f742d2a290a08": {
+      "id": "001f742d2a290a08",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 03:16:48 EST",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T15:31:18.080Z"
+    },
+    "00038bcc39edab9b": {
+      "id": "00038bcc39edab9b",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+      "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 16 Dec 2026 21:57:16 EST",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T15:31:18.080Z"
     }
   }
 }

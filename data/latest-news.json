@@ -1,8 +1,116 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T10:22:06.227Z",
+  "generatedAt": "2026-12-17T15:31:28.514Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00156ed69f8b4a49",
+      "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
+      "link": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
+      "desc": "Satellites hunting for secret wildfires in the Amazon have found unexpected burning across the rainforest.",
+      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000e75860417c9ef",
+      "title": "Dec. 17, 2017: Arecibo images a Near-Earth asteroid",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-17-2017-arecibo-images-a-near-earth-asteroid",
+      "desc": "Following months of hindered radar observations caused by Hurricane Maria’s power outages, the Arecibo Observatory Planetary Radar came back online just in time to observe asteroid 3200 Phaethon as it neared Earth, from Dec. 15-19, 2017. At its closest, the asteroid was 6.4 million miles (10.3 milli",
+      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Thu, 17 Dec 2026 13:04:28 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0003efb33ebb2b43",
+      "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
+      "desc": "The wheels are in motion for the next mission of Boeing's Starliner astronaut taxi, which could launch as soon as January.",
+      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000ad6709292fc0a",
+      "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
+      "link": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
+      "desc": "Ideal as a gift this festive season or even if you want to wow your party guests on New Years Eve, the Rosetta 3D Galaxy Star Projector is great for immersive space light shows and transporting you to another world.",
+      "pubDate": "Thu, 17 Dec 2026 11:09:01 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0011eaa7eaf5fc48",
+      "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
+      "link": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
+      "desc": "Astronomers have discovered the first-ever pairing of a dead star, a white dwarf, and a failed star, a brown dwarf that never ignited at all.",
+      "pubDate": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "0011c070717b88a0",
       "title": "Swaddled in dust",
@@ -41,7 +149,7 @@
     },
     {
       "id": "000bfefc2e6405c9",
-      "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
+      "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
       "desc": "SpaceX launched the classified USSF-491 mission for the U.S. Space Force early this morning (Dec. 17), sending mystery payloads to orbit from California's central coast.",
       "pubDate": "Thu, 17 Dec 2026 06:38:48 +0000",
@@ -96,6 +204,44 @@
       }
     },
     {
+      "id": "001543110594c02b",
+      "title": "New stellar model makes sense of an 'impossible' galaxy",
+      "link": "https://phys.org/news/2026-12-stellar-impossible-galaxy.html",
+      "desc": "Astronomers have uncovered a promising solution to a confounding mystery surrounding observations taken by the James Webb Space Telescope (JWST), which appeared to show the hallmarks of a highly evolved galaxy remarkably early on in the universe's history.",
+      "pubDate": "Thu, 17 Dec 2026 08:40:04 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "00078e7bbe1e9041",
+      "title": "Heaviest known 'sleeping' black hole may be a relic of the young Milky Way",
+      "link": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html",
+      "desc": "Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems. They are primarily spotted because of their X-ray emission. But there are also inactive, nonaccreting or \"dormant\" black holes. These black holes are expected to outnumbe",
+      "pubDate": "Thu, 17 Dec 2026 07:40:04 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "001ebb0e1591e620",
       "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
       "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
@@ -146,6 +292,24 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001f742d2a290a08",
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "desc": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+      "pubDate": "Thu, 17 Dec 2026 03:16:48 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
           "Science"
         ]
       }
@@ -462,6 +626,24 @@
       }
     },
     {
+      "id": "00038bcc39edab9b",
+      "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+      "desc": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a hid",
+      "pubDate": "Wed, 16 Dec 2026 21:57:16 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "0015a66cb16b2c99",
       "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
       "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
@@ -580,24 +762,6 @@
       "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-16-1857-the-birth-of-edward-e-barnard",
       "desc": "On Dec. 16, 1857, Edward Emerson Barnard was born in Nashville, Tennessee. His beginnings were humble. Raised in poverty, a condition exacerbated by the Civil War and the occupation of Nashville, Barnard survived cholera and received almost no education. Instead, it was the job he began at age 9, as",
       "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Wed, 16 Dec 2026 13:30:54 +0000",
       "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Astronomy Magazine",
@@ -3297,24 +3461,6 @@
       "desc": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are fa",
       "pubDate": "Sun, 13 Dec 2026 08:13:20 EST",
       "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0005cdddd0fcdb8c",
-      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
-      "desc": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and",
-      "pubDate": "Sun, 13 Dec 2026 07:28:40 EST",
-      "category": "Astronomy & Astrophysics",
       "source": {
         "name": "ScienceDaily Space",
         "key": "sciencedaily",
@@ -9143,158 +9289,6 @@
       "title": "Mass determination and formation of the PSR J0435+3233 triple system",
       "link": "https://arxiv.org/abs/2612.07174",
       "desc": "arXiv:2612.07174v1 Announce Type: new \nAbstract: Millisecond pulsars (MSPs) in triple systems are particularly rare. The PSR J0435+3233 triple system contains an MSP and a helium white dwarf (WD) in a ~8.0d inner orbit, together with a tertiary in an eccentric ~73.5yr outer orbit. However, the param",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0004887f36caf471",
-      "title": "Mechanical feedback from pair-instability supernovae reshapes early star formation",
-      "link": "https://arxiv.org/abs/2612.06936",
-      "desc": "arXiv:2612.06936v1 Announce Type: new \nAbstract: Pair-instability supernovae (PISNe) from Population~III (Pop~III) stars of 140--260 solar masses produce the largest metal yields and release the most energy among all Pop~III supernovae, and are therefore widely expected to most efficiently seed Popu",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001b57c66bc1b65d",
-      "title": "Modeling the Nonequilibrium Kinetics and Spectra of Supernovae: The Rosenbrock Method with Solution Positivity Control",
-      "link": "https://arxiv.org/abs/2612.06599",
-      "desc": "arXiv:2612.06599v1 Announce Type: new \nAbstract: Computing the spectra of supernovae at the photospheric phase requires detailed modeling of nonequilibrium atomic level populations in a rapidly expanding envelope. We consider the fundamental problem of interpreting the observed spectra through the s",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00198a819aa3c8ea",
-      "title": "New optical list of magnetically sensitive atomic lines based on spot and photosphere spectra of the Sun",
-      "link": "https://arxiv.org/abs/2612.07006",
-      "desc": "arXiv:2612.07006v1 Announce Type: new \nAbstract: Stellar noise driven by magnetic activity is a major challenge in detecting Earth-like exoplanets using the radial velocity technique and for precise determination of stellar abundances. The impact of magnetic activity on spectral line profiles, as we",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0015612c82ad536a",
-      "title": "On the statistics of fast, non-millisecond pulsars",
-      "link": "https://arxiv.org/abs/2612.07137",
-      "desc": "arXiv:2612.07137v1 Announce Type: new \nAbstract: The possibility of using radio pulsars with periods ranging from 0.03 to 0.5 seconds to determine key aspects of their evolution is discussed. This range is chosen because it excludes millisecond pulsars, whose evolution differs from that of ordinary ",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001bbbe87ce39282",
-      "title": "On the ultraviolet catastrophe of the acoustic resonant drag instability",
-      "link": "https://arxiv.org/abs/2612.06415",
-      "desc": "arXiv:2612.06415v1 Announce Type: new \nAbstract: The acoustic resonant drag instability of dust drifting through gas, as in outflows driven by radiation pressure, has an ultraviolet catastrophe: for a single grain size, its growth rate increases without limit with wavenumber. For waves along the dri",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000fd4eacc594075",
-      "title": "Orbital Alignment Between Hot Jupiters and Their Cold Friends",
-      "link": "https://arxiv.org/abs/2612.06423",
-      "desc": "arXiv:2612.06423v1 Announce Type: new \nAbstract: The angles between the orbital planes of hot Jupiters and their outer companions may provide clues to the origins of these short-period giant planets. We combine Gaia Data Release 4 epoch astrometry with archival and new radial velocities for 17 syste",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001baf10df7d9287",
-      "title": "Probing Hadron Acceleration in the Corona of Cygnus X-3 with Neutrinos",
-      "link": "https://arxiv.org/abs/2612.06825",
-      "desc": "arXiv:2612.06825v1 Announce Type: new \nAbstract: LHAASO has established Cygnus X-3 as a variable PeV gamma-ray source, but both the cosmic-ray acceleration site and gamma-ray production site remain uncertain. Motivated by similar accretion processes in microquasars and active galactic nuclei, we inv",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00199b6904c8068f",
-      "title": "Probing Neutrino Physics and Gravity with Large-Scale Structure and Beyond",
-      "link": "https://arxiv.org/abs/2612.07022",
-      "desc": "arXiv:2612.07022v1 Announce Type: new \nAbstract: The large-scale structure of the Universe provides a powerful laboratory for testing fundamental physics. This thesis investigates two phenomena that govern cosmic structure formation: the suppression of growth by massive and interacting neutrinos, an",
       "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
