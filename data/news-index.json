@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-17T15:31:18.080Z",
-  "lastRunId": "run-1797521475149-tyx1hi",
+  "lastUpdated": "2026-12-17T19:53:17.629Z",
+  "lastRunId": "run-1797537194650-cpskwe",
   "stats": {
-    "totalStories": 2868,
-    "lastRunAdded": 9
+    "totalStories": 2879,
+    "lastRunAdded": 11
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"358736b662d19ae37e8c45c22c391090\"",
-    "https://www.universetoday.com/feed": "W/\"6b23f4d5-737d\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"358736b662d19ae37e8c45c22c391090\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"aaa87b5a7fabbf6552fbab907661d509\"",
+    "https://www.universetoday.com/feed": "W/\"6b243b41-742e\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"1216eae8b6ac191dbbf644a3d9e9bf0c\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
-    "https://spacenews.com/feed/": "W/\"9e28e17e855459f01532ca77d984b962\"",
+    "https://spacenews.com/feed/": "W/\"0609e010c014653438443ecb56bbf3a1\"",
     "https://www.astronomy.com/feed/": "W/\"fb2d0ab4327eed0aceab6bb043585d90\"",
-    "https://spacepolicyonline.com/feed/": "\"776ff466b14ebb0cc092dfd8cf7a2368\""
+    "https://spacepolicyonline.com/feed/": "\"6ed4819984a0ef42d80d663818b32d2e\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -34431,6 +34431,138 @@
       "archivedDate": "2026-12-17",
       "collection": "evening",
       "archivedAt": "2026-12-17T15:31:18.080Z"
+    },
+    "00013d79cbdad59d": {
+      "id": "00013d79cbdad59d",
+      "canonicalUrl": "https://www.universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years",
+      "title": "These SMBH Are Really Close Together and Could Merge in 2 Billion Years",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 18:43:50 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T19:53:17.629Z"
+    },
+    "001bd46ed8c99f28": {
+      "id": "001bd46ed8c99f28",
+      "canonicalUrl": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer",
+      "title": "Using space to fix the weather forecast with Rei Goffer",
+      "source": "SpaceNews",
+      "sourceKey": "spacenews",
+      "category": "Space Industry & Policy",
+      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T19:53:17.629Z"
+    },
+    "000ad51b184a167a": {
+      "id": "000ad51b184a167a",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Space Industry & Policy",
+      "pubDate": "Thu, 17 Dec 2026 17:29:07 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T19:53:17.629Z"
+    },
+    "000f6ed2c1697f77": {
+      "id": "000f6ed2c1697f77",
+      "canonicalUrl": "https://www.nasa.gov/image-article/northern-coalsack-nebula",
+      "title": "Northern Coalsack Nebula",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 17:13:58 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T19:53:17.629Z"
+    },
+    "001e106d5e6cce2c": {
+      "id": "001e106d5e6cce2c",
+      "canonicalUrl": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Space Industry & Policy",
+      "pubDate": "Thu, 17 Dec 2026 16:52:46 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T19:53:17.629Z"
+    },
+    "0010123d56f8a292": {
+      "id": "0010123d56f8a292",
+      "canonicalUrl": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem",
+      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+      "source": "SpaceNews",
+      "sourceKey": "spacenews",
+      "category": "Space Industry & Policy",
+      "pubDate": "Thu, 17 Dec 2026 16:00:00 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T19:53:17.629Z"
+    },
+    "000dea5c52149c5e": {
+      "id": "000dea5c52149c5e",
+      "canonicalUrl": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission",
+      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+      "source": "SpaceNews",
+      "sourceKey": "spacenews",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 17 Dec 2026 15:52:56 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T19:53:17.629Z"
+    },
+    "001afad964be0d12": {
+      "id": "001afad964be0d12",
+      "canonicalUrl": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
+      "title": "The Hubble Probes a Dark Nebula and Finds frEGGs",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 15:50:43 +0000",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T19:53:17.629Z"
+    },
+    "0012a14819b6f53d": {
+      "id": "0012a14819b6f53d",
+      "canonicalUrl": "https://phys.org/news/2026-12-hera-worldlet-motion.html",
+      "title": "Hera closes in on worldlet in motion",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Thu, 17 Dec 2026 13:20:07 EST",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T19:53:17.629Z"
+    },
+    "001217072a204396": {
+      "id": "001217072a204396",
+      "canonicalUrl": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
+      "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Thu, 17 Dec 2026 12:20:06 EST",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T19:53:17.629Z"
+    },
+    "00016bcadc0e2f6f": {
+      "id": "00016bcadc0e2f6f",
+      "canonicalUrl": "https://phys.org/news/2026-12-nasa-hubble-star.html",
+      "title": "NASA's Hubble catches an exploding star",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 16 Dec 2026 16:00:07 EST",
+      "archivedDate": "2026-12-17",
+      "collection": "evening",
+      "archivedAt": "2026-12-17T19:53:17.629Z"
     }
   }
 }

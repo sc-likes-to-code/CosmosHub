@@ -1,8 +1,157 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T15:31:28.514Z",
+  "generatedAt": "2026-12-17T19:53:28.154Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00013d79cbdad59d",
+      "title": "These SMBH Are Really Close Together and Could Merge in 2 Billion Years",
+      "link": "https://www.universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years",
+      "desc": "After years of observations, astronomers working with NASA's Chandra X-ray Observatory have confirmed something that was only hinted at. They've found a pair of SMBH of about 10 million solar masses each that are only about 570 light years apart. They were observed when the Universe was only about 2",
+      "pubDate": "Thu, 17 Dec 2026 18:43:50 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001bd46ed8c99f28",
+      "title": "Using space to fix the weather forecast with Rei Goffer",
+      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer",
+      "desc": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […]\nThe post Using space to fix the weather forecast with Rei Goffer appeared ",
+      "pubDate": "Thu, 17 Dec 2026 18:31:12 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "000ad51b184a167a",
+      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+      "desc": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit this evening (Dec. 17), and you can watch the action live.",
+      "pubDate": "Thu, 17 Dec 2026 17:29:07 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000f6ed2c1697f77",
+      "title": "Northern Coalsack Nebula",
+      "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula",
+      "desc": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dus",
+      "pubDate": "Thu, 17 Dec 2026 17:13:58 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001e106d5e6cce2c",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
+      "desc": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presenc",
+      "pubDate": "Thu, 17 Dec 2026 16:52:46 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0010123d56f8a292",
+      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+      "link": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem",
+      "desc": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […]\nThe post Spirit Electronics Aligns with ForwardEdge ASIC to Strength",
+      "pubDate": "Thu, 17 Dec 2026 16:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "000dea5c52149c5e",
+      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+      "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission",
+      "desc": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […]\nThe post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission appeared first on SpaceNews.",
+      "pubDate": "Thu, 17 Dec 2026 15:52:56 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "001afad964be0d12",
+      "title": "The Hubble Probes a Dark Nebula and Finds frEGGs",
+      "link": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
+      "desc": "We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated. They're called dark nebulae because their thick gas and dust block light. The Hubble examined one part of the dark Northern Coalsack Nebula and found a pair of free-floating Evaporating Gas",
+      "pubDate": "Thu, 17 Dec 2026 15:50:43 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "00156ed69f8b4a49",
       "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
@@ -144,6 +293,44 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "0012a14819b6f53d",
+      "title": "Hera closes in on worldlet in motion",
+      "link": "https://phys.org/news/2026-12-hera-worldlet-motion.html",
+      "desc": "The smaller Dimorphos, 151 m (495 feet) in diameter, orbits about a kilometer (0.6 miles) away from the main body, Didymos, which is 730 m (2,400 feet) in diameter. ESA's Hera spacecraft was about 17 km (11 miles) away when it took this monochrome Asteroid Framing Camera image on Dec. 13, providing ",
+      "pubDate": "Thu, 17 Dec 2026 13:20:07 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001217072a204396",
+      "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals",
+      "link": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
+      "desc": "The LIGO–Virgo–KAGRA Collaboration has released results from its most recent observing run, bringing the network's total number of gravitational-wave detections to 490. The results, which are reported in a catalog used by scientists, include 100 new events—primarily collisions between pairs of black",
+      "pubDate": "Thu, 17 Dec 2026 12:20:06 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9099,196 +9286,6 @@
       "title": "Euclid Data Release (DR1). The flattening of dark matter haloes from galaxy-galaxy weak lensing",
       "link": "https://arxiv.org/abs/2612.06413",
       "desc": "arXiv:2612.06413v1 Announce Type: new \nAbstract: We present new constraints on the flattening of galaxy-scale dark matter haloes from galaxy-galaxy lensing. Using uncalibrated weak lensing data from the Euclid Data Release 1 (DR1), we measure the isotropic excess surface mass density $\\Delta\\Sigma$ ",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001d7940549aa6da",
-      "title": "Extended shocks and jet$-$gas interaction in a $z\\approx3.5$ radio AGN revealed by JWST/NIRSpec IFU",
-      "link": "https://arxiv.org/abs/2612.06448",
-      "desc": "arXiv:2612.06448v1 Announce Type: new \nAbstract: Feedback from active galactic nuclei (AGN) is understood to play a key role in galaxy evolution. High-redshift radio galaxies (HzRGs) are ideal laboratories for studying AGN feedback, as they host both luminous quasars and powerful radio jets. We inve",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000d2451281f59cf",
-      "title": "Faraday Complexity and Depolarisation in 100 Complex Radio Sources from SPICE-RACS DR2",
-      "link": "https://arxiv.org/abs/2612.06799",
-      "desc": "arXiv:2612.06799v1 Announce Type: new \nAbstract: We present a uniform broadband polarimetric analysis of 100 Faraday-complex radio sources selected from the second data release of the Spectra and Polarisation In Cutouts of Extragalactic Sources survey (SPICE-RACS DR2), observed with the Australian S",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0016dd0dbb33a9b6",
-      "title": "Gaia DR4 Orbital and Mass Constraints on 14 Binaries Proposed to Host Black Holes",
-      "link": "https://arxiv.org/abs/2612.06390",
-      "desc": "arXiv:2612.06390v1 Announce Type: new \nAbstract: Dynamical mass measurements are essential for determining the nature of binary companions. We revisit the orbits and companion masses of 14 binaries reported as confirmed or candidate black hole (BH) hosts, including systems subsequently interpreted a",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00149ffc7e55bfd0",
-      "title": "High-resolution VLA imaging reveals compact jets and large-scale diffuse radio emission in optically selected \"radio-quiet\" quasars",
-      "link": "https://arxiv.org/abs/2612.06611",
-      "desc": "arXiv:2612.06611v1 Announce Type: new \nAbstract: The radio emission in quasars with low-to-intermediate radio luminosities, commonly classified as radio-quiet, despite its modest power, often reveals complex morphologies that suggest interactions between the active galactic nucleus (AGN) and the hos",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00150d176743d08b",
-      "title": "How Supernova Modeling Choices Project onto Cosmological Parameters",
-      "link": "https://arxiv.org/abs/2612.06929",
-      "desc": "arXiv:2612.06929v1 Announce Type: new \nAbstract: Modern type Ia supernova analysis corrects distance moduli for selection effects using a simulation-derived bias correction. We quantify how strongly this correction projects onto the matter density $\\Omega_m$ in the Pantheon+ and DES-Dovekie catalogs",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000f8e24f33e338e",
-      "title": "Imprint of Light Massive Relic (LiMR) distribution functions on nonlinear Structure Formation",
-      "link": "https://arxiv.org/abs/2612.07088",
-      "desc": "arXiv:2612.07088v1 Announce Type: new \nAbstract: Light massive relics (LiMRs) encompass a broad class of cosmological species whose relic abundance and momentum distributions can leave imprints on the growth of cosmic structure. We investigate whether nonlinear gravitational evolution can distinguis",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0002fde38f76c177",
-      "title": "Ionization Signature of Circumstellar Material around the Class I Protostar Elias 29 Probed by XRISM/Resolve Fe K$\\alpha$ Spectroscopy",
-      "link": "https://arxiv.org/abs/2612.07190",
-      "desc": "arXiv:2612.07190v1 Announce Type: new \nAbstract: X-ray activity of protostars and T tauri stars is suggested to induce chemical reactions in the protoplanetary disk and envelope, and thus affects planet formation. While simulation-based studies have advanced in this field, direct observational const",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001c16e67642726d",
-      "title": "Joint FAST and VLA observations of J1351+0039: An isolated RELHIC candidate",
-      "link": "https://arxiv.org/abs/2612.06403",
-      "desc": "arXiv:2612.06403v1 Announce Type: new \nAbstract: We present VLA D-configuration (VLA-D) $21\\text{ cm}$ observations of J1351+0039, a nearby ($d = 3.6\\text{ Mpc}$), isolated, optically dark HI cloud discovered with FAST. VLA-D confirms the FAST detection and reveals a compact, marginally resolved, di",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00004a4728eb8450",
-      "title": "Looking Curvy: Tracing Curved Protostellar Outflows",
-      "link": "https://arxiv.org/abs/2612.06847",
-      "desc": "arXiv:2612.06847v1 Announce Type: new \nAbstract: The origin of the observed offset between the dense core mass function (DCMF) and the stellar initial mass function (IMF), with the IMF systematically about one third of the DCMF across mass scales, remains a key problem in star formation. One possibl",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001ecb50389444a4",
-      "title": "Mass determination and formation of the PSR J0435+3233 triple system",
-      "link": "https://arxiv.org/abs/2612.07174",
-      "desc": "arXiv:2612.07174v1 Announce Type: new \nAbstract: Millisecond pulsars (MSPs) in triple systems are particularly rare. The PSR J0435+3233 triple system contains an MSP and a helium white dwarf (WD) in a ~8.0d inner orbit, together with a tertiary in an eccentric ~73.5yr outer orbit. However, the param",
       "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
