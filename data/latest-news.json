@@ -1,8 +1,288 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T15:31:29.896Z",
+  "generatedAt": "2026-12-18T19:56:51.679Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00006c698e73075b",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first",
+      "desc": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an init",
+      "pubDate": "Fri, 18 Dec 2026 19:22:10 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00090214afeb5529",
+      "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
+      "link": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
+      "desc": "The James Webb Space Telescope has observed a \"pristine\" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.",
+      "pubDate": "Fri, 18 Dec 2026 19:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000be6239f3dc628",
+      "title": "The Star of Bethlehem may not have been a star at all  — or any other cosmic object",
+      "link": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
+      "desc": "The Christmas Star in the story of the nativity may not have been a star at all. A new study suggests its movements weren't consistent with those of a natural celestial object.",
+      "pubDate": "Fri, 18 Dec 2026 19:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0011aaba42d4afa5",
+      "title": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
+      "link": "https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan",
+      "desc": "Saturn's largest moon Titan is the only moon in the solar system known to have an atmosphere, and ALMA has found some chemistry essential to life going on there.",
+      "pubDate": "Fri, 18 Dec 2026 18:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0011cf5cef6fab51",
+      "title": "Galaxy Groups Seem to Hasten the End of Star Formation",
+      "link": "https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation",
+      "desc": "Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups. This suggests that early interactions between galaxies caused the quenching. Interactions could've triggered an early burst of star formation that used up a quenched galaxy's gas. New research shows a strong",
+      "pubDate": "Fri, 18 Dec 2026 17:28:26 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00113cf1058ae368",
+      "title": "Space Station Festivities",
+      "link": "https://www.nasa.gov/image-article/space-station-festivities",
+      "desc": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+      "pubDate": "Fri, 18 Dec 2026 17:10:13 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001cc5dc0fae7ef8",
+      "title": "Want to see more of the night sky? Try this counterintuitive stargazing trick",
+      "link": "https://www.space.com/stargazing/want-to-see-more-of-the-night-sky-try-this-counterintuitive-stargazing-trick",
+      "desc": "Sometimes the best way to see something in the night sky is to look away. Discover how averted vision can reveal celestial wonders hiding in plain sight.",
+      "pubDate": "Fri, 18 Dec 2026 17:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0016486a0bb99532",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
+      "desc": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrat",
+      "pubDate": "Fri, 18 Dec 2026 16:56:28 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000462ccb11cfe89",
+      "title": "EIC: Earth Science Technology Office",
+      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office",
+      "desc": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other ins",
+      "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0018346d77a254de",
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts",
+      "desc": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moon",
+      "pubDate": "Fri, 18 Dec 2026 15:42:24 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001ba55e297a931d",
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2",
+      "desc": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liqu",
+      "pubDate": "Fri, 18 Dec 2026 15:27:54 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00077f9e6a6ec116",
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2",
+      "desc": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement",
+      "pubDate": "Fri, 18 Dec 2026 15:26:35 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0008ca78e5217616",
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie",
+      "desc": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unpr",
+      "pubDate": "Fri, 18 Dec 2026 15:23:15 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00065eea13bf7fbb",
+      "title": "LEAP: Legged Exploration Across the Plume",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2",
+      "desc": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candi",
+      "pubDate": "Fri, 18 Dec 2026 15:22:51 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001eb0dd95f073e2",
+      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash",
+      "desc": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advanc",
+      "pubDate": "Fri, 18 Dec 2026 15:22:33 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "00145f745cf7b78a",
       "title": "Our favorite last-minute Christmas gifts for space fans 2026",
@@ -113,6 +393,25 @@
       }
     },
     {
+      "id": "001cd08fc06f231e",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "desc": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA Ja",
+      "pubDate": "Fri, 18 Dec 2026 14:00:00 +0100",
+      "category": "Research & Science",
+      "source": {
+        "name": "ESA",
+        "key": "esa",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "ESA",
+          "Europe",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "0017cd1e4c78d00f",
       "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
       "link": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet",
@@ -167,6 +466,44 @@
       }
     },
     {
+      "id": "000ce2b154b6332b",
+      "title": "Rocks found by Japan's lunar lander help to reveal the moon's mantle-crust evolution",
+      "link": "https://phys.org/news/2026-12-japan-lunar-lander-reveal-moon.html",
+      "desc": "While many moon rocks have been collected and studied, most researchers agree that none of them originated from the moon's mantle. But data from mantle rocks could help researchers piece together the moon's mantle-crust evolution. Now, two new studies based on findings from Japan's Smart Lander for ",
+      "pubDate": "Fri, 18 Dec 2026 13:30:01 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000e4e79076cc14b",
+      "title": "Move over, 'Dune 3': Space worms splash down to support future moon missions",
+      "link": "https://phys.org/news/2026-12-dune-space-worms-splash-future.html",
+      "desc": "As millions make their holiday journeys on packed trains and busy highways, a crew of microscopic worms has been flying home for Christmas after seven months aboard the International Space Station.",
+      "pubDate": "Fri, 18 Dec 2026 13:20:03 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "0005c49da464d622",
       "title": "Perseverance Update: The Martian Graffiti Artist",
       "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
@@ -186,6 +523,25 @@
       }
     },
     {
+      "id": "00053818bcea4f8c",
+      "title": "Peripheral expansion coexists with central rotation in Carina molecular cloud",
+      "link": "https://phys.org/news/2026-12-peripheral-expansion-coexists-central-rotation.html",
+      "desc": "The Carina molecular cloud exhibits distinct motion patterns in different regions, with large-scale expansion in its peripheral regions and ordered rotation in its central region, according to a new study. The findings provide new observational evidence of how feedback from massive stars shapes mole",
+      "pubDate": "Fri, 18 Dec 2026 11:40:06 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "00135b6b5a63a5a9",
       "title": "The Sky This Week from December 18 to 25: The winter solstice",
       "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026",
@@ -200,6 +556,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "0011587fc18eb313",
+      "title": "Ancient galaxy offers clues to how the universe's first stars formed",
+      "link": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html",
+      "desc": "An international team of astronomers, including researchers from the University of Cambridge, may have provided the first look at some of the earliest stars in the universe—\"pristine\" stars without elements heavier than hydrogen and helium. The researchers using the James Webb Space Telescope found ",
+      "pubDate": "Fri, 18 Dec 2026 11:20:04 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -8915,379 +9290,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "00016fa3e5ce3d76",
-      "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'",
-      "link": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
-      "desc": "NASA revealed the first science images from its powerful Nancy Grace Roman Space Telescope today (Dec. 7), and they did not disappoint.",
-      "pubDate": "Mon, 07 Dec 2026 21:17:11 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001086f07d06f658",
-      "title": "NASA releases first images from Nancy Grace Roman Space Telescope",
-      "link": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "desc": "Carina Nebula Large Magellanic Cloud Beta Carinae Fornax A Abell 3128 Milky Way’s center Orion Nebula Science · Roman Space Telescope NASA releases first images from Nancy Grace Roman Space Telescope In seven stunning images, from a 10-billion-pixel portrait of the Milky Way’s center to a coronagrap",
-      "pubDate": "Mon, 07 Dec 2026 21:12:11 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001f3f0066836367",
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
-      "desc": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "pubDate": "Mon, 07 Dec 2026 20:36:30 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0006c9548b36e311",
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
-      "desc": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-      "pubDate": "Mon, 07 Dec 2026 20:36:13 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0008cdc3efc6b43a",
-      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-      "link": "https://www.jpl.nasa.gov/news/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae",
-      "desc": "Roman’s Coronagraph Instrument has demonstrated its ability to suppress a star’s blinding light, which will enable the mission to directly image planets around distant stars.",
-      "pubDate": "Mon, 07 Dec 2026 12:35:00 -0800",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA JPL",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "JPL",
-          "Missions"
-        ]
-      }
-    },
-    {
-      "id": "001a9df986cf1f26",
-      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux",
-      "desc": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-      "pubDate": "Mon, 07 Dec 2026 20:32:40 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000348e51e32f1d5",
-      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae",
-      "desc": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-      "pubDate": "Mon, 07 Dec 2026 20:31:28 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001de854cc2e94fc",
-      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud",
-      "desc": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
-      "pubDate": "Mon, 07 Dec 2026 20:31:11 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000afc59a8f0b9cf",
-      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
-      "desc": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
-      "pubDate": "Mon, 07 Dec 2026 20:30:27 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001a02590236bed1",
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "link": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "desc": "Roman launched Aug. 30, beginning a journey to explore the mysteries of dark energy, dark matter, and other worlds at massive scale and speed.",
-      "pubDate": "Mon, 07 Dec 2026 12:30:00 -0800",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA JPL",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "JPL",
-          "Missions"
-        ]
-      }
-    },
-    {
-      "id": "0000824f76b9c271",
-      "title": "Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts",
-      "link": "https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts",
-      "desc": "Hot Jupiter's are puzzling exoplanets, and astronomers are approaching that puzzle from different angles. Researchers looked at 7 Hot Jupiters in orbits aligned with their stars' rotations and in misaligned orbit. They also examined their metallicity, looking for a correlation between orbital tilt a",
-      "pubDate": "Mon, 07 Dec 2026 20:13:28 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0013574445e65cca",
-      "title": "1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video)",
-      "link": "https://www.space.com/entertainment/space-movies-shows/1st-trailer-for-the-simpsons-vs-the-future-drops-spoofing-avengers-doomsday-with-homer-as-captain-america-and-bart-as-thor-video",
-      "desc": "Homer's Captain America teams up with Bart's Thor for an electrifying parody",
-      "pubDate": "Mon, 07 Dec 2026 19:55:48 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0004af36e72f3449",
-      "title": "Black hole signal is real but not from the 'point of no return,' study suggests",
-      "link": "https://phys.org/news/2026-12-black-hole-real.html",
-      "desc": "Astronomers from the University of Cambridge have confirmed a faint signal from colliding black holes but say it cannot be used to probe the event horizon—a black hole's \"point of no return\"—as a recent study suggested.",
-      "pubDate": "Tue, 08 Dec 2026 00:10:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00075c24d4359528",
-      "title": "NASA's DART mission created a huge crater on the asteroid Dimorphos",
-      "link": "https://phys.org/news/2026-12-nasa-dart-mission-huge-crater.html",
-      "desc": "NASA's DART (Double Asteroid Redirection Test) mission was simple. It wasn't meant to study its target, Dimorphos. It was meant to slam into it and see what would happen.",
-      "pubDate": "Mon, 07 Dec 2026 23:20:02 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00096266f3b2fe85",
-      "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
-      "link": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
-      "desc": "China has now become the third nation to collect samples of an asteroid in space after its Tianwen-2 probe grabbed a piece of Earth's quasi-moon, Kamo'oalewa.",
-      "pubDate": "Mon, 07 Dec 2026 17:19:31 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00050ab20dd83081",
-      "title": "Satellites in the Thermosphere",
-      "link": "https://science.nasa.gov/svs/satellites-in-the-thermosphere",
-      "desc": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth",
-      "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000b741d0b05d1d6",
-      "title": "Taming the Chaos in Low-Earth Orbit With Better Data",
-      "link": "https://www.universetoday.com/articles/taming-the-chaos-in-low-earth-orbit-with-better-data",
-      "desc": "Researchers working with data from the ESA's Swarm satellites reveal how three different types of geomagnetic storm affect Earth’s upper atmosphere. Each type injects heat into the atmosphere, creating drag for satellites. Each type has different characteristics, and understanding them helps protect",
-      "pubDate": "Mon, 07 Dec 2026 16:50:20 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00125c69b2ee959c",
-      "title": "Astronomers refine estimates of how often fast radio bursts occur and how much energy they release",
-      "link": "https://phys.org/news/2026-12-astronomers-refine-fast-radio-energy.html",
-      "desc": "Deep in the cosmos, something like lightning flashes past: a burst lasting only a few milliseconds, yet releasing in that instant as much energy as the sun pours out over hours or even years (estimated as isotropic-equivalent emission). These are fast radio bursts (FRBs). Since the first event was d",
-      "pubDate": "Mon, 07 Dec 2026 22:20:04 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000b106450940fdc",
-      "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
-      "desc": "SpaceX launched 32 satellites to orbit from California on Monday (Dec. 7), kicking off the \"renewal\" of a European internet constellation.",
-      "pubDate": "Mon, 07 Dec 2026 16:10:08 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0016fdfcb3dd4691",
-      "title": "After more than 8 years and 9 flybys, BepiColombo is orbiting Mercury",
-      "link": "https://phys.org/news/2026-12-years-flybys-bepicolombo-orbiting-mercury.html",
-      "desc": "The BepiColombo mission may be one of the most complicated missions ever launched. Its overall goal isn't hard to understand. There's a lot we don't know about Mercury, and that planet is mysterious in several ways. But the mission architecture itself is complex.",
-      "pubDate": "Mon, 07 Dec 2026 21:20:04 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     }
