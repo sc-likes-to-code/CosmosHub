@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-18T09:58:07.695Z",
-  "lastRunId": "run-1797587885424-ehgt66",
+  "lastUpdated": "2026-12-18T15:31:20.719Z",
+  "lastRunId": "run-1797607877866-tvqn5r",
   "stats": {
-    "totalStories": 2899,
-    "lastRunAdded": 5
+    "totalStories": 2910,
+    "lastRunAdded": 11
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"3ce6f7ed898e1793e8c8cc5aea828980\"",
-    "https://www.universetoday.com/feed": "W/\"6b24ffcf-767e\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"3ce6f7ed898e1793e8c8cc5aea828980\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"a0381fb8a0e5ef35d722f5035ed41d0f\"",
+    "https://www.universetoday.com/feed": "W/\"6b2548c9-7742\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"92bcef8b1b312d03ea3649565bd5de94\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
-    "https://spacenews.com/feed/": "W/\"29b6194834ef98b621cf327b180f1640\"",
-    "https://www.astronomy.com/feed/": "W/\"f7b6acc8e5feb5f5ac263381531a267b\"",
+    "https://spacenews.com/feed/": "W/\"55a0216aa7227cd46a42bfe1a8cedaaa\"",
+    "https://www.astronomy.com/feed/": "W/\"6d67756c3a590b9fce6700f8bb1c7bd6\"",
     "https://spacepolicyonline.com/feed/": "\"2b28db749da25b89c9044d0ebbfa646e\""
   },
   "articles": {
@@ -34803,6 +34803,138 @@
       "archivedDate": "2026-12-18",
       "collection": "morning",
       "archivedAt": "2026-12-18T09:58:07.695Z"
+    },
+    "00145f745cf7b78a": {
+      "id": "00145f745cf7b78a",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
+      "title": "Our favorite last-minute Christmas gifts for space fans 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "evening",
+      "archivedAt": "2026-12-18T15:31:20.719Z"
+    },
+    "00194b8539664cb4": {
+      "id": "00194b8539664cb4",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
+      "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Space Industry & Policy",
+      "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "evening",
+      "archivedAt": "2026-12-18T15:31:20.719Z"
+    },
+    "000cfc16b2a42b3b": {
+      "id": "000cfc16b2a42b3b",
+      "canonicalUrl": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
+      "title": "Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 18 Dec 2026 14:38:07 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "evening",
+      "archivedAt": "2026-12-18T15:31:20.719Z"
+    },
+    "001ed04d2a6e234d": {
+      "id": "001ed04d2a6e234d",
+      "canonicalUrl": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look",
+      "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 18 Dec 2026 14:00:02 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "evening",
+      "archivedAt": "2026-12-18T15:31:20.719Z"
+    },
+    "0016a935ca0ffded": {
+      "id": "0016a935ca0ffded",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-18-1958-the-u-s-scores-in-the-space-race",
+      "title": "Dec. 18, 1958: The U.S. scores in the Space Race",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 18 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "evening",
+      "archivedAt": "2026-12-18T15:31:20.719Z"
+    },
+    "000058052ecc4124": {
+      "id": "000058052ecc4124",
+      "canonicalUrl": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
+      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "evening",
+      "archivedAt": "2026-12-18T15:31:20.719Z"
+    },
+    "0017cd1e4c78d00f": {
+      "id": "0017cd1e4c78d00f",
+      "canonicalUrl": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet",
+      "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "evening",
+      "archivedAt": "2026-12-18T15:31:20.719Z"
+    },
+    "001c0b7463e4e275": {
+      "id": "001c0b7463e4e275",
+      "canonicalUrl": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+      "title": "December's full moon is the biggest of 2026 — but will you notice the difference?",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "evening",
+      "archivedAt": "2026-12-18T15:31:20.719Z"
+    },
+    "001ef0bd5e5dded4": {
+      "id": "001ef0bd5e5dded4",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Fri, 18 Dec 2026 07:40:54 EST",
+      "archivedDate": "2026-12-18",
+      "collection": "evening",
+      "archivedAt": "2026-12-18T15:31:20.719Z"
+    },
+    "0001b712e8ae7fb3": {
+      "id": "0001b712e8ae7fb3",
+      "canonicalUrl": "https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html",
+      "title": "Star that may be over 13 billion years old reveals an unexpected mix of elements",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 18 Dec 2026 06:00:01 EST",
+      "archivedDate": "2026-12-18",
+      "collection": "evening",
+      "archivedAt": "2026-12-18T15:31:20.719Z"
+    },
+    "000672849bf24d7e": {
+      "id": "000672849bf24d7e",
+      "canonicalUrl": "https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html",
+      "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Fri, 18 Dec 2026 05:20:01 EST",
+      "archivedDate": "2026-12-18",
+      "collection": "evening",
+      "archivedAt": "2026-12-18T15:31:20.719Z"
     }
   }
 }

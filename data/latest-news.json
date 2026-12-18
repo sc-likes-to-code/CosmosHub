@@ -1,8 +1,153 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T09:58:14.527Z",
+  "generatedAt": "2026-12-18T15:31:29.896Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00145f745cf7b78a",
+      "title": "Our favorite last-minute Christmas gifts for space fans 2026",
+      "link": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
+      "desc": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
+      "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00194b8539664cb4",
+      "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
+      "desc": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way  to the launch site.",
+      "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000cfc16b2a42b3b",
+      "title": "Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers",
+      "link": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
+      "desc": "Communicating to a probe in deep space usually requires a massive radio dish like those that make up NASA’s Deep Space Network (DSN). While those have proven reliable workhorses for decades, they have one major disadvantage – they’re slow. Optical communications (i.e. lasers) offer much faster link ",
+      "pubDate": "Fri, 18 Dec 2026 14:38:07 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001ed04d2a6e234d",
+      "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
+      "link": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look",
+      "desc": "A slow-moving coronal mass ejection (CME) could trigger minor geomagnetic storm conditions on Dec. 20-21, potentially bringing northern lights as far south as northern Michigan and Maine.",
+      "pubDate": "Fri, 18 Dec 2026 14:00:02 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0016a935ca0ffded",
+      "title": "Dec. 18, 1958: The U.S. scores in the Space Race",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-18-1958-the-u-s-scores-in-the-space-race",
+      "desc": "Lagging behind the Soviets in the Space Race, the U.S. was in need of a win in 1958 when the Advanced Research Projects Agency commissioned the U.S. Signal Research and Development Laboratory (SRDL) to create the world’s first communications satellite. In six months, the SRDL team had created a batt",
+      "pubDate": "Fri, 18 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000058052ecc4124",
+      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+      "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
+      "desc": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to d",
+      "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0017cd1e4c78d00f",
+      "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
+      "link": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet",
+      "desc": "Astronomers have detected a mystery radio signal from a close-by star system which could indicate the presence of a hidden exoplanet.",
+      "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001c0b7463e4e275",
+      "title": "December's full moon is the biggest of 2026 — but will you notice the difference?",
+      "link": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+      "desc": "Supermoons are often celebrated for being bigger and brighter than ordinary full moons, but how much of a difference can we actually see with the naked eye?",
+      "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "000a77f15826b2a7",
       "title": "The Sky Today on Friday, December 18: Titan scoots south of Saturn",
@@ -97,6 +242,43 @@
       }
     },
     {
+      "id": "001ef0bd5e5dded4",
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "desc": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival",
+      "pubDate": "Fri, 18 Dec 2026 07:40:54 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0001b712e8ae7fb3",
+      "title": "Star that may be over 13 billion years old reveals an unexpected mix of elements",
+      "link": "https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html",
+      "desc": "Using a fleet of telescopes, including the European Southern Observatory's Very Large Telescope (ESO's VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the sun's iron, making it one of the most iron-poor sta",
+      "pubDate": "Fri, 18 Dec 2026 06:00:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "000ab7b18cd33028",
       "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
@@ -111,6 +293,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "000672849bf24d7e",
+      "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
+      "link": "https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html",
+      "desc": "There's still plenty of cold in store for the coming winter, but at least it will start getting brighter soon.",
+      "pubDate": "Fri, 18 Dec 2026 05:20:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9087,208 +9288,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "001672d335da5bc2",
-      "title": "FCC approves SpaceX’s million-satellite data center",
-      "link": "https://www.astronomy.com/science/fcc-approves-spacexs-million-satellite-data-center",
-      "desc": "One million new satellites — some 50 times the number in orbit today — could circle Earth by 2040 as part of SpaceX’s plan for an artificial intelligence data center system called Starmind. On Nov. 25, the Federal Communications Commission (FCC) gave that plan its stamp of approval. SpaceX argues th",
-      "pubDate": "Mon, 07 Dec 2026 15:46:05 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0015c2c8f32c37e1",
-      "title": "NASA Heliophysics Prize",
-      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize",
-      "desc": "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes Preregistration Open Date: ",
-      "pubDate": "Mon, 07 Dec 2026 15:19:57 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0010604970652a12",
-      "title": "Russian cargo spacecraft spotted over Africa on its way to the ISS | Space photo of the day for Dec. 7, 2026",
-      "link": "https://www.space.com/space-exploration/international-space-station/russian-cargo-spacecraft-spotted-over-africa-on-its-way-to-the-iss-space-photo-of-the-day-for-dec-7-2026",
-      "desc": "Russia's Progress 97 cargo spacecraft makes its way to the ISS above Algeria on Nov. 26, 2026.",
-      "pubDate": "Mon, 07 Dec 2026 15:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0003f7f6db05ac2f",
-      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-      "desc": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a h",
-      "pubDate": "Mon, 07 Dec 2026 19:42:14 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001014c716c014e5",
-      "title": "Dec. 7, 1972: Apollo 17 launches",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-7-1972-apollo-17-launches",
-      "desc": "By the time Apollo 17 launched at on Dec. 7, 1972, NASA was already looking ahead. It was planning a first-ever joint mission with the USSR, preparing to launch the Skylab space station, and soliciting proposals from contractors for a new, reusable launch system dubbed the space shuttle. But even as",
-      "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000c6af57d6f76da",
-      "title": "If a star is ejected from its galaxy, could it take its planets along with it?",
-      "link": "https://www.astronomy.com/science/if-a-star-is-ejected-from-its-galaxy-could-it-take-its-planets-along-with-it",
-      "desc": "If a star is ejected from its galaxy for any reason, could it take some of its closer planets along with it? Joseph De BenedettoOxford, New Jersey Unlikely. The speed needed to escape the gravitational pull of the Milky Way is about 340 miles per second (550 kilometers per second) near the Sun. The ",
-      "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0000485eeec742e8",
-      "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
-      "link": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
-      "desc": "Opponents in the U.S. and abroad are looking for ways to overturn the Federal Communications Commission's decision to grant SpaceX a license to deploy one million orbital data centers.",
-      "pubDate": "Mon, 07 Dec 2026 13:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00160a755c6e8483",
-      "title": "A distant planetary system may resemble our own in its early stages",
-      "link": "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html",
-      "desc": "A Southwest Research Institute–led study has found similarities between PDS 70, a young protoplanetary system 370 light-years from Earth, and our own solar system in its early stages. PDS 70 is a relatively young star in the constellation Centaurus. Its planetary system is the first astronomers have",
-      "pubDate": "Mon, 07 Dec 2026 18:20:04 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000a06bf56528ce6",
-      "title": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live",
-      "link": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
-      "desc": "A new era of astronomy is set to begin today (Dec. 7), as NASA reveals the first images from its powerful Nancy Grace Roman Space Telescope.",
-      "pubDate": "Mon, 07 Dec 2026 11:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001869ee9a6adea2",
-      "title": "Gravity maps of the moon hint at four hidden lava tubes that could someday provide a safe haven for astronauts",
-      "link": "https://phys.org/news/2026-12-gravity-moon-hint-hidden-lava.html",
-      "desc": "The moon's surface is subject to extreme temperature swings and dangerous radiation, both of which are incompatible with human life. And while there isn't really a solid plan for human lunar habitation anytime soon, NASA's Artemis program has recently set goals for the first human lunar landing of t",
-      "pubDate": "Mon, 07 Dec 2026 13:40:04 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00196a44a63d5592",
-      "title": "A census of globular clusters in nearby early-type galaxies based on Hubble ACS/WFC observations",
-      "link": "https://arxiv.org/abs/2612.06919",
-      "desc": "arXiv:2612.06919v1 Announce Type: new \nAbstract: We present a homogeneous analysis of globular cluster (GC) systems in 45 nearby early-type galaxies observed with HST ACS/WFC, supplemented by reference galaxy samples from the ACS Virgo and Fornax Cluster Surveys. A multi-parameter selection pipeline",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
         ]
       }
     }
