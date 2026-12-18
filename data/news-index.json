@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-18T03:31:15.129Z",
-  "lastRunId": "run-1797564671960-hdbb24",
+  "lastUpdated": "2026-12-18T09:58:07.695Z",
+  "lastRunId": "run-1797587885424-ehgt66",
   "stats": {
-    "totalStories": 2894,
-    "lastRunAdded": 15
+    "totalStories": 2899,
+    "lastRunAdded": 5
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"355a2354a7fbbf829af04c7c4c6f37e9\"",
-    "https://www.universetoday.com/feed": "W/\"6b249d7d-767e\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"355a2354a7fbbf829af04c7c4c6f37e9\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"3ce6f7ed898e1793e8c8cc5aea828980\"",
+    "https://www.universetoday.com/feed": "W/\"6b24ffcf-767e\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"3ce6f7ed898e1793e8c8cc5aea828980\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
     "https://spacenews.com/feed/": "W/\"29b6194834ef98b621cf327b180f1640\"",
-    "https://www.astronomy.com/feed/": "W/\"4d689b365282768a86bafb5e5dc14a22\"",
+    "https://www.astronomy.com/feed/": "W/\"f7b6acc8e5feb5f5ac263381531a267b\"",
     "https://spacepolicyonline.com/feed/": "\"2b28db749da25b89c9044d0ebbfa646e\""
   },
   "articles": {
@@ -34743,6 +34743,66 @@
       "archivedDate": "2026-12-18",
       "collection": "morning",
       "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "000a77f15826b2a7": {
+      "id": "000a77f15826b2a7",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-friday-december-18-2026",
+      "title": "The Sky Today on Friday, December 18: Titan scoots south of Saturn",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 18 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T09:58:07.695Z"
+    },
+    "0005c49da464d622": {
+      "id": "0005c49da464d622",
+      "canonicalUrl": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 18 Dec 2026 06:12:30 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T09:58:07.695Z"
+    },
+    "00135b6b5a63a5a9": {
+      "id": "00135b6b5a63a5a9",
+      "canonicalUrl": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026",
+      "title": "The Sky This Week from December 18 to 25: The winter solstice",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 18 Dec 2026 06:00:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T09:58:07.695Z"
+    },
+    "000a266124ce6dbd": {
+      "id": "000a266124ce6dbd",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair",
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 18 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T09:58:07.695Z"
+    },
+    "001f771fda782d5d": {
+      "id": "001f771fda782d5d",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+      "title": "A Gold View of the Blue Planet",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 18 Dec 2026 05:01:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T09:58:07.695Z"
     }
   }
 }

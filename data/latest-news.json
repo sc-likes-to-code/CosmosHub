@@ -1,8 +1,101 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T03:31:25.959Z",
+  "generatedAt": "2026-12-18T09:58:14.527Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000a77f15826b2a7",
+      "title": "The Sky Today on Friday, December 18: Titan scoots south of Saturn",
+      "link": "https://www.astronomy.com/observing/the-sky-today-friday-december-18-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 17: The Charioteer’s brightest cluster The Moon passes 7° north of Saturn at 5 A.M. EST, although neither is visible at that time. Instead, let’s view the pair in the evening sky, when we can also catch the ringed ",
+      "pubDate": "Fri, 18 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0005c49da464d622",
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+      "desc": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth.  The ",
+      "pubDate": "Fri, 18 Dec 2026 06:12:30 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00135b6b5a63a5a9",
+      "title": "The Sky This Week from December 18 to 25: The winter solstice",
+      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026",
+      "desc": "Friday, December 18The Moon passes 7° north of Saturn at 5 A.M. EST. You can catch them together in the early evening sky, high in the south, with the Moon in central Pisces and naked-eye Saturn to its lower right, just over the celestial border in Cetus. Later tonight, look east for the sky’s brigh",
+      "pubDate": "Fri, 18 Dec 2026 06:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000a266124ce6dbd",
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair",
+      "desc": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
+      "pubDate": "Fri, 18 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001f771fda782d5d",
+      "title": "A Gold View of the Blue Planet",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+      "desc": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+      "pubDate": "Fri, 18 Dec 2026 05:01:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000ab7b18cd33028",
       "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
@@ -627,25 +720,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "001e80ffe3ecf4a7",
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees",
-      "desc": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
-      "pubDate": "Thu, 17 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -5708,24 +5782,6 @@
       }
     },
     {
-      "id": "001af08eecdf9a2f",
-      "title": "The Sky Today on Thursday, December 10: Titan stands north of Saturn",
-      "link": "https://www.astronomy.com/observing/the-sky-today-thursday-december-10-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 9: Catch Pazmino’s Cluster Let’s look to the solar system’s smaller gas giant this evening to catch Titan, Saturn’s brightest moon, standing north of the ringed planet. The mid-8th-magnitude moon is easy to spot in",
-      "pubDate": "Thu, 10 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "00120ef97e95e6a0",
       "title": "Interstellar comet 3I/ATLAS reflects light like some of our solar system's oldest meteorites",
       "link": "https://phys.org/news/2026-12-interstellar-comet-3iatlas-solar-oldest.html",
@@ -9222,63 +9278,6 @@
       "title": "A census of globular clusters in nearby early-type galaxies based on Hubble ACS/WFC observations",
       "link": "https://arxiv.org/abs/2612.06919",
       "desc": "arXiv:2612.06919v1 Announce Type: new \nAbstract: We present a homogeneous analysis of globular cluster (GC) systems in 45 nearby early-type galaxies observed with HST ACS/WFC, supplemented by reference galaxy samples from the ACS Virgo and Fornax Cluster Surveys. A multi-parameter selection pipeline",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000a15deee509b2e",
-      "title": "A Greener Anatahan",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
-      "desc": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-      "pubDate": "Mon, 07 Dec 2026 05:00:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0019160db8f97839",
-      "title": "A new response matrix construction of the $Q_0$ estimator",
-      "link": "https://arxiv.org/abs/2612.06687",
-      "desc": "arXiv:2612.06687v1 Announce Type: new \nAbstract: In the clustering analysis of cosmic large-scale structure surveys, the $Q_0$ estimator, which serves as a proxy for the real-space tracer power spectrum, can be obtained as a linear combination of the observed power spectrum multipoles. The proxy bre",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001e7be5d7dbe357",
-      "title": "Accretion Properties of Young Brown Dwarfs: Correlation between Near-Infrared Line Luminosity and Accretion Luminosity",
-      "link": "https://arxiv.org/abs/2612.06720",
-      "desc": "arXiv:2612.06720v1 Announce Type: new \nAbstract: For young brown dwarfs (BD, $0.0125 < M_*/M_\\odot < 0.075$), accurately measuring accretion rates is crucial for understanding substellar formation. Direct measurements from UV excess are limited due to telescope sensitivity of these faint objects. In",
       "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
