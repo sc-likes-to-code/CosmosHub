@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-17T19:53:17.629Z",
-  "lastRunId": "run-1797537194650-cpskwe",
+  "lastUpdated": "2026-12-18T03:31:15.129Z",
+  "lastRunId": "run-1797564671960-hdbb24",
   "stats": {
-    "totalStories": 2879,
-    "lastRunAdded": 11
+    "totalStories": 2894,
+    "lastRunAdded": 15
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"aaa87b5a7fabbf6552fbab907661d509\"",
-    "https://www.universetoday.com/feed": "W/\"6b243b41-742e\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"1216eae8b6ac191dbbf644a3d9e9bf0c\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"355a2354a7fbbf829af04c7c4c6f37e9\"",
+    "https://www.universetoday.com/feed": "W/\"6b249d7d-767e\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"355a2354a7fbbf829af04c7c4c6f37e9\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
-    "https://spacenews.com/feed/": "W/\"0609e010c014653438443ecb56bbf3a1\"",
-    "https://www.astronomy.com/feed/": "W/\"fb2d0ab4327eed0aceab6bb043585d90\"",
-    "https://spacepolicyonline.com/feed/": "\"6ed4819984a0ef42d80d663818b32d2e\""
+    "https://spacenews.com/feed/": "W/\"29b6194834ef98b621cf327b180f1640\"",
+    "https://www.astronomy.com/feed/": "W/\"4d689b365282768a86bafb5e5dc14a22\"",
+    "https://spacepolicyonline.com/feed/": "\"2b28db749da25b89c9044d0ebbfa646e\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -34563,6 +34563,186 @@
       "archivedDate": "2026-12-17",
       "collection": "evening",
       "archivedAt": "2026-12-17T19:53:17.629Z"
+    },
+    "000ab7b18cd33028": {
+      "id": "000ab7b18cd33028",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+      "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 18 Dec 2026 00:04:09 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "0010d77f0fba770c": {
+      "id": "0010d77f0fba770c",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 17 Dec 2026 23:11:51 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "00034b0db3350feb": {
+      "id": "00034b0db3350feb",
+      "canonicalUrl": "https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
+      "title": "The Latest Signatory to the Artemis Accords is Kazakhstan",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 17 Dec 2026 22:45:19 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "00023932f37f1616": {
+      "id": "00023932f37f1616",
+      "canonicalUrl": "https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
+      "title": "Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 17 Dec 2026 22:08:52 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "000df255157e37ad": {
+      "id": "000df255157e37ad",
+      "canonicalUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 17 Dec 2026 22:05:52 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "001e57f4bdc963e7": {
+      "id": "001e57f4bdc963e7",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
+      "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 17 Dec 2026 21:57:09 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "00112d1be6ff62a3": {
+      "id": "00112d1be6ff62a3",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
+      "title": "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 17 Dec 2026 21:00:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "00114d7093fe8a87": {
+      "id": "00114d7093fe8a87",
+      "canonicalUrl": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
+      "title": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 20:39:47 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "000acc6b9a3cf230": {
+      "id": "000acc6b9a3cf230",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video",
+      "title": "This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00 +0000",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "000fba12ca0a0ceb": {
+      "id": "000fba12ca0a0ceb",
+      "canonicalUrl": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
+      "title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Thu, 17 Dec 2026 21:20:04 EST",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "0007726e292c645a": {
+      "id": "0007726e292c645a",
+      "canonicalUrl": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+      "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 19:40:06 EST",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "000fdb803e4e614c": {
+      "id": "000fdb803e4e614c",
+      "canonicalUrl": "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html",
+      "title": "A black hole with a smooth center can still be unstable inside at its inner horizon",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 18:00:01 EST",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "0000e9e77fbc3320": {
+      "id": "0000e9e77fbc3320",
+      "canonicalUrl": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
+      "title": "Let that zinc in: How the moon may have lost its light elements without a giant impact",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Thu, 17 Dec 2026 17:20:03 EST",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "001fd6d587cf3af2": {
+      "id": "001fd6d587cf3af2",
+      "canonicalUrl": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+      "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Thu, 17 Dec 2026 17:10:01 EST",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
+    },
+    "00014f4cb5022638": {
+      "id": "00014f4cb5022638",
+      "canonicalUrl": "https://phys.org/news/2026-12-star-bethlehem-real.html",
+      "title": "The Star of Bethlehem may not have been a real star",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 17 Dec 2026 16:00:10 EST",
+      "archivedDate": "2026-12-18",
+      "collection": "morning",
+      "archivedAt": "2026-12-18T03:31:15.129Z"
     }
   }
 }

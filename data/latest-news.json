@@ -1,8 +1,172 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T19:53:28.154Z",
+  "generatedAt": "2026-12-18T03:31:25.959Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000ab7b18cd33028",
+      "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+      "desc": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space Station.",
+      "pubDate": "Fri, 18 Dec 2026 00:04:09 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0010d77f0fba770c",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
+      "desc": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first perm",
+      "pubDate": "Thu, 17 Dec 2026 23:11:51 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00034b0db3350feb",
+      "title": "The Latest Signatory to the Artemis Accords is Kazakhstan",
+      "link": "https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
+      "desc": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords, expanding the coalition of nations working alongside the U.S. to advance the goal of lunar exploration and development in a safe and transparent way.",
+      "pubDate": "Thu, 17 Dec 2026 22:45:19 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00023932f37f1616",
+      "title": "Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search",
+      "link": "https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
+      "desc": "When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to. NASA's OSIRIS-APEX mission, an extension of its OSIRIS-REx asteroid sampling mission, stepped in to help. During a slingshot flyby, it captured observations of Earth and ",
+      "pubDate": "Thu, 17 Dec 2026 22:08:52 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000df255157e37ad",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
+      "desc": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of cour",
+      "pubDate": "Thu, 17 Dec 2026 22:05:52 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001e57f4bdc963e7",
+      "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
+      "desc": "On Dec. 17, 2012, NASA's twin GRAIL spacecraft crashed into the moon after running out of fuel. Here's why it mattered.",
+      "pubDate": "Thu, 17 Dec 2026 21:57:09 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00112d1be6ff62a3",
+      "title": "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
+      "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
+      "desc": "Before Denis Villeneuve brought a certain je ne sais quoi to Dune, Mark Wahlberg's BFF was gearing up to bring Arrakis to life.",
+      "pubDate": "Thu, 17 Dec 2026 21:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00114d7093fe8a87",
+      "title": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
+      "link": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
+      "desc": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They’re often depicted that way in videos, and for the bigger examples of them in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a",
+      "pubDate": "Thu, 17 Dec 2026 20:39:47 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000acc6b9a3cf230",
+      "title": "This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video)",
+      "link": "https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video",
+      "desc": "Even in space, your crush isn't always who you want them to be.",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "00013d79cbdad59d",
       "title": "These SMBH Are Really Close Together and Could Merge in 2 Billion Years",
@@ -153,6 +317,25 @@
       }
     },
     {
+      "id": "000fba12ca0a0ceb",
+      "title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
+      "link": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
+      "desc": "Researchers from the Shanghai Astronomical Observatory (SHAO) of the Chinese Academy of Sciences (CAS), in collaboration with Jinan University, have made new progress in near-Earth asteroid (NEA) orbit determination. By combining artificial intelligence (AI) with traditional celestial mechanics, the",
+      "pubDate": "Thu, 17 Dec 2026 21:20:04 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "00156ed69f8b4a49",
       "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
       "link": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
@@ -167,6 +350,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "0007726e292c645a",
+      "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
+      "link": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+      "desc": "In December 2026, astronomers claimed the detection of three exomoons—moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If confirmed, this finding would show that moons orbiting planets are not limited to our solar system.",
+      "pubDate": "Thu, 17 Dec 2026 19:40:06 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -225,6 +427,63 @@
       }
     },
     {
+      "id": "000fdb803e4e614c",
+      "title": "A black hole with a smooth center can still be unstable inside at its inner horizon",
+      "link": "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html",
+      "desc": "Can a black hole have a smooth center and still fall apart inside? In Einstein's general relativity, a black hole hides a singularity where curvature runs to infinity and the theory fails. Many quantum-gravity proposals replace that point with a smooth core, forming a regular black hole. In our pape",
+      "pubDate": "Thu, 17 Dec 2026 18:00:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "0000e9e77fbc3320",
+      "title": "Let that zinc in: How the moon may have lost its light elements without a giant impact",
+      "link": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
+      "desc": "At some point in its history, our moon appears to have lost something: its volatiles. These light elements—like nitrogen, sulfur or zinc—vaporize or evaporate easily. They're fickle, even somewhat dramatic. Give them the chance to escape, and they will flee into the vacuum of space.",
+      "pubDate": "Thu, 17 Dec 2026 17:20:03 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001fd6d587cf3af2",
+      "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+      "link": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+      "desc": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and quantum mechanics. But because these theories have fundamentally different ways of desc",
+      "pubDate": "Thu, 17 Dec 2026 17:10:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "000ad6709292fc0a",
       "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
       "link": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
@@ -257,6 +516,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "00014f4cb5022638",
+      "title": "The Star of Bethlehem may not have been a real star",
+      "link": "https://phys.org/news/2026-12-star-bethlehem-real.html",
+      "desc": "The description of the Star of Bethlehem in the Gospel of Matthew may not be consistent with the movements of a natural celestial object, according to a study published in npj Heritage Science. The findings, based on astronomical modeling and analysis of ancient Greek texts, suggest that the biblica",
+      "pubDate": "Thu, 17 Dec 2026 16:00:10 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -9001,291 +9279,6 @@
       "title": "Accretion Properties of Young Brown Dwarfs: Correlation between Near-Infrared Line Luminosity and Accretion Luminosity",
       "link": "https://arxiv.org/abs/2612.06720",
       "desc": "arXiv:2612.06720v1 Announce Type: new \nAbstract: For young brown dwarfs (BD, $0.0125 < M_*/M_\\odot < 0.075$), accurately measuring accretion rates is crucial for understanding substellar formation. Direct measurements from UV excess are limited due to telescope sensitivity of these faint objects. In",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001255795787a658",
-      "title": "AmoRET: Amortised Multi-Target Retrievals of hot Jupiters with Simulation-Based Inference",
-      "link": "https://arxiv.org/abs/2612.06445",
-      "desc": "arXiv:2612.06445v1 Announce Type: new \nAbstract: The James Webb Space Telescope (JWST) has greatly advanced our understanding of exoplanetary atmospheres, particularly thanks to transmission spectroscopy data, which provided unprecedented insights into atmospheric composition, structure, and chemist",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00040aa2f675cf42",
-      "title": "An Efficient Hierarchical Search Pipeline for Galactic Double White Dwarf Signals in Simulated TianQin Data",
-      "link": "https://arxiv.org/abs/2612.07044",
-      "desc": "arXiv:2612.07044v1 Announce Type: new \nAbstract: The large population of Galactic double white dwarf (DWD) binaries expected in TianQin's millihertz band will produce a dense foreground, complicating the identification and characterization of individual sources. To address this challenge, we develop",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0018f74711b6c230",
-      "title": "An environmental view of the galaxy NGC 3281",
-      "link": "https://arxiv.org/abs/2612.06493",
-      "desc": "arXiv:2612.06493v1 Announce Type: new \nAbstract: Neutral atomic hydrogen (H I) provides the gas reservoir that fuels star formation. Environmental mechanisms in galaxy clusters alter the fate of this gas, thereby influencing galaxy evolution. These mechanisms range from gravitational interactions to",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001996e4c4077a41",
-      "title": "Analysis of windowing functions for the High Altitude THz Solar photometer (HATS) signal acquisition system",
-      "link": "https://arxiv.org/abs/2612.06636",
-      "desc": "arXiv:2612.06636v1 Announce Type: new \nAbstract: This work presents computational and experimental methods for restoring solar infrared signals (terahertz range) obtained by the ground-based High Altitude Terahertz Solar (HATS) photometer, developed at the Center for Radio Astronomy and Astrophysics",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00040aa83a0baeec",
-      "title": "Ansky: Quasi-periodic eruptions in a supermassive black hole binary",
-      "link": "https://arxiv.org/abs/2612.07076",
-      "desc": "arXiv:2612.07076v1 Announce Type: new \nAbstract: Quasi-periodic eruptions (QPEs) are recurrent soft X-ray flares from galactic nuclei whose physical origin remains uncertain. Ansky (ZTF19acnskyy) exhibits a remarkable long-term evolution: its recurrence intervals increased from $\\sim$ 5 days in 2024",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000a8b4495efe359",
-      "title": "BOWIE-ALIGN: Comparing the atmospheric composition of seven hot Jupiters using retrievals on JWST NIRSpec/G395H spectra",
-      "link": "https://arxiv.org/abs/2612.07155",
-      "desc": "arXiv:2612.07155v1 Announce Type: new \nAbstract: The JWST BOWIE-ALIGN program studies a sample of seven hot Jupiters via transmission spectra with NIRSpec/G395H, aiming to determine whether their atmospheric compositions can trace their formation history. In particular, BOWIE-ALIGN searches for atmo",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0006325b14ba36f4",
-      "title": "BOWIE-ALIGN: Insights into Gas Giant Formation from the Colours of Aligned and Misaligned Hot Jupiters",
-      "link": "https://arxiv.org/abs/2612.07154",
-      "desc": "arXiv:2612.07154v1 Announce Type: new \nAbstract: Hot Jupiters orbiting hot stars retain their primordial obliquities, providing a record of their migration pathways and a test of the migration-composition connection. We present the BOWIE-ALIGN sample comprising JWST/NIRSpec G395H transmission spectr",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0005b517c1a8f08d",
-      "title": "Cross-Calibration of the Effective Area of XRISM Instruments with NuSTAR, NICER, Swift, XMM-Newton, and Chandra Observatories Using PKS 2155-304 and G21.5-0.9",
-      "link": "https://arxiv.org/abs/2612.07189",
-      "desc": "arXiv:2612.07189v1 Announce Type: new \nAbstract: We report a cross-calibration study of the effective area of instruments onboard XRISM with currently active X-ray observatories, including NuSTAR, NICER, Swift, XMM-Newton, and Chandra, as well as an intrinsic calibration study between Xtend and Reso",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0018250d8e9dc694",
-      "title": "Demonstration of a photonic circuit wavefront sensor",
-      "link": "https://arxiv.org/abs/2612.06425",
-      "desc": "arXiv:2612.06425v1 Announce Type: new \nAbstract: The next generation of high-contrast imagers will require precise correction of quasistatic wavefront aberrations to achieve a contrast deep enough to reveal Earth-like exoplanets. We demonstrate that a mesh of photonic Mach-Zehnder interferometers ca",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00102e2aec265e2d",
-      "title": "Disentangling jet-environment connections with 400,000 radio galaxies from the LOFAR Two-Metre Sky Survey",
-      "link": "https://arxiv.org/abs/2612.06624",
-      "desc": "arXiv:2612.06624v1 Announce Type: new \nAbstract: The LOFAR Two-Metre Sky Survey (LoTSS) provides the largest radio source samples to date. We present a new catalogue of environmental richness estimates for 383,802 radio-loud AGN (RLAGN), comprising a subset of LoTSS Data Release 2 with $z<1$, constr",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000bb4c9d707f2b8",
-      "title": "Disk Instability Models of Quasi-Periodic Eruptions and Other Recurring Nuclear Transients",
-      "link": "https://arxiv.org/abs/2612.06407",
-      "desc": "arXiv:2612.06407v1 Announce Type: new \nAbstract: We describe phenomenological models in which quasi-periodic eruptions (QPEs) and other recurring nuclear transients (RNTs) are powered by unstable accretion disks, either warped disks that episodically tear or radiation pressure unstable disks. These ",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000278b1af5bcf89",
-      "title": "Does the Jet of M87* Precess or Wobble?",
-      "link": "https://arxiv.org/abs/2612.06406",
-      "desc": "arXiv:2612.06406v1 Announce Type: new \nAbstract: The position angle (PA) of the M87 jet, observed with very long baseline interferometry, oscillates with a peak-to-peak amplitude of approximately $10^\\circ$ and a period of approximately 11 yr, a variation interpreted as Lense-Thirring precession of ",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0004627b14f235ff",
-      "title": "Efficient Bayesian Cadence Design for Single-Night Asteroid Rotation-Period Recovery",
-      "link": "https://arxiv.org/abs/2612.07100",
-      "desc": "arXiv:2612.07100v1 Announce Type: new \nAbstract: Asteroid period recovery is prone to aliasing: Gowanlock et al. (2024) found that only 59.7% of ZTF period solutions matched high-quality references, while Vavilov & Carry (2025) were only able to determine 4,366 unique, unambiguous period solutions f",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00173a4f3927e360",
-      "title": "Efficient CO Production by Micrometeoroid Impacts on Saturn's Rings",
-      "link": "https://arxiv.org/abs/2612.06968",
-      "desc": "arXiv:2612.06968v1 Announce Type: new \nAbstract: Hypervelocity impacts of micrometeoroids onto Saturn's rings generate high-temperature, high-pressure vapor plumes. In this study, we apply the chemical reaction simulation model developed in our previous work to reproduce the chemical processes occur",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001f761082b054d6",
-      "title": "Euclid Data Release (DR1). The flattening of dark matter haloes from galaxy-galaxy weak lensing",
-      "link": "https://arxiv.org/abs/2612.06413",
-      "desc": "arXiv:2612.06413v1 Announce Type: new \nAbstract: We present new constraints on the flattening of galaxy-scale dark matter haloes from galaxy-galaxy lensing. Using uncalibrated weak lensing data from the Euclid Data Release 1 (DR1), we measure the isotropic excess surface mass density $\\Delta\\Sigma$ ",
       "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
