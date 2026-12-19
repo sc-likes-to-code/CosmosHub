@@ -1,8 +1,136 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T19:56:51.679Z",
+  "generatedAt": "2026-12-19T03:31:27.945Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000f085e50a72c23",
+      "title": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
+      "link": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
+      "desc": "One day, far in the future, the Andromeda Galaxy is going to collide with our home, the Milky Way. It's one of the four horsemen of existential dread for many astronomy lovers, alongside the Sun’s predicted swallowing of the Earth, the eventual Heat Death of the Universe, and the chance of vacuum de",
+      "pubDate": "Sat, 19 Dec 2026 01:21:05 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001674c14e00ea1c",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships",
+      "desc": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space",
+      "pubDate": "Fri, 18 Dec 2026 23:22:21 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001a741903c29029",
+      "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
+      "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
+      "desc": "Denis Villeneuve's trilogy capper is mostly convincing and keeps things agile, but it’s the loosest adaptation of the source material so far.",
+      "pubDate": "Fri, 18 Dec 2026 22:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001fb3926434dbbe",
+      "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
+      "desc": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
+      "pubDate": "Fri, 18 Dec 2026 21:02:34 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0012d114c5b9bbca",
+      "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
+      "link": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
+      "desc": "SkyFall aims to take the Ingenuity helicopter's design to soar further on Mars, with three helicopters soaring in Red Planet skies.",
+      "pubDate": "Fri, 18 Dec 2026 21:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0015e26eb214a18c",
+      "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+      "desc": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
+      "pubDate": "Fri, 18 Dec 2026 20:51:42 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0009c120c1ec4253",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+      "desc": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.  Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies",
+      "pubDate": "Fri, 18 Dec 2026 20:21:49 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "00006c698e73075b",
       "title": "NASA Takes Quantum Communications to Skies",
@@ -426,6 +554,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "001e6515c85a3daf",
+      "title": "From auroras to ice: A possible pathway toward life's chemical beginnings",
+      "link": "https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html",
+      "desc": "How did a lifeless planet become a place where complex molecules could eventually organize into living systems? Scientists have long investigated the chemical ingredients and energy sources that might have contributed to the origin of life. Lightning, ultraviolet radiation, volcanic activity and hyd",
+      "pubDate": "Fri, 18 Dec 2026 17:40:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -2596,7 +2743,7 @@
       "title": "Trappist-1 System Could Be Plagued By False Positive Biosignatures, Says Paper",
       "link": "https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper",
       "desc": "The quest to find bonafide biosignatures on a planet in the Trappist-1 exoplanetary system could likely be fraught with false positives, says new paper.",
-      "pubDate": "Tue, 15 Dec 2026 10:01:09 +0000",
+      "pubDate": "Tue, 15 Dec 2026 10:01:00 +0000",
       "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Universe Today",
@@ -9141,154 +9288,6 @@
         "cardClass": "spacedotcom",
         "tags": [
           "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000d3e66521f8258",
-      "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
-      "desc": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could help reveal how precious elements are created and distributed throughout our galaxy.",
-      "pubDate": "Tue, 08 Dec 2026 07:19:50 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0005650ae28cb788",
-      "title": "A dip in the Big Bang's afterglow reveals a giant pool of hot gas around a distant quasar pair",
-      "link": "https://phys.org/news/2026-12-dip-big-afterglow-reveals-giant.html",
-      "desc": "Supermassive black holes supply their energy to the surrounding gas, either heating it or expelling it, and thereby alter how their host galaxies grow. But this has rarely been measured directly for a single actively feeding black hole. A new study may shed light on how supermassive black holes shap",
-      "pubDate": "Tue, 08 Dec 2026 06:40:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0003b9d8d1369d2c",
-      "title": "How to watch 'Klara and the Sun' online — stream the Kazuo Ishiguro adaptation from anywhere",
-      "link": "https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere",
-      "desc": "How to watch \"Klara and the Sun\", the sci-fi adaptation starring Jenna Ortega, Amy Adams and Natasha Lyonne. Cheapest options, where to watch in US, UK, Canada, Australia and beyond.",
-      "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00163de336d0e35d",
-      "title": "NASA Rejoices in First Images from Roman Space Telescope",
-      "link": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope",
-      "desc": "NASA revealed the first images from the Nancy Grace Roman Space Telescope today, rejoicing not only in what they’ve seen so far, but what lies ahead. Roman just arrived at […]",
-      "pubDate": "Mon, 07 Dec 2026 23:27:11 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
-        ]
-      }
-    },
-    {
-      "id": "001e08bcdf54959a",
-      "title": "NASA is unveiling its Roman Space Telescope's first images soon—before that, they must be taken, processed and chosen",
-      "link": "https://phys.org/news/2026-12-nasa-unveiling-roman-space-telescope.html",
-      "desc": "NASA is scheduled to release the first images of space taken by the Nancy Grace Roman Space Telescope at 3:30 p.m. EST on Dec. 7, 2026. Over the telescope's planned five-year mission, astronomers will use images like these to answer long-standing questions about phenomena such as dark matter—which m",
-      "pubDate": "Tue, 08 Dec 2026 04:55:32 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001d2eb3c47729bc",
-      "title": "First pictures from NASA's Roman Space Telescope reveal the vast beauty of the universe",
-      "link": "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
-      "desc": "NASA's newest space telescope is revealing the grandeur and vastness of the universe like never before.",
-      "pubDate": "Tue, 08 Dec 2026 04:52:47 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000d83aa4184027f",
-      "title": "Falcon 9 kicks off OneWeb’s fleet renewal",
-      "link": "https://www.astronomy.com/whats-launching-this-week/falcon-9-kicks-off-onewebs-fleet-renewal",
-      "desc": "Rocket launches this week On Monday, Dec. 7, SpaceX launched OneWeb 21 on a Falcon 9 from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base in California at 10:50 a.m. EST. The rocket carried 32 broadband satellites for OneWeb, the low Earth orbit (LEO) internet constellation operated ",
-      "pubDate": "Mon, 07 Dec 2026 22:37:54 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000825633ffed5e2",
-      "title": "Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere",
-      "link": "https://www.universetoday.com/articles/nancy-grace-romans-first-images-surprises-and-discoveries-everywhere",
-      "desc": "Stop doom-scrolling and lift your conciousness into the heavens with the first images from NASA's Nancy Grace Roman Space Telescope. These images of the Orion Nebula, the Milky Way's core, the Carina Nebula, and others, set a new standard for space telescope images.",
-      "pubDate": "Mon, 07 Dec 2026 22:19:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
           "Science"
         ]
       }

@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-18T19:56:42.930Z",
-  "lastRunId": "run-1797623800331-anb71o",
+  "lastUpdated": "2026-12-19T03:31:17.801Z",
+  "lastRunId": "run-1797651075048-jmjr2i",
   "stats": {
-    "totalStories": 2930,
-    "lastRunAdded": 20
+    "totalStories": 2938,
+    "lastRunAdded": 8
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"9a9c0d7161b8bdc56544611b4f167fe3\"",
-    "https://www.universetoday.com/feed": "W/\"6b258c96-788c\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"3aea04f1fcc4b91c2f05d0fe213f6469\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"8e111e551ab397ac7184eaa7597efbce\"",
+    "https://www.universetoday.com/feed": "W/\"6b25ef33-7b0a\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"8e111e551ab397ac7184eaa7597efbce\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
-    "https://spacenews.com/feed/": "W/\"9fcac5865722d8ad1def00a5fd4896be\"",
+    "https://spacenews.com/feed/": "W/\"b34dd280a058ba231839ac5a59c66669\"",
     "https://www.astronomy.com/feed/": "W/\"6d67756c3a590b9fce6700f8bb1c7bd6\"",
-    "https://spacepolicyonline.com/feed/": "\"2b28db749da25b89c9044d0ebbfa646e\""
+    "https://spacepolicyonline.com/feed/": "\"f36cb9bfbea7ba72ac40858039dac27b\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -35175,6 +35175,102 @@
       "archivedDate": "2026-12-18",
       "collection": "evening",
       "archivedAt": "2026-12-18T19:56:42.930Z"
+    },
+    "000f085e50a72c23": {
+      "id": "000f085e50a72c23",
+      "canonicalUrl": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
+      "title": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 19 Dec 2026 01:21:05 +0000",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T03:31:17.801Z"
+    },
+    "001674c14e00ea1c": {
+      "id": "001674c14e00ea1c",
+      "canonicalUrl": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 18 Dec 2026 23:22:21 +0000",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T03:31:17.801Z"
+    },
+    "001a741903c29029": {
+      "id": "001a741903c29029",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
+      "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 18 Dec 2026 22:00:00 +0000",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T03:31:17.801Z"
+    },
+    "001fb3926434dbbe": {
+      "id": "001fb3926434dbbe",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
+      "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 18 Dec 2026 21:02:34 +0000",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T03:31:17.801Z"
+    },
+    "0012d114c5b9bbca": {
+      "id": "0012d114c5b9bbca",
+      "canonicalUrl": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
+      "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 18 Dec 2026 21:00:00 +0000",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T03:31:17.801Z"
+    },
+    "0015e26eb214a18c": {
+      "id": "0015e26eb214a18c",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+      "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 18 Dec 2026 20:51:42 +0000",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T03:31:17.801Z"
+    },
+    "0009c120c1ec4253": {
+      "id": "0009c120c1ec4253",
+      "canonicalUrl": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 18 Dec 2026 20:21:49 +0000",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T03:31:17.801Z"
+    },
+    "001e6515c85a3daf": {
+      "id": "001e6515c85a3daf",
+      "canonicalUrl": "https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html",
+      "title": "From auroras to ice: A possible pathway toward life's chemical beginnings",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Fri, 18 Dec 2026 17:40:01 EST",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T03:31:17.801Z"
     }
   }
 }
