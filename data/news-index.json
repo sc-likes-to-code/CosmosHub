@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-19T03:31:17.801Z",
-  "lastRunId": "run-1797651075048-jmjr2i",
+  "lastUpdated": "2026-12-19T09:33:58.785Z",
+  "lastRunId": "run-1797672836170-lq3s4d",
   "stats": {
-    "totalStories": 2938,
-    "lastRunAdded": 8
+    "totalStories": 2942,
+    "lastRunAdded": 4
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"8e111e551ab397ac7184eaa7597efbce\"",
-    "https://www.universetoday.com/feed": "W/\"6b25ef33-7b0a\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"8e111e551ab397ac7184eaa7597efbce\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"9dee4d33b0c601989ec5e48929b06f7d\"",
+    "https://www.universetoday.com/feed": "W/\"6b264320-7b0a\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"9dee4d33b0c601989ec5e48929b06f7d\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
     "https://spacenews.com/feed/": "W/\"b34dd280a058ba231839ac5a59c66669\"",
-    "https://www.astronomy.com/feed/": "W/\"6d67756c3a590b9fce6700f8bb1c7bd6\"",
-    "https://spacepolicyonline.com/feed/": "\"f36cb9bfbea7ba72ac40858039dac27b\""
+    "https://www.astronomy.com/feed/": "W/\"c95651b6a7ed10070d37a81bd15a2b6b\"",
+    "https://spacepolicyonline.com/feed/": "\"0654e6088d6c7914de1d158df2d470e5\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -35271,6 +35271,54 @@
       "archivedDate": "2026-12-19",
       "collection": "morning",
       "archivedAt": "2026-12-19T03:31:17.801Z"
+    },
+    "0015ef8eb132868f": {
+      "id": "0015ef8eb132868f",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-saturday-december-19-2026",
+      "title": "The Sky Today on Saturday, December 19: Enter the Stargate",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 19 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T09:33:58.785Z"
+    },
+    "000886b514402b40": {
+      "id": "000886b514402b40",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T09:33:58.785Z"
+    },
+    "00143e0ebd7fb475": {
+      "id": "00143e0ebd7fb475",
+      "canonicalUrl": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president",
+      "title": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
+      "source": "SpacePolicyOnline",
+      "sourceKey": "spacepolicyonline",
+      "category": "Space Industry & Policy",
+      "pubDate": "Sat, 19 Dec 2026 04:14:01 +0000",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T09:33:58.785Z"
+    },
+    "001fa230fb820097": {
+      "id": "001fa230fb820097",
+      "canonicalUrl": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Sat, 19 Dec 2026 03:21:02 +0000",
+      "archivedDate": "2026-12-19",
+      "collection": "morning",
+      "archivedAt": "2026-12-19T09:33:58.785Z"
     }
   }
 }

@@ -1,8 +1,83 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T03:31:27.945Z",
+  "generatedAt": "2026-12-19T09:34:06.848Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0015ef8eb132868f",
+      "title": "The Sky Today on Saturday, December 19: Enter the Stargate",
+      "link": "https://www.astronomy.com/observing/the-sky-today-saturday-december-19-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 18: Titan scoots south of Saturn Rising about an hour and a half after midnight, the Stargate asterism in Corvus reaches a position some 35° above the southern horizon an hour and a half before dawn. This unique pa",
+      "pubDate": "Sat, 19 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000886b514402b40",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
+      "desc": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
+      "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00143e0ebd7fb475",
+      "title": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
+      "link": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president",
+      "desc": "This evening the Senate passed the NASA Authorization Act of 2026, sending it to the President for approval. The bill endorses NASA’s plan to return astronauts to the Moon before […]",
+      "pubDate": "Sat, 19 Dec 2026 04:14:01 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "001fa230fb820097",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
+      "desc": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and lan",
+      "pubDate": "Sat, 19 Dec 2026 03:21:02 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000f085e50a72c23",
       "title": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
@@ -726,25 +801,6 @@
       }
     },
     {
-      "id": "000a266124ce6dbd",
-      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair",
-      "desc": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
-      "pubDate": "Fri, 18 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "001f771fda782d5d",
       "title": "A Gold View of the Blue Planet",
       "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
@@ -1022,9 +1078,9 @@
     },
     {
       "id": "000ad51b184a167a",
-      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
+      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit on Dec. 19: Watch it live",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
-      "desc": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit this evening (Dec. 17), and you can watch the action live.",
+      "desc": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit on Saturday evening (Dec. 19), and you can watch the action live.",
       "pubDate": "Thu, 17 Dec 2026 17:29:07 +0000",
       "category": "Space Industry & Policy",
       "source": {
@@ -9234,61 +9290,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "0007e3f3e71135e0",
-      "title": "Nancy Grace Roman's first images: Surprises and discoveries everywhere",
-      "link": "https://phys.org/news/2026-12-nancy-grace-roman-images-discoveries.html",
-      "desc": "Run out and buy a larger computer monitor.",
-      "pubDate": "Tue, 08 Dec 2026 08:48:31 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001dfffdfd8768b0",
-      "title": "Saturn’s icy moon may be making alien life easier to find",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-      "desc": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If lif",
-      "pubDate": "Tue, 08 Dec 2026 08:42:23 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00064c56d80248f1",
-      "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
-      "desc": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds across the solar system",
-      "pubDate": "Tue, 08 Dec 2026 07:49:00 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
         ]
       }
     }
