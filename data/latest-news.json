@@ -1,8 +1,206 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T09:34:06.848Z",
+  "generatedAt": "2026-12-19T19:14:35.065Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00167ee2408be407",
+      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+      "desc": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
+      "pubDate": "Sat, 19 Dec 2026 17:45:09 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0015233167f2dd35",
+      "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+      "desc": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
+      "pubDate": "Sat, 19 Dec 2026 15:41:30 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000f78877e797799",
+      "title": "An Ancient Star With Puzzling Chemical Fingerprints",
+      "link": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints",
+      "desc": "DESI 1917 is may be as old as 13 billion years. It's one of the lowest iron stars ever detected, yet is enhanced with other heavy elements. The puzzling star may have the chemical fingerprints from the Universe's first stars, the hypothetical Population 3 stars, which exploded as supernovae.",
+      "pubDate": "Sat, 19 Dec 2026 15:12:48 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000294bd98fffaf8",
+      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+      "desc": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
+      "pubDate": "Sat, 19 Dec 2026 15:07:51 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001221efb9922a73",
+      "title": "Will we ever be able to accurately predict the northern lights?",
+      "link": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+      "desc": "Scientists know how to improve aurora forecasts, but everything depends on investment in space missions that collect the data forecasting models — including AI — need.",
+      "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001600ba2f6b68e8",
+      "title": "Dec. 19, 1714: The birth of John Winthrop",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-19-1714-the-birth-of-john-winthrop",
+      "desc": "Colonial American astronomer John Winthrop was born on Dec. 19, 1714. After graduating at the top of his class from Harvard College in 1732, Winthrop became the Hollis Professor of Mathematics and Natural Philosophy there only six years later. He would hold the position for 40 years, until his death",
+      "pubDate": "Sat, 19 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00197dbe61e3721e",
+      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+      "desc": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
+      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001fc20b27d2ba56",
+      "title": "NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes",
+      "link": "https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes",
+      "desc": "Despite potentially being one of the most hazardous things to come at us from space, we’ve long had trouble tracking solar storms. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit the Earth, largely because they only had the equivalent of a relati",
+      "pubDate": "Sat, 19 Dec 2026 12:41:52 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0005e8c484203997",
+      "title": "Future Moon Bases Could Look Like Ancient Pyramids",
+      "link": "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids",
+      "desc": "Popular media depictions of future lunar habitats show pristine metallic walls—sometimes they’re even painted white, which is a great visual contrast with the blackness of space behind them. Unfortunately, despite the awesome aesthetics, these lunar habitats suffer from one major flaw—you’d have to ",
+      "pubDate": "Sat, 19 Dec 2026 12:33:01 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0015a6dd4ddc46ec",
+      "title": "The winter Hunter",
+      "link": "https://www.astronomy.com/picture-of-the-day/photo/the-winter-hunter",
+      "desc": "Daniel Pavlik from Nový Jičín, Czech Republic Orion climbs above the Moravian-Silesian Beskids in this view from near Veřovice, Czech Republic. The Orion Nebula (M42), about 1,300 light-years away, glows at right, while the red arc of Barnard’s Loop — a bubble of hydrogen gas blown by the winds and ",
+      "pubDate": "Sat, 19 Dec 2026 12:27:11 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000ab89de7c503e1",
+      "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
+      "link": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
+      "desc": "Avengers: Doomsday is bringing annihilation, but there are other sci-fi movies about the end of the world that you need to watch.",
+      "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "0015ef8eb132868f",
       "title": "The Sky Today on Saturday, December 19: Enter the Stargate",
@@ -42,7 +240,7 @@
     },
     {
       "id": "00143e0ebd7fb475",
-      "title": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
+      "title": "Senate Clears NASA Authorization Bill, Now to the President",
       "link": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president",
       "desc": "This evening the Senate passed the NASA Authorization Act of 2026, sending it to the President for approval. The bill endorses NASA’s plan to return astronauts to the Moon before […]",
       "pubDate": "Sat, 19 Dec 2026 04:14:01 +0000",
@@ -1481,24 +1679,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "000bfefc2e6405c9",
-      "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
-      "desc": "SpaceX launched the classified USSF-491 mission for the U.S. Space Force early this morning (Dec. 17), sending mystery payloads to orbit from California's central coast.",
-      "pubDate": "Thu, 17 Dec 2026 06:38:48 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     },
@@ -9101,195 +9281,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "00117c04b1a09a56",
-      "title": "NASA's Mars rovers close out the year with new milestones",
-      "link": "https://phys.org/news/2026-12-nasa-mars-rovers-year-milestones.html",
-      "desc": "NASA's two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer (0.62 miles) in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the",
-      "pubDate": "Tue, 08 Dec 2026 16:30:06 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000b4fe7ae0d9945",
-      "title": "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
-      "link": "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
-      "desc": "NASA chief Jared Isaacman said he went through a gamut of emotions in the leadup to the Dec. 7 unveiling of the first science images from the Nancy Grace Roman Space Telescope.",
-      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0011891f39f9bf5b",
-      "title": "From Germany to the Atacama Desert: First medium-sized telescope structures set to embark on their journey to CTAO-South",
-      "link": "https://phys.org/news/2026-12-germany-atacama-medium-sized-telescope.html",
-      "desc": "On Dec. 10, the structures of two medium-sized telescopes (MSTs), developed under the leadership of DESY, will begin their journey from the Port of Hamburg (Germany) to Chile, where they will become part of the Cherenkov Telescope Array Observatory's (CTAO's) southern array, CTAO-South.",
-      "pubDate": "Tue, 08 Dec 2026 16:10:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000e6d1dea3754b4",
-      "title": "How organic matter may shape the seafloor mineralogy of Saturn's icy moon Enceladus",
-      "link": "https://phys.org/news/2026-12-seafloor-mineralogy-saturn-icy-moon.html",
-      "desc": "Scientists are particularly interested in Enceladus, an icy moon of Saturn, because of the liquid ocean beneath its ice crust and the hydrothermal activity present on its rocky seafloor. Through fissures in the ice, the moon also releases plumes of material into space that include water, salts, sili",
-      "pubDate": "Tue, 08 Dec 2026 15:20:06 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0003a9fe924048c0",
-      "title": "The search for aliens yielded nothing—some blame hostile AI, but evolution provides clues",
-      "link": "https://phys.org/news/2026-12-aliens-yielded-blame-hostile-ai.html",
-      "desc": "Some think it's inevitable that humanity will be eliminated by AI—tech companies have warned about such risks for years.",
-      "pubDate": "Tue, 08 Dec 2026 14:30:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000e9e8334c96f9b",
-      "title": "Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago",
-      "link": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html",
-      "desc": "An international team of astronomers has discovered a galaxy group that existed about 12.5 billion years ago in the early universe and contained a \"quiescent galaxy\" that had already stopped forming stars. The team also showed that quiescent galaxies tend to be more common in regions where galaxies ",
-      "pubDate": "Tue, 08 Dec 2026 14:20:24 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000c2d7e2a89c36e",
-      "title": "First images from Roman space telescope unveiled",
-      "link": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
-      "desc": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
-      "pubDate": "Tue, 08 Dec 2026 09:00:00 +0100",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ESA",
-        "key": "esa",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "ESA",
-          "Europe",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0007ae4f134748db",
-      "title": "Any habitable periods on Venus would have been early and short-lived, new models suggest",
-      "link": "https://phys.org/news/2026-12-habitable-periods-venus-early-short.html",
-      "desc": "It's hard to imagine Venus as habitable. Yet researchers have suggested that the now harsh planet may have experienced very different conditions at some point in its evolution. Now, a new study published in Nature Astronomy suggests that if Venus ever did have a habitable environment, it would have ",
-      "pubDate": "Tue, 08 Dec 2026 13:10:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00199623f232abdc",
-      "title": "Roman Space Telescope captures 300 million stars near Milky Way's center in under a day",
-      "link": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html",
-      "desc": "A new image from NASA's Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-      "pubDate": "Tue, 08 Dec 2026 12:00:11 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000ec3aa176c0e6a",
-      "title": "MeerKAT maps the Milky Way's heart and finds new pulsars",
-      "link": "https://phys.org/news/2026-12-meerkat-milky-heart-pulsars.html",
-      "desc": "The center of the Milky Way is a place of extremes: some 27,000 light-years away from Earth, it hosts the supermassive black hole Sagittarius A*, dense star clusters, molecular clouds and strong magnetic fields, all close together. Because dense dust blocks the view of optical telescopes, this regio",
-      "pubDate": "Tue, 08 Dec 2026 10:40:07 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     }
