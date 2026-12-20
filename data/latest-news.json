@@ -1,8 +1,99 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T09:41:13.460Z",
+  "generatedAt": "2026-12-20T19:27:51.581Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001a632cf92ccca4",
+      "title": "What’s Happening in Space Policy December 20-31, 2026",
+      "link": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026",
+      "desc": "Here is SpacePolicyOnline.com’s list of space policy events for the rest of the year, December 20-31, 2026, and any insight we can offer about them. The House is scheduled to […]",
+      "pubDate": "Sun, 20 Dec 2026 16:29:04 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "00134d2c1802de88",
+      "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
+      "desc": "On Dec. 20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. Here's why it mattered.",
+      "pubDate": "Sun, 20 Dec 2026 15:08:16 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000e80ad39a8fd43",
+      "title": "After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die",
+      "link": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die",
+      "desc": "Overlapping dimensions had been creating problems for the MCU long before \"Avengers: Doomsday\" made worlds collide.",
+      "pubDate": "Sun, 20 Dec 2026 14:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001bc3cecab95b50",
+      "title": "Dec. 20, 1900: The discovery of 21P/Giacobini-Zinner",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-20-1900-the-discovery-of-21p-giacobini-zinner",
+      "desc": "On Dec. 20, 1900, astronomer Michel Giacobini spotted a 10th-magnitude comet while working at Nice Observatory, in France. Calculations following his discovery suggested the comet had an orbital period of a bit less than seven years. When German astronomer Ernst Zinner rediscovered the comet on Oct.",
+      "pubDate": "Sun, 20 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000601573beeddfc",
+      "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+      "link": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
+      "desc": "The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.",
+      "pubDate": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "00159e635c733bdd",
       "title": "The Sky Today on Sunday, December 20: Iapetus at its best",
@@ -77,9 +168,9 @@
       }
     },
     {
-      "id": "0015233167f2dd35",
-      "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+      "id": "000800ff3b6f42f8",
+      "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
       "desc": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
       "pubDate": "Sat, 19 Dec 2026 15:41:30 +0000",
       "category": "Space Industry & Policy",
@@ -168,7 +259,7 @@
     },
     {
       "id": "00197dbe61e3721e",
-      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+      "title": "Watch SpaceX launch its Starship megarocket on Flight 16 test today (livestream schedule)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
       "desc": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
       "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
@@ -443,7 +534,7 @@
     },
     {
       "id": "0015e26eb214a18c",
-      "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+      "title": "What time will SpaceX launch Starship Flight 16 on double landing test today? (Full mission timeline)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
       "desc": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
       "pubDate": "Fri, 18 Dec 2026 20:51:42 +0000",
@@ -4766,25 +4857,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "0005de6d53af9582",
-      "title": "What’s Happening in Space Policy December 13-19, 2026",
-      "link": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026",
-      "desc": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in session […]",
-      "pubDate": "Sun, 13 Dec 2026 17:08:30 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
         ]
       }
     },
@@ -9200,80 +9272,6 @@
       "desc": "A congressionally mandated assessment warns that workforce reductions and accelerated campus consolidation have weakened NASA Goddard's scientific and technical capabilities.",
       "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
       "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001de984106b2fb8",
-      "title": "How to build a travel astroimaging rig",
-      "link": "https://www.astronomy.com/observing/how-to-build-a-travel-astroimaging-rig",
-      "desc": "With the state of light pollution these days, getting good astrophotos can require going to dark places. But having an imaging rig you can travel with will make dark-sky trips much easier. Here are some tips for building an effective travel rig. The right tools First, consider weight and size. The m",
-      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0004ebd70e8336ac",
-      "title": "Roman's view of Abell 3128 captures galaxies near and far in a single image",
-      "link": "https://phys.org/news/2026-12-roman-view-abell-captures-galaxies.html",
-      "desc": "With just a single snapshot, NASA's Nancy Grace Roman Space Telescope revealed Monday an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away. With this image, Roman gives us a lively, multilevel portrait of the universe.",
-      "pubDate": "Tue, 08 Dec 2026 19:20:03 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0016b6d66b3925b9",
-      "title": "Roman's first images showcase 'delightful bestiary of galaxies' and more",
-      "link": "https://phys.org/news/2026-12-roman-images-showcase-bestiary-galaxies.html",
-      "desc": "The next best thing to touring the wonders of the universe firsthand is to explore the new sprawling cosmic vistas captured by NASA's Nancy Grace Roman Space Telescope.",
-      "pubDate": "Tue, 08 Dec 2026 18:40:03 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000ce9c31b0f590d",
-      "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
-      "link": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
-      "desc": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions. Quite how they get there has been something of a mystery, one which may now be solved.",
-      "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Space.com",
         "key": "spacedotcom",
