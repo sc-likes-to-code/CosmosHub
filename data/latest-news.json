@@ -1,8 +1,63 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T19:14:35.065Z",
+  "generatedAt": "2026-12-20T09:41:13.460Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00159e635c733bdd",
+      "title": "The Sky Today on Sunday, December 20: Iapetus at its best",
+      "link": "https://www.astronomy.com/observing/the-sky-today-sunday-december-20-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 19: Enter the Stargate Saturn’s moon Iapetus reaches western elongation today, standing nearly 9’ west-southwest of its parent planet. Highest in the south around 6:30 P.M. local time, Saturn is an easy-to-spot nak",
+      "pubDate": "Sun, 20 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0000d6986e17d882",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+      "desc": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
+      "pubDate": "Sun, 20 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000a58154b27741f",
+      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+      "desc": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
+      "pubDate": "Sun, 20 Dec 2026 05:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "00167ee2408be407",
       "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
@@ -184,6 +239,25 @@
       }
     },
     {
+      "id": "0009bfdf4a3f7728",
+      "title": "Gravitational wave discoveries reveal black hole mysteries",
+      "link": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
+      "desc": "University of Birmingham astrophysicists are part of an international collaboration that has confirmed 100 new gravitational wave signals—revealing new clues about how black holes form, grow and collide.",
+      "pubDate": "Sat, 19 Dec 2026 17:00:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "000ab89de7c503e1",
       "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
       "link": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
@@ -202,6 +276,25 @@
       }
     },
     {
+      "id": "00184041319f044d",
+      "title": "First images from Roman telescope foretell bright future",
+      "link": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+      "desc": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
+      "pubDate": "Sat, 19 Dec 2026 15:00:02 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "0015ef8eb132868f",
       "title": "The Sky Today on Saturday, December 19: Enter the Stargate",
       "link": "https://www.astronomy.com/observing/the-sky-today-saturday-december-19-2026",
@@ -215,25 +308,6 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000886b514402b40",
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
-      "desc": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
-      "pubDate": "Sat, 19 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }
@@ -1276,9 +1350,9 @@
     },
     {
       "id": "000ad51b184a167a",
-      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit on Dec. 19: Watch it live",
+      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit on Dec. 21: Watch it live",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
-      "desc": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit on Saturday evening (Dec. 19), and you can watch the action live.",
+      "desc": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit on Monday evening (Dec. 21), and you can watch the action live.",
       "pubDate": "Thu, 17 Dec 2026 17:29:07 +0000",
       "category": "Space Industry & Policy",
       "source": {
@@ -3235,24 +3309,6 @@
       }
     },
     {
-      "id": "0004ab91f809aa13",
-      "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
-      "desc": "SpaceX test-fired its Super Heavy booster ahead of the next Starship test flight, which could occur as soon as Dec. 20. The company is also gearing up for the first Starship launch from Florida.",
-      "pubDate": "Mon, 14 Dec 2026 20:36:19 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
       "id": "0000f7172767d6e6",
       "title": "The JWST Spots Exomoons and Other Oddities in Orion",
       "link": "https://www.universetoday.com/articles/the-jwst-spots-exomoons-and-other-oddities-in-orion",
@@ -4894,24 +4950,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "00011157d94410ce",
-      "title": "The Sky Today on Sunday, December 13: Jupiter stands still",
-      "link": "https://www.astronomy.com/observing/the-sky-today-sunday-december-13-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 12: Mercury passes Antares before dawn Neptune stands stationary in Pisces at 6 A.M. EST this morning, an hour before Jupiter also reaches a stationary point in Leo at 7 A.M. EST, just over 3° northwest of the Lion",
-      "pubDate": "Sun, 13 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     },
@@ -9244,43 +9282,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "00062c03dff1f5ad",
-      "title": "In single new image, NASA's Roman captures galaxy in flux",
-      "link": "https://phys.org/news/2026-12-image-nasa-roman-captures-galaxy.html",
-      "desc": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood. In one of its first images released Monday, a single field-of-view \"snapshot,\" NASA's Nancy Grace Roman Space Telescope captures the full extent of the galaxy Fornax A, from its ",
-      "pubDate": "Tue, 08 Dec 2026 18:20:06 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000d27fe30d0e931",
-      "title": "A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years",
-      "link": "https://www.universetoday.com/articles/a-nuclear-powered-starship-mission-could-bring-back-pieces-of-enceladus-in-under-20-years",
-      "desc": "New mission concepts are always fun to cover, and today we’re going to look at a new proposal from a team led by Steven Olesen of NASA’s Glenn Research Center called the Saturn Enceladus Return Explorer with Nuclear Electric Propulsion – SERENE. This ambitious project answers the Decadal Survey’s ca",
-      "pubDate": "Tue, 08 Dec 2026 12:15:27 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     }

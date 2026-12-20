@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-19T19:14:25.657Z",
-  "lastRunId": "run-1797707662798-n82cz2",
+  "lastUpdated": "2026-12-20T09:41:03.121Z",
+  "lastRunId": "run-1797759660060-mmq1w7",
   "stats": {
-    "totalStories": 2953,
-    "lastRunAdded": 11
+    "totalStories": 2958,
+    "lastRunAdded": 5
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"c4eef9dc31101f35f6b529ddd8ecedd9\"",
-    "https://www.universetoday.com/feed": "W/\"6b26d004-7d49\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"c4eef9dc31101f35f6b529ddd8ecedd9\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"a1d5d53b1bb8e9b87c273c2824a90636\"",
+    "https://www.universetoday.com/feed": "W/\"6b2794a0-7d49\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"a1d5d53b1bb8e9b87c273c2824a90636\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
     "https://spacenews.com/feed/": "W/\"6486dd4e7491d0c07970e486ce0f06c5\"",
-    "https://www.astronomy.com/feed/": "W/\"94b9e4d726442cf26d34b348ebc0be53\"",
-    "https://spacepolicyonline.com/feed/": "\"4a153789861135b8944491875a8df715\""
+    "https://www.astronomy.com/feed/": "W/\"c2f9740ce12ff42c11f50e46021941a6\"",
+    "https://spacepolicyonline.com/feed/": "\"20199585e4f0a97504b0db8f9550b383\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -35451,6 +35451,66 @@
       "archivedDate": "2026-12-20",
       "collection": "evening",
       "archivedAt": "2026-12-19T19:14:25.657Z"
+    },
+    "00159e635c733bdd": {
+      "id": "00159e635c733bdd",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-sunday-december-20-2026",
+      "title": "The Sky Today on Sunday, December 20: Iapetus at its best",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 20 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-20",
+      "collection": "morning",
+      "archivedAt": "2026-12-20T09:41:03.120Z"
+    },
+    "0000d6986e17d882": {
+      "id": "0000d6986e17d882",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Sun, 20 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-20",
+      "collection": "morning",
+      "archivedAt": "2026-12-20T09:41:03.121Z"
+    },
+    "000a58154b27741f": {
+      "id": "000a58154b27741f",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Space Industry & Policy",
+      "pubDate": "Sun, 20 Dec 2026 05:00:00 +0000",
+      "archivedDate": "2026-12-20",
+      "collection": "morning",
+      "archivedAt": "2026-12-20T09:41:03.121Z"
+    },
+    "0009bfdf4a3f7728": {
+      "id": "0009bfdf4a3f7728",
+      "canonicalUrl": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
+      "title": "Gravitational wave discoveries reveal black hole mysteries",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 19 Dec 2026 17:00:01 EST",
+      "archivedDate": "2026-12-20",
+      "collection": "morning",
+      "archivedAt": "2026-12-20T09:41:03.121Z"
+    },
+    "00184041319f044d": {
+      "id": "00184041319f044d",
+      "canonicalUrl": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+      "title": "First images from Roman telescope foretell bright future",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 19 Dec 2026 15:00:02 EST",
+      "archivedDate": "2026-12-20",
+      "collection": "morning",
+      "archivedAt": "2026-12-20T09:41:03.121Z"
     }
   }
 }
