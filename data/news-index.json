@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-20T19:27:43.605Z",
-  "lastRunId": "run-1797794861133-m2qq53",
+  "lastUpdated": "2026-12-21T11:03:43.286Z",
+  "lastRunId": "run-1797851020537-hz1z7c",
   "stats": {
-    "totalStories": 2964,
+    "totalStories": 2970,
     "lastRunAdded": 6
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"a1d5d53b1bb8e9b87c273c2824a90636\"",
-    "https://www.universetoday.com/feed": "W/\"6b282160-7d49\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"a1d5d53b1bb8e9b87c273c2824a90636\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"f0cd5328b109b1926e7f048aaf7b7ab1\"",
+    "https://www.universetoday.com/feed": "W/\"6b290267-7ca5\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"f0cd5328b109b1926e7f048aaf7b7ab1\"",
     "http://arxiv.org/rss/astro-ph": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
-    "https://spacenews.com/feed/": "W/\"726dba9f69068b8583867907a63053f0\"",
-    "https://www.astronomy.com/feed/": "W/\"d92ba90fa35ac25c2e318c25eba207d3\"",
-    "https://spacepolicyonline.com/feed/": "\"06c0daca923cfece71125c71dd5b028c\""
+    "https://spacenews.com/feed/": "W/\"8c6687929071fc73833fc99e14ced9c7\"",
+    "https://www.astronomy.com/feed/": "W/\"8e1257b2772e19ca3c8f692b623dec35\"",
+    "https://spacepolicyonline.com/feed/": "\"9e3a6e37ee1d466c46e0deb82a8d83da\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -35583,6 +35583,78 @@
       "archivedDate": "2026-12-21",
       "collection": "evening",
       "archivedAt": "2026-12-20T19:27:43.605Z"
+    },
+    "000af26cb8f8a0ea": {
+      "id": "000af26cb8f8a0ea",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-monday-december-21-2026",
+      "title": "The Sky Today on Monday, December 21: Welcome winter",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 21 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-21",
+      "collection": "morning",
+      "archivedAt": "2026-12-21T11:03:43.286Z"
+    },
+    "0001af1ab7b06f71": {
+      "id": "0001af1ab7b06f71",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 21 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-21",
+      "collection": "morning",
+      "archivedAt": "2026-12-21T11:03:43.286Z"
+    },
+    "001e80101122773e": {
+      "id": "001e80101122773e",
+      "canonicalUrl": "https://phys.org/news/2026-12-fuel-leak-halts-countdown-spacex.html",
+      "title": "Fuel leak halts launch countdown for SpaceX's supersized Starship",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Space Industry & Policy",
+      "pubDate": "Mon, 21 Dec 2026 04:14:58 EST",
+      "archivedDate": "2026-12-21",
+      "collection": "morning",
+      "archivedAt": "2026-12-21T11:03:43.286Z"
+    },
+    "001bcbde31b1141d": {
+      "id": "001bcbde31b1141d",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Space Industry & Policy",
+      "pubDate": "Sun, 20 Dec 2026 21:29:41 +0000",
+      "archivedDate": "2026-12-21",
+      "collection": "morning",
+      "archivedAt": "2026-12-21T11:03:43.286Z"
+    },
+    "001c345254d903c0": {
+      "id": "001c345254d903c0",
+      "canonicalUrl": "https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system",
+      "title": "New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 20 Dec 2026 20:24:02 +0000",
+      "archivedDate": "2026-12-21",
+      "collection": "morning",
+      "archivedAt": "2026-12-21T11:03:43.286Z"
+    },
+    "00099498c131f7d9": {
+      "id": "00099498c131f7d9",
+      "canonicalUrl": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+      "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 20 Dec 2026 15:30:01 EST",
+      "archivedDate": "2026-12-21",
+      "collection": "morning",
+      "archivedAt": "2026-12-21T11:03:43.286Z"
     }
   }
 }

@@ -1,8 +1,118 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T19:27:51.581Z",
+  "generatedAt": "2026-12-21T11:03:53.469Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000af26cb8f8a0ea",
+      "title": "The Sky Today on Monday, December 21: Welcome winter",
+      "link": "https://www.astronomy.com/observing/the-sky-today-monday-december-21-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 20: Iapetus at its best Saturn’s moon Iapetus reaches western elongation today, standing nearly 9’ west-southwest of its parent planet. The winter solstice occurs this afternoon at 3:50 P.M. EST, bringing the North",
+      "pubDate": "Mon, 21 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0001af1ab7b06f71",
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
+      "desc": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
+      "pubDate": "Mon, 21 Dec 2026 05:05:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001e80101122773e",
+      "title": "Fuel leak halts launch countdown for SpaceX's supersized Starship",
+      "link": "https://phys.org/news/2026-12-fuel-leak-halts-countdown-spacex.html",
+      "desc": "A fuel leak nixed SpaceX's attempt to launch its Starship rocket on Sunday afternoon.",
+      "pubDate": "Mon, 21 Dec 2026 04:14:58 EST",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001bcbde31b1141d",
+      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+      "desc": "SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan.",
+      "pubDate": "Sun, 20 Dec 2026 21:29:41 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Sun, 20 Dec 2026 21:22:22 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001c345254d903c0",
+      "title": "New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System",
+      "link": "https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system",
+      "desc": "A CSIC team has compared the light reflected by the comet—visible from Earth between July and November 2025—with that of one of NASA's primitive meteorites.",
+      "pubDate": "Sun, 20 Dec 2026 20:24:02 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "001a632cf92ccca4",
       "title": "What’s Happening in Space Policy December 20-31, 2026",
@@ -95,39 +205,21 @@
       }
     },
     {
-      "id": "00159e635c733bdd",
-      "title": "The Sky Today on Sunday, December 20: Iapetus at its best",
-      "link": "https://www.astronomy.com/observing/the-sky-today-sunday-december-20-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 19: Enter the Stargate Saturn’s moon Iapetus reaches western elongation today, standing nearly 9’ west-southwest of its parent planet. Highest in the south around 6:30 P.M. local time, Saturn is an easy-to-spot nak",
-      "pubDate": "Sun, 20 Dec 2026 09:00:00 +0000",
+      "id": "00099498c131f7d9",
+      "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+      "link": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+      "desc": "Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.",
+      "pubDate": "Sun, 20 Dec 2026 15:30:01 EST",
       "category": "Astronomy & Astrophysics",
       "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
         "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0000d6986e17d882",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
-      "desc": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
-      "pubDate": "Sun, 20 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
+          "Physics",
           "Space",
-          "Science"
+          "Research"
         ]
       }
     },
@@ -169,7 +261,7 @@
     },
     {
       "id": "000800ff3b6f42f8",
-      "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
+      "title": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
       "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
       "desc": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
       "pubDate": "Sat, 19 Dec 2026 15:41:30 +0000",
@@ -534,9 +626,9 @@
     },
     {
       "id": "0015e26eb214a18c",
-      "title": "What time will SpaceX launch Starship Flight 16 on double landing test today? (Full mission timeline)",
+      "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
-      "desc": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
+      "desc": "SpaceX's last Starship flight of 2026 will launch on Dec. 21 to attempt a historic double landing. Here's what time to see it.",
       "pubDate": "Fri, 18 Dec 2026 20:51:42 +0000",
       "category": "Missions & Exploration",
       "source": {
@@ -1613,24 +1705,6 @@
       "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-17-2017-arecibo-images-a-near-earth-asteroid",
       "desc": "Following months of hindered radar observations caused by Hurricane Maria’s power outages, the Arecibo Observatory Planetary Radar came back online just in time to observe asteroid 3200 Phaethon as it neared Earth, from Dec. 15-19, 2017. At its closest, the asteroid was 6.4 million miles (10.3 milli",
       "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Thu, 17 Dec 2026 13:04:28 +0000",
       "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Astronomy Magazine",
@@ -9207,79 +9281,6 @@
           "Industry",
           "Policy",
           "Launches"
-        ]
-      }
-    },
-    {
-      "id": "001cbbf7a5f0aef1",
-      "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
-      "link": "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026",
-      "desc": "The first images from the Roman Space Telescope have been dropped and this one of the Carina Nebula Complex really blew our minds.",
-      "pubDate": "Tue, 08 Dec 2026 15:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0006b382748148a3",
-      "title": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schrödinger equation",
-      "link": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html",
-      "desc": "In a paper published in Physics of Fluids, Mátyás Szücs (BME, HUN-REN Wigner RCP) and Péter Ván (HUN-REN Wigner RCP, BME) show that the equations of ordinary fluids and of self-gravitating gas clouds, as well as the fundamental equation of quantum mechanics, the Schrödinger equation, can be derived ",
-      "pubDate": "Tue, 08 Dec 2026 19:40:04 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0011c00ce79f3e74",
-      "title": "Dec. 8, 1990 & 1992: Galileo flies by Earth (twice)",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-8-1990-1992-galileo-flies-by-earth-twice",
-      "desc": "On Oct. 18, 1989, the Galileo spacecraft launched aboard Space Shuttle Atlantis, the first step in its journey to Jupiter. Although the original plan for Galileo had been a direct path to the gas giant, the booster that would have powered that journey was canceled after the Challenger disaster, due ",
-      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0014d7c0d300b8c2",
-      "title": "Future NASA missions face safety and success risks after Goddard cuts, report says",
-      "link": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
-      "desc": "A congressionally mandated assessment warns that workforce reductions and accelerated campus consolidation have weakened NASA Goddard's scientific and technical capabilities.",
-      "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     }
