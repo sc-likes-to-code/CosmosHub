@@ -1,8 +1,173 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T22:42:38.111Z",
+  "generatedAt": "2026-12-22T10:40:07.177Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001bd425a5acdd9a",
+      "title": "Why Parasitic Space Aliens Could Be The Real Grinches",
+      "link": "https://www.universetoday.com/articles/why-parasitic-space-aliens-could-be-the-real-grinches",
+      "desc": "Predatory space aliens could represent a particularly malevolent form of Christmas Grinch if evolutionary biology is a guide.",
+      "pubDate": "Tue, 22 Dec 2026 09:17:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0012939cb7697ed2",
+      "title": "Across the Lagoon",
+      "link": "https://www.astronomy.com/picture-of-the-day/photo/across-the-lagoon",
+      "desc": "Aquib Ali Ansari, taken from Jaipur, India The Lagoon (M8) and Trifid (M20) nebulae are stellar nurseries in Sagittarius, about 4,300 and 4,100 light-years away, respectively. Shooting with a dual-narrowband filter from heavily light-polluted city skies, the imager captured the glow from hydrogen ga",
+      "pubDate": "Tue, 22 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000ea7623685725a",
+      "title": "The Sky Today on Tuesday, December 22: Venus stands north of Zubenelgenubi",
+      "link": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-22-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 21: Welcome winter Bright Venus, now in Libra, stands 3° north of the Balance’s alpha star this morning. Called Zubenelgenubi, this 3rd-magnitude star was once envisioned (along with nearby Beta [β] Librae, Zubenes",
+      "pubDate": "Tue, 22 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000979606f40a1b3",
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia",
+      "desc": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+      "pubDate": "Tue, 22 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000b8e2b798ee2a6",
+      "title": "NASA working to fix faulty cooling unit on the International Space Station",
+      "link": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+      "desc": "One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.",
+      "pubDate": "Tue, 22 Dec 2026 02:49:33 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001a28b91272c57d",
+      "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
+      "link": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
+      "desc": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic reionization.",
+      "pubDate": "Tue, 22 Dec 2026 00:33:48 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00184998e976f470",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
+      "desc": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our ",
+      "pubDate": "Mon, 21 Dec 2026 23:43:48 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001d3b0d43ca0e4f",
+      "title": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
+      "link": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch",
+      "desc": "The 16th flight of SpaceX’s Starship lifted off almost on time today from Starbase, Texas for a planned 22 hour mission orbiting Earth. Flight 16 is the third Starship to […]",
+      "pubDate": "Mon, 21 Dec 2026 22:43:02 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "0018ac03635ddc39",
+      "title": "Samples Suggest that Meteorite IM1 was Part of an Interstellar Object",
+      "link": "https://www.universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object",
+      "desc": "Researchers with the Galileo Project at Harvard University have found unusually large isotopic anomalies in sub-millimeter spherules recovered from the Pacific Ocean near the site of the first reported interstellar meteor, IM1 (CNEOS 2014–01–08). The findings provide evidence for a possible extrasol",
+      "pubDate": "Mon, 21 Dec 2026 22:31:53 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0011ebb74ced8402",
       "title": "NASA Awards Contracts to Expand Moon Base Development",
@@ -92,6 +257,43 @@
         "tags": [
           "NASA",
           "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0012da1ea42264c7",
+      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+      "link": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+      "desc": "SpaceX's enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time.",
+      "pubDate": "Tue, 22 Dec 2026 02:23:27 EST",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000aac44ccd65691",
+      "title": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
+      "link": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
+      "desc": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
+      "pubDate": "Mon, 21 Dec 2026 20:35:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
           "Science"
         ]
       }
@@ -523,25 +725,6 @@
       }
     },
     {
-      "id": "0001af1ab7b06f71",
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
-      "desc": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
-      "pubDate": "Mon, 21 Dec 2026 05:05:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "000505c0a5da6cd1",
       "title": "A revolution in exoplanet direct imaging",
       "link": "https://phys.org/news/2026-12-revolution-exoplanet-imaging.html",
@@ -819,7 +1002,7 @@
     },
     {
       "id": "000ccb6d9cb5420c",
-      "title": "SpaceX Starship Flight 16 live updates: Starship deploys all 24 Starlink V3 satellites, passes orbital check",
+      "title": "SpaceX Starship Flight 16 live updates: Starship Flight 16 coasting in orbit after Starlink satellite deployment",
       "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
       "desc": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
       "pubDate": "Sat, 19 Dec 2026 15:41:30 +0000",
@@ -2108,9 +2291,9 @@
     },
     {
       "id": "000ad51b184a167a",
-      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit on Dec. 21: Watch it live",
+      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit on Dec. 22: Watch it live",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
-      "desc": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit on Monday evening (Dec. 21), and you can watch the action live.",
+      "desc": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit on Tuesday evening (Dec. 22), and you can watch the action live.",
       "pubDate": "Thu, 17 Dec 2026 17:29:07 +0000",
       "category": "Space Industry & Policy",
       "source": {
@@ -9097,193 +9280,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "0017c143e74c37a8",
-      "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-      "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale",
-      "desc": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […]\nThe post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
-      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
-        ]
-      }
-    },
-    {
-      "id": "00008fedee50cfb6",
-      "title": "Dec. 9, 1978: The Pioneer Venus Multiprobe reaches Venus",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-9-1978-the-pioneer-venus-multiprobe-reaches-venus",
-      "desc": "With five different components, the Pioneer Venus Multiprobe mission’s goal was to collect and return data on the venusian atmosphere and the planet’s habitability. The Large Probe featured a suite of seven instruments in a pressurized container, including a mass spectrometer, a gas chromatograph, a",
-      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0002676966122255",
-      "title": "Rogue moons: The next frontier of habitability?",
-      "link": "https://phys.org/news/2026-12-rogue-moons-frontier-habitability.html",
-      "desc": "Rogue or free-floating planets (FFPs) are planets that roam interstellar space and are not attached to any solar system. Astronomers think many of them are ejected early in a solar system's life, when planets are still forming and shifting around. Researchers have pondered how they might be habitabl",
-      "pubDate": "Wed, 09 Dec 2026 19:20:04 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000f54e3f36fbcfd",
-      "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
-      "link": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
-      "desc": "After more than 25 years in orbit around the Red Planet, NASA's Mars Odyssey orbiter has officially ended its mission due to hardware malfunctions.",
-      "pubDate": "Wed, 09 Dec 2026 13:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001fc3c5c032be79",
-      "title": "Satellite data reveals a 'somber milestone' about Earth's climate – is it too late? 'It's really the survival of humanity that's at stake'",
-      "link": "https://www.space.com/science/climate-change/satellite-data-reveals-a-somber-milestone-about-earths-climate-is-it-too-late-its-really-the-survival-of-humanity-thats-at-stake",
-      "desc": "Earth's climate has reached a somber milestone,  but is it too late for humanity to turn things around?",
-      "pubDate": "Wed, 09 Dec 2026 12:55:11 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00103566ba3bda31",
-      "title": "Radio telescopes catch plasma clumps colliding in a black hole jet",
-      "link": "https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html",
-      "desc": "An international research team from Japan, South Korea, China, Russia, and Italy has observed a faster clump of plasma catching up with a slower one in the jet of the active galaxy 3C 111, accompanied by an increase in radio brightness. Collisions of this kind have long been predicted theoretically,",
-      "pubDate": "Wed, 09 Dec 2026 16:40:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0017f49595b56047",
-      "title": "How matter moves around a neutron star's powerful magnetic field",
-      "link": "https://phys.org/news/2026-12-neutron-star-powerful-magnetic-field.html",
-      "desc": "A research group led by Toshihiro Takagi (Ehime University), in collaboration with Megumi Shidatsu (Ehime University), Motoki Nakajima (Nihon University), Mutsumi Sugizaki (Kanazawa University) and Tatehiro Mihara (RIKEN), has reported new observational results on 1A 1118-61, an X-ray binary in the ",
-      "pubDate": "Wed, 09 Dec 2026 13:00:06 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000df2ad774780f3",
-      "title": "3D models of star pairs hint at a break with Newtonian gravity, raising questions about dark matter",
-      "link": "https://phys.org/news/2026-12-3d-star-pairs-hint-newtonian.html",
-      "desc": "An international team of astronomers and astrophysicists has announced a new, definite detection of a gravitational anomaly at ultralow accelerations (less than about one-billionth of a meter per second squared) in a paper published in The Astrophysical Journal.",
-      "pubDate": "Wed, 09 Dec 2026 11:50:04 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000ad868670a0f00",
-      "title": "Hunting for Hidden Fires in the Amazon",
-      "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
-      "desc": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
-      "pubDate": "Wed, 09 Dec 2026 05:01:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000c844a59284a59",
-      "title": "House and Senate Committees Release New NASA Authorization Bill",
-      "link": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill",
-      "desc": "The House and Senate committees that oversee NASA released the final text of a new 2026 NASA authorization bill today. The bipartisan bill reaffirms support for the Artemis program to […]",
-      "pubDate": "Wed, 09 Dec 2026 04:31:48 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
         ]
       }
     }
