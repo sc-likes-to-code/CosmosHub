@@ -1,8 +1,357 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T10:40:07.177Z",
+  "generatedAt": "2026-12-22T20:57:57.052Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000c3ba26b953a83",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
+      "desc": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generat",
+      "pubDate": "Tue, 22 Dec 2026 20:29:55 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000ef5c678651b0b",
+      "title": "NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base",
+      "link": "https://www.universetoday.com/articles/nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for-their-moon-base",
+      "desc": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
+      "pubDate": "Tue, 22 Dec 2026 20:09:32 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000f68cb91582b30",
+      "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
+      "link": "https://www.jpl.nasa.gov/news/nasas-voyager-1-returns-science-data-to-earth-again",
+      "desc": "The spacecraft is transmitting data from its science instruments after pausing in November.",
+      "pubDate": "Tue, 22 Dec 2026 12:00:00 -0800",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA JPL",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "JPL",
+          "Missions"
+        ]
+      }
+    },
+    {
+      "id": "00141c4551724696",
+      "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
+      "link": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
+      "desc": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about the past and soon-to-be-future of command and control, with a focus on the moon.",
+      "pubDate": "Tue, 22 Dec 2026 19:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0003af3700faea52",
+      "title": "On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test reentry vehicle concepts",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026",
+      "desc": "On Dec. 22, 1966, the strange HL-10 Lifting Body took its first flight over the California desert. Here's why it mattered.",
+      "pubDate": "Tue, 22 Dec 2026 18:16:43 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0005180eecfbc4e4",
+      "title": "NASA’s Roman Coronagraph Achieves Key Goal",
+      "link": "https://www.jpl.nasa.gov/news/nasas-roman-coronagraph-achieves-key-goal",
+      "desc": "Scientists want to improve space-based coronagraph technology because it enables them to collect light directly from planets beyond our solar system in order to learn more about them.",
+      "pubDate": "Tue, 22 Dec 2026 10:00:00 -0800",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA JPL",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "JPL",
+          "Missions"
+        ]
+      }
+    },
+    {
+      "id": "0010aef4327ae380",
+      "title": "Italian startup Space Industries maps growth plans for new factory",
+      "link": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory",
+      "desc": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […]\nThe post Italian startup Space Industries maps growth plans for new factory appeared first on",
+      "pubDate": "Tue, 22 Dec 2026 17:24:28 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "000fd1dc1db64d00",
+      "title": "'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest trailer (video)",
+      "link": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-mocks-avengers-doomsday-and-infinity-vision-with-latest-trailer-video",
+      "desc": "\"We’re in the endgame now. Again.\"",
+      "pubDate": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0001c415bc7fa11f",
+      "title": "Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday'",
+      "link": "https://www.space.com/astronomy/dark-universe/lets-take-a-marvel-ous-journey-across-multiverse-science-for-avengers-doomsday",
+      "desc": "As the heroes of the Marvel Cinematic Universe have discovered, the multiverse is a fascinating but dangerous concept. Space.com takes you on a trip through the multiverse, exploring scientific concepts of other universes.",
+      "pubDate": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0006a59fe3aec8f5",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud",
+      "desc": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […",
+      "pubDate": "Tue, 22 Dec 2026 15:57:10 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0015d0aa19ec7947",
+      "title": "Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026",
+      "link": "https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026",
+      "desc": "NASA's Terra satellite captured its last image of Earth in this snapshot, which shows the Gulf Coast from the Texas Coastal Bend to the Mississippi River Delta.",
+      "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000a698121b05885",
+      "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+      "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat",
+      "desc": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […]\nThe post Sparkwing is ready for GEO:  First geostationary flight wing c",
+      "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpaceNews",
+        "key": "spacenews",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Industry",
+          "Policy",
+          "Launches"
+        ]
+      }
+    },
+    {
+      "id": "0014f90523dcdf86",
+      "title": "Top Skywatching Events for 2027",
+      "link": "https://www.universetoday.com/articles/top-skywatching-events-for-2027",
+      "desc": "Another exciting year of skywatching is upon us. Every year, we take a look ahead and distill the very best skywatching events coming up in the calendar year worldwide. It’s hard to believe: I’ve been doing this roundup now in one form or another since 2009. Eclipses, planetary action, and the explo",
+      "pubDate": "Tue, 22 Dec 2026 14:45:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Tue, 22 Dec 2026 14:44:53 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0009fa535785838d",
+      "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
+      "link": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
+      "desc": "The four astronauts of SpaceX's Crew-13 mission moved their Crew Dragon capsule to a different port at the ISS on Monday (Dec. 21) to make room for Boeing's Starliner spacecraft.",
+      "pubDate": "Tue, 22 Dec 2026 14:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0013fbdee2cdfb70",
+      "title": "Dec. 22, 2015: Falcon 9 launches",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-22-2015-falcon-9-launches",
+      "desc": "After a series of failed attempts and crashes, the launch of SpaceX’s Falcon 9 flight 20 on Dec. 22, 2015, was a success. In addition to lifting off and deploying 11 communications satellites into orbit, the rocket achieved a historic first when it returned to Earth in a controlled descent and lande",
+      "pubDate": "Tue, 22 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0017960a0ae30d9e",
+      "title": "This newly discovered ancient star is a mysterious Christmas present for astronomers",
+      "link": "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers",
+      "desc": "Astronomers have been given a mystery Christmas present to unwrap, in the form of a newly detected ancient star that could reveal how the first stars were born and how the universe evolved.",
+      "pubDate": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00080b8dcbeeb1fa",
+      "title": "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video)",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+      "desc": "SpaceX achieved a historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how it happened.",
+      "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0015a6d880750981",
+      "title": "How farming waste and fungi could help build habitats in outer space",
+      "link": "https://phys.org/news/2026-12-farming-fungi-habitats-outer-space.html",
+      "desc": "Waste from food crops grown in space could be combined with fungi to produce sustainable building materials on site on the moon or Mars, new research from the University of Technology Sydney (UTS) suggests.",
+      "pubDate": "Tue, 22 Dec 2026 15:20:08 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
     {
       "id": "001bd425a5acdd9a",
       "title": "Why Parasitic Space Aliens Could Be The Real Grinches",
@@ -58,6 +407,101 @@
       }
     },
     {
+      "id": "001590f2a0987de2",
+      "title": "Hundreds of radio-loud supermassive black hole candidates discovered in the early universe",
+      "link": "https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html",
+      "desc": "A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6 billion years after the Big Bang. By combining deep, wide-field optical images from the Subaru Telescope with observations from the U.S. radio telescope k",
+      "pubDate": "Tue, 22 Dec 2026 13:20:06 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000edc4b98ba253c",
+      "title": "New map of Lagoon Nebula solves decades-old cosmic mystery",
+      "link": "https://phys.org/news/2026-12-lagoon-nebula-decades-cosmic-mystery.html",
+      "desc": "New work from Universidad de Chile graduate student Amrita Singh has major implications for galaxy formation and evolution and resolves a longstanding astrophysical mystery about how to measure the chemical composition of the gas interspersed among stars within a galaxy.",
+      "pubDate": "Tue, 22 Dec 2026 13:00:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001066a6ba45b94e",
+      "title": "Reverse shocks may explain soft X-rays from a supernova",
+      "link": "https://phys.org/news/2026-12-reverse-soft-rays-supernova.html",
+      "desc": "The early emission from a supernova shock breakout offers a unique window into the final stages of a massive star's evolution. A research team led by Professor Li Zhuo from the Department of Astronomy at Peking University's School of Physics and the Kavli Institute for Astronomy and Astrophysics has",
+      "pubDate": "Tue, 22 Dec 2026 12:20:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001d8c40908b0849",
+      "title": "Why parasitic space aliens could be the real Grinches",
+      "link": "https://phys.org/news/2026-12-parasitic-space-aliens-real-grinches.html",
+      "desc": "Unlike the Grinch, who stole Christmas yet had a Dickensian change of heart, predatory species of the sort that attacked Earth in Roland Emmerich's 1996 movie \"Independence Day\" were apex predators from space. Those nasty beasts had no concept of what anyone could loosely term empathy, much less \"go",
+      "pubDate": "Tue, 22 Dec 2026 12:00:08 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000c1bfcea10ed1e",
+      "title": "How NASA flies moon spacecraft for decades on 1 tank of fuel",
+      "link": "https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html",
+      "desc": "Nearly two decades into a mission planned to last only three years, NASA's LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the moon until about 2040.",
+      "pubDate": "Tue, 22 Dec 2026 10:40:03 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "000979606f40a1b3",
       "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia",
@@ -77,6 +521,43 @@
       }
     },
     {
+      "id": "001912b978ec7aaf",
+      "title": "Asteroid samples suggest half of Earth's mercury came from the outer solar system",
+      "link": "https://phys.org/news/2026-12-asteroid-samples-earth-mercury-outer.html",
+      "desc": "Most of the rock that built Earth came from the inner solar system. Yet material from much farther out could have supplied roughly half of Earth's mercury, new simulations suggest.",
+      "pubDate": "Tue, 22 Dec 2026 09:40:06 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000f010f78fcf9c0",
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+      "desc": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+      "pubDate": "Tue, 22 Dec 2026 08:59:40 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "000b8e2b798ee2a6",
       "title": "NASA working to fix faulty cooling unit on the International Space Station",
       "link": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
@@ -91,6 +572,43 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "0005d58af5a9a67d",
+      "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
+      "desc": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two black holes merge, unevenly emitted gravitational waves can propel the resulting b",
+      "pubDate": "Tue, 22 Dec 2026 08:00:35 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000ac4eddf7d7c62",
+      "title": "Euclid spots 10 possible new stellar streams in the Milky Way halo",
+      "link": "https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html",
+      "desc": "When a small galaxy or a globular cluster of stars orbits a large galaxy, the larger galaxy's gravity slowly pulls the smaller object apart, and its stars get strung out into a long, thin trail called a stellar stream. Astronomers have identified 10 new candidate stellar streams in the Milky Way's h",
+      "pubDate": "Tue, 22 Dec 2026 08:00:06 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -156,6 +674,24 @@
       "link": "https://www.universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object",
       "desc": "Researchers with the Galileo Project at Harvard University have found unusually large isotopic anomalies in sub-millimeter spherules recovered from the Pacific Ocean near the site of the first reported interstellar meteor, IM1 (CNEOS 2014–01–08). The findings provide evidence for a possible extrasol",
       "pubDate": "Mon, 21 Dec 2026 22:31:53 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000aac44ccd65691",
+      "title": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
+      "link": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
+      "desc": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
+      "pubDate": "Mon, 21 Dec 2026 22:30:00 +0000",
       "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Universe Today",
@@ -277,24 +813,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "000aac44ccd65691",
-      "title": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
-      "link": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
-      "desc": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
-      "pubDate": "Mon, 21 Dec 2026 20:35:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     },
@@ -462,24 +980,6 @@
           "NASA",
           "JPL",
           "Missions"
-        ]
-      }
-    },
-    {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Mon, 21 Dec 2026 15:32:21 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     },
@@ -1001,9 +1501,9 @@
       }
     },
     {
-      "id": "000ccb6d9cb5420c",
-      "title": "SpaceX Starship Flight 16 live updates: Starship Flight 16 coasting in orbit after Starlink satellite deployment",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
+      "id": "00135664d9c6df8c",
+      "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! Starship landing nails 'holy grail of rocketry'",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "desc": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
       "pubDate": "Sat, 19 Dec 2026 15:41:30 +0000",
       "category": "Space Industry & Policy",
@@ -2291,7 +2791,7 @@
     },
     {
       "id": "000ad51b184a167a",
-      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit on Dec. 22: Watch it live",
+      "title": "Watch a powerful Ariane 6 rocket launch a European weather satellite to orbit today after delays",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
       "desc": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit on Tuesday evening (Dec. 22), and you can watch the action live.",
       "pubDate": "Thu, 17 Dec 2026 17:29:07 +0000",
@@ -8778,508 +9278,6 @@
           "NASA",
           "Space",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "001486c49a03e68a",
-      "title": "NASA’s IMAP Takes Its Turn in the Spotlight, Reveals New Structures in the Heliosphere",
-      "link": "https://www.universetoday.com/articles/nasas-imap-takes-its-turn-in-the-spotlight-reveals-new-structures-in-the-heliosphere",
-      "desc": "NASA launched the Interstellar Mapping and Acceleration Probe (IMAP) to study the Sun's heliosphere in greater detail than ever. It's predecessor the Interstellar Boundary Explorer (IBEX) accomplished a lot, but IMAP provides more detailed observations across a greater energy range. It's already sho",
-      "pubDate": "Wed, 09 Dec 2026 22:37:40 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001cc3049e954672",
-      "title": "'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video)",
-      "link": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video",
-      "desc": "\"It does feel like we could really win an award with this one\"",
-      "pubDate": "Wed, 09 Dec 2026 22:37:30 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000190c201077643",
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract",
-      "desc": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Ba",
-      "pubDate": "Wed, 09 Dec 2026 21:58:09 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0016e2267f959971",
-      "title": "Gas found in youngest 'dead' galaxy deepens mystery of why it stopped forming stars",
-      "link": "https://phys.org/news/2026-12-gas-youngest-dead-galaxy-deepens.html",
-      "desc": "Astronomers have discovered that a galaxy that shut down when the universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, y",
-      "pubDate": "Thu, 10 Dec 2026 03:00:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001184687e1595a9",
-      "title": "On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026",
-      "desc": "On Dec. 9, 2006, the first-ever Swedish astronaut launched to the International Space Station. Here's why it mattered.",
-      "pubDate": "Wed, 09 Dec 2026 21:03:22 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00040a1ae06ba1ef",
-      "title": "NASA and Italian Space Agency Partner to Build and Launch Lunar Base Habitat",
-      "link": "https://www.universetoday.com/articles/nasa-and-italian-space-agency-partner-to-build-and-launch-lunar-base-habitat",
-      "desc": "NASA Administrator Jared Isaacman and Italian Space Agency (ASI) Special Commissioner/Ambassador Mario Cospito have signed an agreement on Dec. 8th, 2026, to build and launch the Multi-Purpose Habitation module to the lunar surface.",
-      "pubDate": "Wed, 09 Dec 2026 20:55:21 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001fb9da9017d5e6",
-      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-      "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
-      "desc": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
-      "pubDate": "Wed, 09 Dec 2026 20:41:16 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0016fa9a1fd9f9f0",
-      "title": "SpaceGodzilla strikes Earth in bombastic 1st trailer for 'Godzilla x Kong: Supernova' (video)",
-      "link": "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video",
-      "desc": "\"If this is what I fear it is, nothing will survive\"",
-      "pubDate": "Wed, 09 Dec 2026 20:07:34 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0003f6ef940aeb0f",
-      "title": "NASA taps Italian Space Agency to build Moon Base habitat module",
-      "link": "https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module",
-      "desc": "Italy has signed on to contribute a habitat module to NASA's Moon Base in exchange for astronaut seats. Meanwhile, ESA is reviewing its past Gateway commitments.",
-      "pubDate": "Wed, 09 Dec 2026 20:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0018dbd384bb1231",
-      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test",
-      "desc": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. Th",
-      "pubDate": "Wed, 09 Dec 2026 19:47:42 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00176299c4425ce7",
-      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-      "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
-      "desc": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of a",
-      "pubDate": "Wed, 09 Dec 2026 19:46:11 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0003a41cf7b760ea",
-      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-      "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson",
-      "desc": "The future of space exploration is taking shape in Houston.   The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.  The institute is the first build",
-      "pubDate": "Wed, 09 Dec 2026 19:26:45 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00046e1a0e93f55b",
-      "title": "Senate Releases CR, NDAA, as Deadline Looms",
-      "link": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms",
-      "desc": "Last night the Senate Appropriations Committee released its version of a Continuing Resolution (CR) to keep the government operating after the current CR expires on Friday. Later in the evening, […]",
-      "pubDate": "Wed, 09 Dec 2026 19:24:12 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
-        ]
-      }
-    },
-    {
-      "id": "0004623c40d4e042",
-      "title": "A Colorful View from the International Space Station",
-      "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station",
-      "desc": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NAS",
-      "pubDate": "Wed, 09 Dec 2026 18:50:48 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001f4090cf3f6e51",
-      "title": "'Magic: The Gathering' and 'Star Wars' will unite for an epic trading card crossover in 2027 (video)",
-      "link": "https://www.space.com/entertainment/magic-the-gathering-and-star-wars-will-unite-for-an-epic-trading-card-crossover-in-2027-video",
-      "desc": "Two entertainment titans team up just in time for \"Star Wars\"' 50th anniversary party.",
-      "pubDate": "Wed, 09 Dec 2026 18:37:46 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000ca5e20142ea8c",
-      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-      "link": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies",
-      "desc": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment o",
-      "pubDate": "Wed, 09 Dec 2026 18:14:54 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0012a599d77ad3f4",
-      "title": "Finding the gaps in space situational awareness",
-      "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness",
-      "desc": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […]\nThe post Finding the gaps in space situational awareness appeared first on SpaceNews.",
-      "pubDate": "Wed, 09 Dec 2026 18:01:26 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpaceNews",
-        "key": "spacenews",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Industry",
-          "Policy",
-          "Launches"
-        ]
-      }
-    },
-    {
-      "id": "001808bf876e931a",
-      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-      "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
-      "desc": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using ",
-      "pubDate": "Wed, 09 Dec 2026 17:33:54 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000f2aae8e963bed",
-      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-      "link": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
-      "desc": "The giant orbiter tested some of its science instruments and employed an engineering sensor for a unique purpose while using Earth’s gravity to slingshot toward its destination.",
-      "pubDate": "Wed, 09 Dec 2026 09:30:00 -0800",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA JPL",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "JPL",
-          "Missions"
-        ]
-      }
-    },
-    {
-      "id": "000772dabf61184d",
-      "title": "2 orbiters of European-Japanese BepiColombo mission separate at Mercury",
-      "link": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
-      "desc": "The two spacecraft that comprise the BepiColombo mission separated in orbit around Mercury today (Dec. 9), marking another big milestone for the European-Japanese project.",
-      "pubDate": "Wed, 09 Dec 2026 17:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00172b8317799e55",
-      "title": "Rogue Moons: The Next Frontier of Habitability?",
-      "link": "https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability",
-      "desc": "The Milky Way could host billions of free-floating or rogue planets. They're ejected by planet-planet scattering early in a solar system's life. Researchers have shown that some of them can hold onto their moons when ejected. New research shows how some of these moons could have liquid oceans under ",
-      "pubDate": "Wed, 09 Dec 2026 16:18:29 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0004f760c05371e6",
-      "title": "NASA's EXCITE balloon mission ready for Antarctic flight",
-      "link": "https://phys.org/news/2026-12-nasa-balloon-mission-ready-antarctic.html",
-      "desc": "NASA's EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission has completed preparations for a multiday flight from Antarctica to study the atmospheres of exoplanets, or worlds beyond our solar system. It will launch during NASA's austral summer 2026–2027 Antarctica Long-Duration B",
-      "pubDate": "Wed, 09 Dec 2026 21:20:04 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00181e97347f81ec",
-      "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-      "link": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight",
-      "desc": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
-      "pubDate": "Wed, 09 Dec 2026 15:37:07 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000d157f335c48a4",
-      "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
-      "link": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system",
-      "desc": "Using the James Webb Space Telescope, astronomers may have discovered three newborn exomoons around a Jupiter-sized world in the Orion Nebula.",
-      "pubDate": "Wed, 09 Dec 2026 15:18:55 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0011bb64abcfe438",
-      "title": "Spacecraft snaps a selfie with Mercury's north pole | Space photo of the day for Dec. 9, 2026",
-      "link": "https://www.space.com/astronomy/mercury/spacecraft-snaps-a-selfie-with-mercurys-north-pole-space-photo-of-the-day-for-dec-9-2026",
-      "desc": "BepiColombo snapped a selfie above Mercury's northern pole region on January 8, 2025.",
-      "pubDate": "Wed, 09 Dec 2026 15:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001de54b978b92c6",
-      "title": "Webb survey spots unexpected flares on young worlds and three possible moons",
-      "link": "https://phys.org/news/2026-12-webb-survey-unexpected-flares-young.html",
-      "desc": "Young planets across the galaxy harbor important clues to how different types of planets form and evolve—clues that could help us better understand our own solar system's history. Previously, however, astronomers were constrained to spotting and studying these planets one system at a time.",
-      "pubDate": "Wed, 09 Dec 2026 20:00:06 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000603c921a54e2f",
-      "title": "Moroccan meteorite hints at how water-bearing asteroids formed their own heavy carbon",
-      "link": "https://phys.org/news/2026-12-moroccan-meteorite-hints-asteroids-heavy.html",
-      "desc": "A meteorite that landed in a Moroccan desert two years ago has revealed new insights into how water and carbon—including unusually heavy carbon that scientists often use to track biological processes—changed over time inside the asteroids that may have brought them to Earth, a new Yale-led study fin",
-      "pubDate": "Wed, 09 Dec 2026 19:50:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     }
