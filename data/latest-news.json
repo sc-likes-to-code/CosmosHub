@@ -1,8 +1,1125 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T20:57:57.052Z",
+  "generatedAt": "2026-12-23T10:42:48.335Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0002c46df61a79d2",
+      "title": "The Sky Today on Wednesday, December 23: December’s Full Cold Super Moon shines",
+      "link": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-23-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 22: Venus stands north of Zubenelgenubi Full Moon occurs at 8:28 P.M. EST this evening. The December Full Moon is also known as the Cold Moon, and this particular Full Moon is also a Super Moon, which happens when ",
+      "pubDate": "Wed, 23 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001c7026a1334811",
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7",
+      "desc": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation ",
+      "pubDate": "Wed, 23 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0013fba72a6bbc07",
+      "title": "A dynamical-system approach to relativistic magnetic reconnection with pair production",
+      "link": "https://arxiv.org/abs/2612.31554",
+      "desc": "arXiv:2612.31554v1 Announce Type: new \nAbstract: Context. Photon--photon pair production in relativistic magnetic reconnection can enrich the plasma with secondary pairs and regulate its magnetization. While previous studies have provided valuable insight into this self-regulation, a more complete c",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00165a0052fe9812",
+      "title": "Accretion, Diffusion and Re-Accretion by the White Dwarfs in Dwarf Novae Below the CV Period Gap",
+      "link": "https://arxiv.org/abs/2612.31593",
+      "desc": "arXiv:2612.31593v1 Announce Type: new \nAbstract: Using reliable CV white dwarf masses and surface temperatures made possible by Gaia parallaxes, we have examined the N/C anomaly and suprasolar metal abundances detected in the gas accreting onto the CV white dwarfs from the Roche lobe-filling M dwarf",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00170bf113f69a78",
+      "title": "Assessing the robustness of dark siren $H_0$ measurements: galaxy likelihood modelling and population dependent selection effects",
+      "link": "https://arxiv.org/abs/2612.31473",
+      "desc": "arXiv:2612.31473v1 Announce Type: new \nAbstract: Gravitational wave (GW) dark standard sirens provide an independent approach to measuring the Hubble constant ($H_0$) by statistically marginalizing over potential host galaxies within the GW localization volume. The resulting constraints may be limit",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001c3ef9a2ed81eb",
+      "title": "Average solar active region: II. Extrapolated magnetic field and response of the atmosphere",
+      "link": "https://arxiv.org/abs/2612.31684",
+      "desc": "arXiv:2612.31684v1 Announce Type: new \nAbstract: Context: Solar active regions (ARs) are the main sites of concentrated magnetic energy and enhanced atmospheric emission, but their 3D coronal magnetic field cannot be routinely measured directly. Ensemble averaging suppresses individual variability a",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0012319820867391",
+      "title": "Bayesian inference of multifrequency dust polarisation maps with scattering transform statistics",
+      "link": "https://arxiv.org/abs/2612.31707",
+      "desc": "arXiv:2612.31707v1 Announce Type: new \nAbstract: Spatial variations of the polarised dust spectral energy distribution (SED) are a major concern for the search for primordial cosmic microwave background (CMB) $B$-modes, as they could be misinterpreted as a cosmological signal. These variations are h",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000cbf3d8cb4fb68",
+      "title": "Comment on \"Analytical fits to the synchrotron functions\"",
+      "link": "https://arxiv.org/abs/2612.31605",
+      "desc": "arXiv:2612.31605v1 Announce Type: new \nAbstract: Accurate and computationally efficient evaluation of the synchrotron functions $F(x)$ and $G(x)$ is essential for modeling synchrotron radiation in astrophysical applications. We revisit the useful analytical approximations introduced by Fouka and Oui",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0016c145eb250545",
+      "title": "Comparing the Standards of Evidence for Recent Life Detection Claims",
+      "link": "https://arxiv.org/abs/2612.31440",
+      "desc": "arXiv:2612.31440v1 Announce Type: new \nAbstract: This paper applies the five questions of the standards of evidence framework developed by Meadows et al. (2022) to eleven biosignature and technosignature claims made between 1906 and 2024. None of the eleven claims has ruled out abiotic sources or be",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0017da01281285bd",
+      "title": "Competition between slantwise convection and baroclinic eddies in icy moon oceans: the role of ice shell thickness gradients",
+      "link": "https://arxiv.org/abs/2612.31828",
+      "desc": "arXiv:2612.31828v1 Announce Type: new \nAbstract: Observing icy moon oceans is challenging because they are hidden beneath thick ice shells. Previous modeling studies of ocean circulation have focused on two major processes: slantwise convection driven by bottom heating and baroclinic eddies driven b",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001c2e191996c4b5",
+      "title": "Constraints on the Radial Distribution of Dark Matter from Gaia DR4 Asteroid Orbits",
+      "link": "https://arxiv.org/abs/2612.31722",
+      "desc": "arXiv:2612.31722v1 Announce Type: new \nAbstract: We use 79,363 transits of 1,777 asteroids observed by Gaia to constrain the radial distribution of dark matter (DM). For a uniform density, our nominal one-sided $95\\%$ upper limit is $8.90 \\times 10^{-15}$ kg m$^{-3}$. This is $1.66 \\times 10^{7}$ ti",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001a8a4e8f981487",
+      "title": "Continuum reverberation mapping of active galactic nuclei with Gaia DR4. Photometric and spectroscopic constraints on accretion-disc sizes",
+      "link": "https://arxiv.org/abs/2612.32335",
+      "desc": "arXiv:2612.32335v1 Announce Type: new \nAbstract: Continuum reverberation mapping of active galactic nuclei (AGN) often yields accretion-disc sizes larger than predicted by the standard thin-disc model. Emission lines and other reprocessed emission in broad photometric bands complicate the interpreta",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0002e2df2a27d31d",
+      "title": "Discovery of a compact 12,000 solar mass perturber in a quasar lens",
+      "link": "https://arxiv.org/abs/2612.31505",
+      "desc": "arXiv:2612.31505v1 Announce Type: new \nAbstract: The universe is expected to be filled with dark objects that interact with their surroundings primarily through gravity. This includes dark matter halos that host all massive galaxies in the universe, and free-floating intermediate mass black holes. O",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00132b2bae13fca0",
+      "title": "Edge-on outer orbits of Gaia DR4 eclipsing binaries, confirmed as tertiaries by ZTF and TESS eclipse timing",
+      "link": "https://arxiv.org/abs/2612.32025",
+      "desc": "arXiv:2612.32025v1 Announce Type: new \nAbstract: An eclipsing inner binary is seen nearly edge-on. If the outer orbits of compact triples are aligned with their inner orbits, the outer orbits of eclipsing binaries should therefore also be seen edge-on more often than random orientations predict. We ",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001c5a9c92415f67",
+      "title": "Effect of Light-Travel Delay on the Emission from the Twisted Relativistic Jets",
+      "link": "https://arxiv.org/abs/2612.31858",
+      "desc": "arXiv:2612.31858v1 Announce Type: new \nAbstract: Relativistic radiative transfer calculations often adopt the so-called fast-light approximation, in which the fluid is frozen during photon propagation. This approximation can alter the predicted variability when the light-crossing and fluid-evolution",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00075242dd15b5d8",
+      "title": "Features of the solar minimum 24/25 in the evolution of coronal holes",
+      "link": "https://arxiv.org/abs/2612.31725",
+      "desc": "arXiv:2612.31725v1 Announce Type: new \nAbstract: We present a study of the evolution of two types of coronal holes (CHs) in the solar minimum of 24/25, which was preceded by a prolonged minimum of 23/24 and a weak 24 solar cycle. The goal of the study is to clarify whether the behavior of CHs during",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000edb067d09e747",
+      "title": "Flash spectroscopy of three Type II-P supernovae: pre-supernova mass loss from partially stripped progenitors",
+      "link": "https://arxiv.org/abs/2612.31582",
+      "desc": "arXiv:2612.31582v1 Announce Type: new \nAbstract: How envelope stripping affects mass loss shortly before core collapse remains uncertain. Early flash-ionisation lines in Type II supernovae (SNe) trace recently lost material, whereas the plateau light curve probes the hydrogen-rich envelope retained ",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00015201340804cf",
+      "title": "Gaia time-series astrometry of the Beta Pictoris system",
+      "link": "https://arxiv.org/abs/2612.31651",
+      "desc": "arXiv:2612.31651v1 Announce Type: new \nAbstract: Gaia Data Release 4 enables the detection of nearby exoplanets through their stars' reflex motion with unprecedented precision and on an unprecedented scale. We have analyzed Gaia's newly released time-series astrometry of the $\\beta$ Pictoris system ",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0007324f3a5e4529",
+      "title": "Gravitational Waves, Neutrinos and Light Curves of Black Hole Supernovae",
+      "link": "https://arxiv.org/abs/2612.32351",
+      "desc": "arXiv:2612.32351v1 Announce Type: new \nAbstract: Multidimensional core-collapse simulations that follow the explosion for several seconds increasingly find black hole supernovae (BHSNe), in which the proto-neutron star (PNS) collapses to a black hole (BH) while the explosion is still developing. We ",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001ed8d525939dd8",
+      "title": "HEDRA I: Universal descriptions for ingredients of the Halo modEl based on the Depletion RAdius",
+      "link": "https://arxiv.org/abs/2612.31921",
+      "desc": "arXiv:2612.31921v1 Announce Type: new \nAbstract: Recent works have demonstrated that extending the halo boundary to a dynamically motivated radius, such as the depletion radius, could result in a more concise and physical halo model of the large-scale structure, overcoming the halo exclusion issue i",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001a3ec8c7e0c9a7",
+      "title": "HEDRA II: accurate predictions of halo and matter clustering across redshifts and cosmologies based on a physical halo model",
+      "link": "https://arxiv.org/abs/2612.31932",
+      "desc": "arXiv:2612.31932v1 Announce Type: new \nAbstract: We present HEDRA, a physical Halo modEl based on the Depletion RAdius, designed to accurately predict the matter and halo auto-power spectra and the halo--matter cross-power spectrum across a broad range of $w_0w_a{\\rm CDM}+\\Sigma m_{\\rm \\nu}$ cosmolo",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00149385870b8dda",
+      "title": "How is the Neptune Desert Populated? Insights from 20 Newly Validated Planets",
+      "link": "https://arxiv.org/abs/2612.31483",
+      "desc": "arXiv:2612.31483v1 Announce Type: new \nAbstract: Neptune-sized planets on close-in orbits are notably rare, a distinctive gap known as the ``Neptune desert.\" Recent observational and theoretical work suggests that the desert may be populated with stripped cores of Jovian-mass progenitors that underw",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00057852bef93b8e",
+      "title": "Improving Distances to Binary Millisecond Pulsars with Gaia Data Release 4",
+      "link": "https://arxiv.org/abs/2612.31509",
+      "desc": "arXiv:2612.31509v1 Announce Type: new \nAbstract: We use Gaia Data Release 4 (DR4) astrometry of binary companions to measure distances to 17 pulsars, 11 of which rely on Gaia parallaxes alone. Expanding our previous search from 65 to 1006 pulsars, we identify 33 candidate optical counterparts. We re",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00097b75a50fe66a",
+      "title": "Interpreting the Diffuse Supernova Neutrino Background Signal: Flux and Spectral Hardness",
+      "link": "https://arxiv.org/abs/2612.32422",
+      "desc": "arXiv:2612.32422v1 Announce Type: new \nAbstract: The diffuse supernova neutrino background (DSNB) probes stellar core collapses across cosmic history. Motivated by the recent Super-Kamiokande (SK) DSNB indication, we investigate systematically how the DSNB input ingredients shape the DSNB. We explor",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001b191995043776",
+      "title": "Ionospheric response to the February 2026 X8.1/X8.3 solar flare: Multi-instrument observations from ground-based ionosondes, GNSS dTEC, and assessment of operational D-RAP 2.0",
+      "link": "https://arxiv.org/abs/2612.31844",
+      "desc": "arXiv:2612.31844v1 Announce Type: new \nAbstract: The 1 February 2026 GOES-18 X8.1/X8.3 solar flare (23:57:49 UTC peak) produced altitude-stratified perturbations across the sunlit ionosphere. Using global GNSS detrended TEC (dTEC) grids (3,912 Japan and 750 Australia peak cells), 18 ionosondes, and ",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000a27d0c167928d",
+      "title": "It takes two to broaden: Close pairs in Gaia DR4 epoch images - Relative astrometry and flux ratios below 250 mas",
+      "link": "https://arxiv.org/abs/2612.32202",
+      "desc": "arXiv:2612.32202v1 Announce Type: new \nAbstract: An unresolved binary looks broader when Gaia scans along the line joining the two stars than when it scans across it. The epoch images published for the first time in Gaia Data Release 4 (DR4) allow us to measure this broadening directly. Few binaries",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001135419152969d",
+      "title": "Nancy Grace Roman Space Telescope: A First Look at the Number Density of Little Red Dots at $z\\approx 2.2$ and 1.6",
+      "link": "https://arxiv.org/abs/2612.31550",
+      "desc": "arXiv:2612.31550v1 Announce Type: new \nAbstract: Little Red Dots (LRDs) are one of the most surprising discoveries from the James Webb Space Telescope. They are abundant at $z\\sim4$--8 but seem to decline in number density towards low redshifts. The decline, however, is not yet well quantified becau",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0017b12238bfa412",
+      "title": "Near-Infrared Combination Bands of Cosmic Fullerenes: C60/C70 Contributions in Tc 1 and Implications for Other Sources",
+      "link": "https://arxiv.org/abs/2612.31951",
+      "desc": "arXiv:2612.31951v1 Announce Type: new \nAbstract: Recent JWST/NIRSpec observations of Tc 1 have revealed near-infrared (3.3-5.2 micrometer) emission features attributed to C60 anharmonic combination bands, raising questions about their vibrational cooling mechanisms and possible contributions from C7",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0009a1266d4ec24f",
+      "title": "Observationally Inferred Velocity-Dependent J-Factors of the Milky Way Halo for Dark Matter Indirect Detection",
+      "link": "https://arxiv.org/abs/2612.31732",
+      "desc": "arXiv:2612.31732v1 Announce Type: new \nAbstract: The spatial distribution of gamma rays from dark matter (DM) annihilation is usually assumed to follow an astrophysical $J$-factor which is usually assumed to depend on the square of the density distribution of dark matter along the line-of-sight, whi",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000fdb909177b996",
+      "title": "On the nature of the transient gamma-ray source associated with a protostar",
+      "link": "https://arxiv.org/abs/2612.31574",
+      "desc": "arXiv:2612.31574v1 Announce Type: new \nAbstract: Recently, gamma-ray emission detected by Fermi-LAT was reported positionally coincident with the star-forming region NGC 2071 IR. The high-energy radiation was claimed to be associated with mega-flares known to occur in protostars. The source, detecte",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0009f17b4801d5fe",
+      "title": "Oscillon Decay via Kinetic Coupling after E-model $\\alpha$-attractor Inflation",
+      "link": "https://arxiv.org/abs/2612.31464",
+      "desc": "arXiv:2612.31464v1 Announce Type: new \nAbstract: We study post-inflationary oscillon dynamics in an E-model $\\alpha$-attractor scenario in which the inflaton is kinetically coupled to an ultralight axion. We perform nonlinear three-dimensional lattice simulations using GABE to investigate how this i",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001c5d0a94c1c6b2",
+      "title": "Persistence of Warm Dark Matter Signatures in $z=6$ Quasar Proximity Zones in a Photoheated Intergalactic Medium",
+      "link": "https://arxiv.org/abs/2612.31493",
+      "desc": "arXiv:2612.31493v1 Announce Type: new \nAbstract: The Ly$\\alpha$ forest provides some of the strongest astrophysical constraints on warm dark matter (WDM), whose free streaming suppresses small-scale structure. Although higher redshifts may offer greater sensitivity to this suppression, the intergala",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000482bd86088739",
+      "title": "Probing magnetar central engines in short GRBs through fallback accretion and extended X-ray emission",
+      "link": "https://arxiv.org/abs/2612.31965",
+      "desc": "arXiv:2612.31965v1 Announce Type: new \nAbstract: Short gamma-ray bursts (sGRBs) are associated with compact binary mergers, as confirmed by the joint detection of GW 170817 and GRB 170817A. However, the nature of the post-merger remnant remains uncertain, with possible outcomes ranging from prompt b",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0014bf0042f7e1aa",
+      "title": "Quasiperiodic Magnetic Reconnection Causing Quasiperiodic Pulsations of Solar Flares",
+      "link": "https://arxiv.org/abs/2612.31911",
+      "desc": "arXiv:2612.31911v1 Announce Type: new \nAbstract: Context. Quasiperiodic pulsations (QPPs) of flares, manifested as oscillatory fluctuations in light curves, represent a ubiquitous feature of flare-associated energy release; however, the physical mechanisms responsible for their generation remain a s",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0010ced5ca881f66",
+      "title": "Real-space convolution for precision cosmology",
+      "link": "https://arxiv.org/abs/2612.31535",
+      "desc": "arXiv:2612.31535v1 Announce Type: new \nAbstract: Next-generation cosmic microwave background (CMB) experiments aim to measure the tensor-to-scalar ratio $r$ with an uncertainty of about $10^{-3}$ or below. A detection at this level has to be validated with simulations, which require an accurate mode",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0005345eab6460d8",
+      "title": "Scattering Can Mimic a Deficit of Halo Gas in Fast Radio Burst Surveys",
+      "link": "https://arxiv.org/abs/2612.32251",
+      "desc": "arXiv:2612.32251v1 Announce Type: new \nAbstract: Fast radio bursts (FRBs) probe ionized gas in galaxy halos through their dispersion measures (DMs). Hot gas can supply most of the halo DM, while small-scale electron density fluctuations in cool clouds scatter the pulses. Where the phases overlap in ",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0012488388eae736",
+      "title": "Schr\\\"{o}dinger's Alarming Phenomenon",
+      "link": "https://arxiv.org/abs/2612.31588",
+      "desc": "arXiv:2612.31588v1 Announce Type: new \nAbstract: In this paper we present a discussion of the 1939 paper by Erwin Schr\\\"odinger in which, for the first time, the phenomenon of particle production caused by the expansion of the Universe is proposed. We review the paper both in the context of 1939 phy",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001af5951dff49a1",
+      "title": "SN 2025bco: A luminous, slowly evolving Type IIn supernova with long-lived hydrogen emission",
+      "link": "https://arxiv.org/abs/2612.31568",
+      "desc": "arXiv:2612.31568v1 Announce Type: new \nAbstract: Type IIn supernovae (SNe IIn) derive a substantial fraction of their luminosity from the interaction of the ejecta with dense, hydrogen-rich circumstellar material (CSM), thereby probing enhanced pre-supernova mass loss. We study SN 2025bco and its CS",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0008828ff51ab247",
+      "title": "SN 2025cfc: A Type IIP supernova in UGC 5695 with dense circumstellar medium",
+      "link": "https://arxiv.org/abs/2612.31564",
+      "desc": "arXiv:2612.31564v1 Announce Type: new \nAbstract: Type IIP supernovae (SNe IIP) are among the most common core-collapse supernovae (CCSNe). They are widely believed to originate from red supergiants (RSGs), some of which may shed substantial material and form a circumstellar medium (CSM) during the l",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00108e69d2d1bfa6",
+      "title": "SN 2025gvs: A short-plateau Type IIP supernova from a low-mass red supergiant progenitor",
+      "link": "https://arxiv.org/abs/2612.31583",
+      "desc": "arXiv:2612.31583v1 Announce Type: new \nAbstract: We present optical photometric and spectroscopic observations of the Type IIP supernova (SN) 2025gvs. Its light curves in most red optical bands show a two-stage rise, with the $R$ band reaching a peak absolute magnitude of $M_R=-17.59$ mag about 40 d",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001ee39cf436d598",
+      "title": "SN 2025mqc: A Rapidly Evolving Type Ic Supernova Powered by Circumstellar Interaction and Radioactive Decay",
+      "link": "https://arxiv.org/abs/2612.31534",
+      "desc": "arXiv:2612.31534v1 Announce Type: new \nAbstract: The light curves of stripped-envelope supernovae (SESNe) are usually attributed to the radioactive decay of $^{56}$Ni. Some SESNe, however, evolve too rapidly to be explained by radioactive heating alone, and other power sources, such as interaction w",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000896a6d0bb610a",
+      "title": "Spatial Offsets between X-ray and TeV Emission from a Single Pulsar-Injected Electron Population in Magnetic-Mirage Halos",
+      "link": "https://arxiv.org/abs/2612.32133",
+      "desc": "arXiv:2612.32133v1 Announce Type: new \nAbstract: Spatially offset or multipeaked gamma-ray emission can complicate the association of an extended source with a nearby pulsar. Building on the magnetic-mirage framework for anisotropic transport and projection, we test whether a single pulsar-injected ",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00101efff8677efc",
+      "title": "Spectroscopic and JWST analysis of the acetylene isotopologe $^{13}$CCH$_2$",
+      "link": "https://arxiv.org/abs/2612.32327",
+      "desc": "arXiv:2612.32327v1 Announce Type: new \nAbstract: Mid-infrared spectra of disks around very low mass stars taken with the James Webb Space Telescope are rich in hydrocarbon emission features. High column densities of species like acetylene and its isotopologue 13CCH2 have been identified. However, th",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0016f1ac212d8c3c",
+      "title": "The Atacama Cosmology Telescope: Multi-year Light Curves of Millimetre-Bright Variable Sources with Sub-Week Cadences",
+      "link": "https://arxiv.org/abs/2612.31655",
+      "desc": "arXiv:2612.31655v1 Announce Type: new \nAbstract: We present multi-year millimetre (mm) light curves for 205 bright, compact sources observed by the Atacama Cosmology Telescope between 2013 and 2022 at 95, 147 and 225 GHz, with a minimum sampling cadence of one day. 90\\% of the sources are cross-matc",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00107809c5fda908",
+      "title": "The Dynamic Radio Sky of Post-starburst Galaxies Revealed by VLASS",
+      "link": "https://arxiv.org/abs/2612.31539",
+      "desc": "arXiv:2612.31539v1 Announce Type: new \nAbstract: Large radio surveys provide a powerful view of the dynamic radio sky, enabling studies of accretion, jet evolution, and transient phenomena. Post-starburst (PSB) galaxies are important laboratories as they are thought to be a transitional phase betwee",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001cba40900a86b8",
+      "title": "The Effect of Numerical Discretization on Dissipation Scales in Ideal Magnetohydrodynamic Turbulence Simulations",
+      "link": "https://arxiv.org/abs/2612.31861",
+      "desc": "arXiv:2612.31861v1 Announce Type: new \nAbstract: Magnetized turbulence is ubiquitous throughout astrophysical and terrestrial plasmas, and yet our understanding of its most basic form, ideal magnetohydrodynamic (MHD) turbulence, remains far from complete. A central challenge lies in characterizing e",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000ef5533954d13b",
+      "title": "The Gaia DR4 View of the Field Star Rotation Gap",
+      "link": "https://arxiv.org/abs/2612.31764",
+      "desc": "arXiv:2612.31764v1 Announce Type: new \nAbstract: Surface rotation via starspot modulations contains information about the ages of stars, since stars have long been thought to steadily lose angular momentum over time. The field of \"gyrochronology\", calibrated through benchmark open clusters, has reve",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0016e0d70ed74ef0",
+      "title": "The Galactic Fossil Record of Neutron Star Mergers: Mapping $r$-process Enrichment from Stars to Planetary Systems",
+      "link": "https://arxiv.org/abs/2612.31760",
+      "desc": "arXiv:2612.31760v1 Announce Type: new \nAbstract: The present-day distribution of $r$-process elements in the Milky Way records not only their nucleosynthetic origin, but also their transport, mixing, and redistribution during Galactic assembly. We use the cosmological Milky Way simulation {\\tt Eris}",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "000abf8342c55544",
+      "title": "The Land of Confusion: A Missing Record of Asteroid Breakups",
+      "link": "https://arxiv.org/abs/2612.31543",
+      "desc": "arXiv:2612.31543v1 Announce Type: new \nAbstract: A collisional family is a collection of sizable asteroid fragments produced by a large-scale collision between asteroids. Prior works cataloged 335 notable collisional families in the main asteroid belt. This record is known to be incomplete because m",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00048a133e80be52",
+      "title": "The SOPHIE search for northern extrasolar planets XX. 70 companions characterised around 65 stars: new giant planets, brown-dwarfs and binaries, four stellar triples and a two-planet system",
+      "link": "https://arxiv.org/abs/2612.31727",
+      "desc": "arXiv:2612.31727v1 Announce Type: new \nAbstract: The characterisation of exoplanet populations, linked to exosystems formation and evolution processes, is affected by observational and instrumental biases; the gathering of the most complete samples of exoplanets in defined volumes allows overcoming ",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "0006e9a632a43678",
+      "title": "Tip/tilt from Laser Guide Stars by Curvature Integration Based on a Multi-Layer Frozen-Flow Decomposition",
+      "link": "https://arxiv.org/abs/2612.31429",
+      "desc": "arXiv:2612.31429v1 Announce Type: new \nAbstract: Laser guide stars (LGS) cannot measure the atmospheric tip/tilt (TT). TRUFFLE (Tip/tilt Reconstruction from Upwind Frozen-Flow Leading Edges) recovers it from TT-free LGS wavefront-sensor data: after a frozen-flow decomposition into translating layers",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "00074f2d16d04700",
+      "title": "XRISM reveals line-of-sight sloshing of the intracluster medium around the cool core at rest in the Ophiuchus galaxy cluster",
+      "link": "https://arxiv.org/abs/2612.31484",
+      "desc": "arXiv:2612.31484v1 Announce Type: new \nAbstract: We present XRISM Resolve observations of the Ophiuchus galaxy cluster covering the cool core and the surrounding intracluster medium (ICM) out to ~ 160 kpc, combining a new north-western pointing with the central and south-eastern pointings. We fitted",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ArXiv Astronomy",
+        "key": "arxiv",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "Astronomy",
+          "Research",
+          "Papers"
+        ]
+      }
+    },
+    {
+      "id": "001d7eb1543f05ad",
+      "title": "Sudden ISS Cooling Loop Failure Prompts At Least Two EVAs This Week",
+      "link": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week",
+      "desc": "NASA is getting ready for at least two and possibly three spacewalks to fix yesterday’s sudden failure of an external cooling loop on the International Space Station. The first Extravehicular […]",
+      "pubDate": "Tue, 22 Dec 2026 23:20:54 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "0010478d741a449a",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+      "desc": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, ap",
+      "pubDate": "Tue, 22 Dec 2026 22:28:49 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00148dd79a219091",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+      "desc": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate",
+      "pubDate": "Tue, 22 Dec 2026 21:57:06 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00114f5a7e19346c",
+      "title": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
+      "link": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
+      "desc": "SpaceX claimed the \"holy grail of rocketry\" after capturing a Starship upper stage as well as a Super Heavy booster. The successful catch of the upper stage by mechanical arms at the company's Texas launch tower marked the first time that all major elements of an orbital launch system have been reco",
+      "pubDate": "Tue, 22 Dec 2026 21:30:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0002fbc09247b974",
+      "title": "Starship Demonstrates Full Reusability on Flight 16",
+      "link": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16",
+      "desc": "SpaceX’s 16th Starship flight demonstrated full reusability for the first time with both the Booster and Ship returning to the launch tower at Starbase, TX. Segments of other rockets, including […]",
+      "pubDate": "Tue, 22 Dec 2026 21:09:42 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
+    {
+      "id": "000f3b59b04d1776",
+      "title": "'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times",
+      "link": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times",
+      "desc": "In a complicated world, the morally gray 'Dune' is the ideal space opera for now",
+      "pubDate": "Tue, 22 Dec 2026 21:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00110e0678957690",
+      "title": "Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission",
+      "link": "https://www.universetoday.com/articles/scientists-release-first-3d-images-of-solar-wind",
+      "desc": "New visuals from NASA’s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission are making the solar wind visible through novel, three-dimensional imaging produced by the Southwest Research Institute (SwRI).",
+      "pubDate": "Tue, 22 Dec 2026 20:58:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000c3ba26b953a83",
       "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
@@ -19,6 +1136,25 @@
           "NASA",
           "Space",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "000f68cb91582b30",
+      "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
+      "link": "https://www.jpl.nasa.gov/news/nasas-voyager-1-returns-science-data-to-earth-again",
+      "desc": "The spacecraft is transmitting data from its science instruments after pausing in November.",
+      "pubDate": "Tue, 22 Dec 2026 12:15:00 -0800",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA JPL",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "JPL",
+          "Missions"
         ]
       }
     },
@@ -41,21 +1177,21 @@
       }
     },
     {
-      "id": "000f68cb91582b30",
-      "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
-      "link": "https://www.jpl.nasa.gov/news/nasas-voyager-1-returns-science-data-to-earth-again",
-      "desc": "The spacecraft is transmitting data from its science instruments after pausing in November.",
-      "pubDate": "Tue, 22 Dec 2026 12:00:00 -0800",
-      "category": "Missions & Exploration",
+      "id": "0011b82d7be6d32a",
+      "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
+      "link": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
+      "desc": "SpaceX's Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability.",
+      "pubDate": "Wed, 23 Dec 2026 01:07:50 EST",
+      "category": "Space Industry & Policy",
       "source": {
-        "name": "NASA JPL",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
         "tags": [
-          "NASA",
-          "JPL",
-          "Missions"
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -189,6 +1325,25 @@
       }
     },
     {
+      "id": "0007e77641fff0d9",
+      "title": "Cosmic dust's journey from near the sun to interstellar space",
+      "link": "https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html",
+      "desc": "ASTERISC, the second 3U CubeSat mission of the Planetary Exploration Research Center (PERC) at Chiba Institute of Technology, successfully detected dust particles in Earth orbit using a film-type dust detector we developed. The detected particles are consistent with β-meteoroids—dust particles drive",
+      "pubDate": "Tue, 22 Dec 2026 21:20:01 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "0015d0aa19ec7947",
       "title": "Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026",
       "link": "https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026",
@@ -298,6 +1453,25 @@
       }
     },
     {
+      "id": "000e9739cb525417",
+      "title": "Giant galaxies may grow in popcorn-like bursts, radio images suggest",
+      "link": "https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html",
+      "desc": "An international team of astronomers, led by emeritus professor George Miley of Leiden Observatory, has discovered that large galaxies grow in bursts. In a paper published in Astronomy & Astrophysics, they compare these growth spurts to popcorn popping.",
+      "pubDate": "Tue, 22 Dec 2026 18:40:04 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "0017960a0ae30d9e",
       "title": "This newly discovered ancient star is a mysterious Christmas present for astronomers",
       "link": "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers",
@@ -312,6 +1486,63 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "0011d33aa64a6fdd",
+      "title": "Gravitational wave simulations can now start with chosen energy and angular momentum",
+      "link": "https://phys.org/news/2026-12-gravitational-simulations-chosen-energy-angular.html",
+      "desc": "Numerical studies of gravitational waves from binary black holes are unthinkable without using suitable initial data. These are constructed by solving a complicated nonlinear system of equations: the constraint equations, which form part of Einstein's equations. Researchers of the Gravitational Phys",
+      "pubDate": "Tue, 22 Dec 2026 18:20:02 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "0004e2dd1949b892",
+      "title": "Originally designed for Arecibo, radio instrument finds a new home at Hat Creek observatory",
+      "link": "https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html",
+      "desc": "A radio astronomy instrument originally developed for the Arecibo Observatory in Puerto Rico has found a new home at the SETI Institute's Hat Creek Radio Observatory (HCRO) in Northern California. The Advanced L-Band Phased Array Camera for Astronomy (ALPACA) is designed to expand scientists' abilit",
+      "pubDate": "Tue, 22 Dec 2026 16:50:03 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000ca451a234201a",
+      "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
+      "link": "https://phys.org/news/2026-12-samples-meteorite-im1-interstellar.html",
+      "desc": "The Galileo Project, an international scientific initiative co-founded by Professor Avi Loeb and Frank H. Laukien in 2021, has announced new results from the study of meteorite CNEOS 2014-01-08 (IM1). In June 2023, an expedition (led by Loeb and coordinated by Rob McCallum of EYOS Expeditions) trave",
+      "pubDate": "Tue, 22 Dec 2026 16:40:06 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -498,25 +1729,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "000979606f40a1b3",
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia",
-      "desc": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
-      "pubDate": "Tue, 22 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -1502,9 +2714,9 @@
     },
     {
       "id": "00135664d9c6df8c",
-      "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! Starship landing nails 'holy grail of rocketry'",
+      "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success",
       "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "desc": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
+      "desc": "Follow live updates as SpaceX attempts for Starship Flight 16 test flight with the first double landings.",
       "pubDate": "Sat, 19 Dec 2026 15:41:30 +0000",
       "category": "Space Industry & Policy",
       "source": {
@@ -8067,1217 +9279,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "001ed58236dd350c",
-      "title": "Deep-space first: Hera asteroid mission learns to fly itself",
-      "link": "https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html",
-      "desc": "In a first for any European deep-space mission, the European Space Agency's Hera asteroid spacecraft fired its thrusters to change its course with no supervision from ground control on Earth, using its own cameras to compute and perform the maneuver.",
-      "pubDate": "Thu, 10 Dec 2026 16:00:13 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00194940f82a3a9a",
-      "title": "Growing food on the moon and Mars could be harder than expected",
-      "link": "https://phys.org/news/2026-12-food-moon-mars-harder.html",
-      "desc": "As NASA's Artemis program lays the foundations for a sustained human presence on the moon, one challenge looms surprisingly large: dinner.",
-      "pubDate": "Thu, 10 Dec 2026 15:20:01 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0018bab6b27c8477",
-      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-      "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-      "desc": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace",
-      "pubDate": "Thu, 10 Dec 2026 10:40:00 +0100",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "ESA",
-        "key": "esa",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "ESA",
-          "Europe",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000f25def05681f8",
-      "title": "Enigmatic Planetary Nebulae Remain Key To Milky Way’s Chemical Enrichment",
-      "link": "https://www.universetoday.com/articles/enigmatic-planetary-nebulae-remain-key-to-milky-ways-chemical-enrichment",
-      "desc": "Ubiquitous in all cosmic directions, quirky planetary nebulae are likely key to the chemical evolution of the universe.",
-      "pubDate": "Thu, 10 Dec 2026 09:08:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00159cb7312a25e3",
-      "title": "Bubbling over",
-      "link": "https://www.astronomy.com/picture-of-the-day/photo/bubbling-over",
-      "desc": "Andrei Pleskatsevich from Minsk, Belarus Several famed deep-sky objects fill this wide-field vista straddling the border of Cassiopeia and Cepheus. The Bubble Nebula (NGC 7635), top center, is a shell of gas blown by a hot, massive star’s winds, roughly 9,000 light-years away. The Lobster Claw Nebul",
-      "pubDate": "Thu, 10 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001f0475bd63f038",
-      "title": "Latest updates: BepiColombo's arrival at Mercury",
-      "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-      "desc": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-      "pubDate": "Thu, 10 Dec 2026 10:00:00 +0100",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "ESA",
-        "key": "esa",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "ESA",
-          "Europe",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00120ef97e95e6a0",
-      "title": "Interstellar comet 3I/ATLAS reflects light like some of our solar system's oldest meteorites",
-      "link": "https://phys.org/news/2026-12-interstellar-comet-3iatlas-solar-oldest.html",
-      "desc": "Comet 3I/ATLAS is the third confirmed interstellar object to visit our solar system. It is a celestial body that formed in another region of the Milky Way and arrived here after wandering among the stars for billions of years. It was visible from Earth between July and November 2025, generating sign",
-      "pubDate": "Thu, 10 Dec 2026 13:00:04 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000a27f279c163be",
-      "title": "Milky Way's superbubbles may explain the Radcliffe Wave and help sculpt our galaxy",
-      "link": "https://phys.org/news/2026-12-milky-superbubbles-radcliffe-sculpt-galaxy.html",
-      "desc": "From our vantage point inside the Milky Way, it is hard to study how the galaxy is structured. However, astronomers have identified areas where winds and supernova explosions from massive stars have carved out cavities in the interstellar gas and swept the surrounding material into dense shells. Now",
-      "pubDate": "Thu, 10 Dec 2026 12:30:04 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000ed7f91871f9a4",
-      "title": "Scientists release first 3D images of the solar wind from NASA's PUNCH mission",
-      "link": "https://phys.org/news/2026-12-scientists-3d-images-solar-nasa.html",
-      "desc": "New visuals from NASA's Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission are making the solar wind visible through novel three-dimensional imaging produced by Southwest Research Institute (SwRI). The latest 3D data reveal polarized light from the solar wind itself, which extends from ",
-      "pubDate": "Thu, 10 Dec 2026 12:00:07 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000afca053f7b184",
-      "title": "Newly discovered giant radio bubbles shed light on origin of odd radio circles",
-      "link": "https://phys.org/news/2026-12-newly-giant-radio-odd-circles.html",
-      "desc": "Researchers at the Shanghai Astronomical Observatory (SHAO) of the Chinese Academy of Sciences have discovered a pair of giant radio bubbles with low surface brightness in 944 MHz continuum data collected with the Australian Square Kilometer Array Pathfinder (ASKAP) as part of the Evolutionary Map o",
-      "pubDate": "Thu, 10 Dec 2026 11:40:14 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0008d5bf25b61db4",
-      "title": "A Wet Turnaround for the Four Corners",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
-      "desc": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-      "pubDate": "Thu, 10 Dec 2026 05:01:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0001f6defd8cc6bd",
-      "title": "3D Model Spectra of White Dwarfs Accreting Planetary Debris",
-      "link": "https://arxiv.org/abs/2612.14858",
-      "desc": "arXiv:2612.14858v1 Announce Type: new \nAbstract: Metal-polluted white dwarf atmospheres enable the inference of the bulk chemical composition of rocky exoplanetary debris. However, current studies using one dimensional (1D) model atmospheres based on the mixing-length theory may not accurately repro",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00131faed5a6dc8f",
-      "title": "A Multi-Wavelength Correlation Study of Rotation-Powered Pulsars and Their Nebulae",
-      "link": "https://arxiv.org/abs/2612.14675",
-      "desc": "arXiv:2612.14675v1 Announce Type: new \nAbstract: We present an X-ray spectral catalog of 77 rotation-powered pulsars (RPPs) and their associated pulsar wind nebulae (PWNe), and perform a multi-wavelength correlation study. We analyzed the archival X-ray data for 76 RPP systems, adopting high-precisi",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0019bb419c114a76",
-      "title": "A Transformer for Wide-Field Star Identification and Astrometric Initialization",
-      "link": "https://arxiv.org/abs/2612.14579",
-      "desc": "arXiv:2612.14579v1 Announce Type: new \nAbstract: Astrometric Initialization requires reliable associations between detected stars and catalog sources, which is challenging for wide-angle images with unknown camera characteristics and pointing. In this work, we develop a fast learned front-end for Wo",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000d45157a56f04d",
-      "title": "Anisotropy of dark matter profiles as a function of galaxy surface brightness: predictions from hydrodynamical simulations",
-      "link": "https://arxiv.org/abs/2612.13836",
-      "desc": "arXiv:2612.13836v1 Announce Type: new \nAbstract: We use IllustrisTNG and EAGLE simulations to derive the predictions of the projected mass distribution of galaxy haloes oriented with respect to the galaxy plane of rotation, which can be directly tested in lensing observations. We find that haloes an",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001f46406f71ed2a",
-      "title": "AT 2026lck: A New Galactic Recurrent Nova",
-      "link": "https://arxiv.org/abs/2612.13832",
-      "desc": "arXiv:2612.13832v1 Announce Type: new \nAbstract: We present the discovery of AT 2026lck, a new Galactic recurrent nova with eruptions in 2026 and 2017, and the first discovered solely in modern time-domain surveys. AT 2026lck is the eleventh observationally confirmed Galactic recurrent nova and the ",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001a1698fa4ea994",
-      "title": "Comment on \"No Significant Rotation of the Spiral Structure in the IM Lup Protoplanetary Disk\"",
-      "link": "https://arxiv.org/abs/2612.13800",
-      "desc": "arXiv:2612.13800v1 Announce Type: new \nAbstract: Time-domain analysis of protoplanetary disk structures provides insights into the physical processes operating in disks. Yoshida et al. (2025) reported the detection of winding motion of spiral structures in the dust continuum disk around IM Lup and f",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001eeb8442ca20ca",
-      "title": "Constraining the Transition from Neutron Star to Black Hole Formation",
-      "link": "https://arxiv.org/abs/2612.14157",
-      "desc": "arXiv:2612.14157v1 Announce Type: new \nAbstract: Features of the remnant population inferred from gravitational-wave (GW) observations inform our understanding of the formation mechanisms of black holes (BHs) and neutron stars (NSs) in binary mergers. In particular, the shape of the mass spectrum in",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0007d82d07cbe172",
-      "title": "Cosmic filament evolution on gigaparsec scales: the view from AbacusSummit",
-      "link": "https://arxiv.org/abs/2612.13824",
-      "desc": "arXiv:2612.13824v1 Announce Type: new \nAbstract: Cosmic filaments are challenging to identify and robustly characterize across cosmic time, thus limiting our ability to explore their potential as cosmological probes. Here, we characterize filament evolution in a $\\Lambda$CDM universe between $z=2.5$",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000b1c993d494643",
-      "title": "Cosmological Parameter Inference from Large-Scale Structure via Sparse Precision Matrices",
-      "link": "https://arxiv.org/abs/2612.14659",
-      "desc": "arXiv:2612.14659v1 Announce Type: new \nAbstract: Accurate estimation of covariance matrix and its inverse, precision matrix, requires a large number of mock realizations and is crucial in cosmological inference using large-scale structure (LSS), especially when the length of the data vector \\(p\\) is",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0015890bfe0e9d5a",
-      "title": "Deep sub-arcsecond wide-field LOFAR imaging of the Euclid Deep Field North",
-      "link": "https://arxiv.org/abs/2612.14781",
-      "desc": "arXiv:2612.14781v1 Announce Type: new \nAbstract: Here we release deep sub-arcsecond wide-field radio images of the Euclid Deep Field North (EDFN), based on 56 hours of LOw Frequency ARray (LOFAR) High-Band Antenna (HBA) observations in the 120-168 MHz band with baselines up to 1980 km. The highest r",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0005e9b3b10b7b2a",
-      "title": "Disk formation and the lifetime of stars hosting small black holes",
-      "link": "https://arxiv.org/abs/2612.13834",
-      "desc": "arXiv:2612.13834v1 Announce Type: new \nAbstract: We study accretion onto small black holes inside main-sequence stars, focusing on the role of stellar rotation. We first consider a static black hole at the center of the star. If microscopic viscosity is the only mechanism for angular momentum transp",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001046c65bac2642",
-      "title": "Do black holes form inside successful explosions? Late-time mid-infrared observations disfavor fallback in nearby Type II supernovae",
-      "link": "https://arxiv.org/abs/2612.13847",
-      "desc": "arXiv:2612.13847v1 Announce Type: new \nAbstract: Massive stars can end their lives in core-collapse supernovae (SNe), where neutrino-driven shocks eject the star's outer layers, or fail to, leading to complete progenitor infall and black hole (BH) formation. Between these, partial fallback is theori",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000d9759774161aa",
-      "title": "Dusty and Over-Pressured: High Radiation Pressures in Young, Massive Star Clusters in NGC 3256",
-      "link": "https://arxiv.org/abs/2612.13833",
-      "desc": "arXiv:2612.13833v1 Announce Type: new \nAbstract: Stellar feedback (e.g., radiation, stellar winds, photo-ionization, supernovae) sets star formation efficiencies, drives cloud dispersal, shapes cluster evolution, and is highly dependent on the local environment. We present the first cluster-scale me",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0016474001bee125",
-      "title": "Dusty filamentary structures and the millimeter excess emission at the crab nebula",
-      "link": "https://arxiv.org/abs/2612.13885",
-      "desc": "arXiv:2612.13885v1 Announce Type: new \nAbstract: We present a multi-wavelength polarimetric analysis of the Crab Nebula, focusing on the central dusty filamentary structures, the millimeter excess emission, and the Pulsar Wind Nebula (PWN), using polarimetric observational data from near-infrared to",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001e8038eabc3f1a",
-      "title": "EmberFlow: Extending ChronoFlow for M Dwarf Gyrochronology",
-      "link": "https://arxiv.org/abs/2612.14089",
-      "desc": "arXiv:2612.14089v1 Announce Type: new \nAbstract: Stars with convective envelopes lose angular momentum over time, which allows their rotation periods to be used as an age estimator via gyrochronology. For FGK stars older than ~100 Myr, this method is relatively precise. However, for M dwarfs there i",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000fd460bdad456b",
-      "title": "Euclid: Asteroid and comet detections from the Euclid Ecliptic Survey",
-      "link": "https://arxiv.org/abs/2612.13845",
-      "desc": "arXiv:2612.13845v1 Announce Type: new \nAbstract: Euclid spent a week in December 2023 observing the asteroid-rich ecliptic, which the Euclid Wide Survey avoids. We used the 149 visits of the Euclid Ecliptic Survey to test a StreakDet-based detection pipeline optimised on simulated images. In raw ima",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000e5a50f36c373a",
-      "title": "First evidence for a light axion-like particle in the CMB",
-      "link": "https://arxiv.org/abs/2612.14868",
-      "desc": "arXiv:2612.14868v1 Announce Type: new \nAbstract: We report the first-ever evidence for a light axion-like particle (ALP) in the cosmic microwave background (CMB) data. The spectral shape of the resonant conversion of CMB photons to ALPs is almost indistinguishable from the CMB temperature anisotropi",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0018073882889459",
-      "title": "Gaia Data Release 4: The parallax and 3D geometry of the Large Magellanic Cloud",
-      "link": "https://arxiv.org/abs/2612.14073",
-      "desc": "arXiv:2612.14073v1 Announce Type: new \nAbstract: Context. The astrometry of Gaia's fourth Data Release (GDR4) represents a major improvement, enabling a direct measurement of the parallax and the determination of the geometry of the Large Magellanic Cloud (LMC), a cornerstone of the distance scale.\n",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00019364004c9d31",
-      "title": "GLIMPSE-D: Both internal and environmental processes form the \"Bazaar\" Proto-BCG at $z=3.74$",
-      "link": "https://arxiv.org/abs/2612.13863",
-      "desc": "arXiv:2612.13863v1 Announce Type: new \nAbstract: Brightest cluster galaxies (BCGs) are thought to form most of their stars at $z>3$ in separate, gas-rich progenitors that later merge, yet few observations capture this short phase. We present \"The Bazaar\", a serendipitously discovered progenitor BCG ",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001d53838aac2360",
-      "title": "Iceline Enrichment and Shadow-Induced Cold Traps in Jupiter's Circumplanetary Disk",
-      "link": "https://arxiv.org/abs/2612.14767",
-      "desc": "arXiv:2612.14767v1 Announce Type: new \nAbstract: The Galilean satellites pronounced radial gradient in water content, from the nearly dry Io to the ice-rich Ganymede and Callisto, is widely thought to reflect primordial variations in the distribution of volatiles within Jupiter's circumplanetary dis",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0011a746687eaa88",
-      "title": "Investigating the dark matter halo-stellar disk shape correlation and its dependence on galaxy properties and environments using TNG50",
-      "link": "https://arxiv.org/abs/2612.14755",
-      "desc": "arXiv:2612.14755v1 Announce Type: new \nAbstract: We investigate the connection between dark matter halo shape and stellar disk shape for $1{,}614$ disk galaxies ($1{,}186$ isolated, $428$ merging or/and tidally interacting) at redshift $z=0$, using the cosmological magnetohydrodynamical TNG50 simula",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000b792641dd1bc3",
-      "title": "Machine learning methods for astronomical time series analysis",
-      "link": "https://arxiv.org/abs/2612.13838",
-      "desc": "arXiv:2612.13838v1 Announce Type: new \nAbstract: One way to understand and unveil the mysteries of the Universe is to observe the same set of sources several times. It has indeed proved to be very useful, as celestial sources can vary on time scales commensurate with human ones. In this review, we e",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0008dc252ae41e72",
-      "title": "MESS-LAMOST. I. Mass and flux ratios for 1237 double-lined spectroscopic binaries from LAMOST DR11",
-      "link": "https://arxiv.org/abs/2612.14055",
-      "desc": "arXiv:2612.14055v1 Announce Type: new \nAbstract: The Multi-Epoch Spectroscopic Solver (MESS) fits all spectra of a double-lined spectroscopic binary (SB2) candidate with a single pair of stellar templates and one flux-ratio coefficient, $\\alpha$, to derive the radial velocities (RVs) of the two comp",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00109ee5b72a0c1b",
-      "title": "Most radio galaxies never become extended",
-      "link": "https://arxiv.org/abs/2612.13850",
-      "desc": "arXiv:2612.13850v1 Announce Type: new \nAbstract: Whether there is an evolutionary relation between compact radio sources and extended ones is still an open question. Here we estimate the proportion of compact radio galaxies whose radio emission eventually extends beyond their host galaxies (and whic",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0017e1b3a6ba6582",
-      "title": "Multiwavelength constraints on a massive neutron star and its magnetosphere",
-      "link": "https://arxiv.org/abs/2612.13835",
-      "desc": "arXiv:2612.13835v1 Announce Type: new \nAbstract: Neutron-star cores reach densities where quantum chromodynamics may permit a phase transition to deconfined quark matter. Radius measurements at known masses, particularly for massive neutron stars, constrain the dense-matter equation of state and can",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00091de13aea98fb",
-      "title": "NGC 300 ULX-1, NICER Than Ever Before: A Reanalysis of an Ultraluminous X-ray Pulsar with NICER, its SCORPEON Background Model, and Swift",
-      "link": "https://arxiv.org/abs/2612.14061",
-      "desc": "arXiv:2612.14061v1 Announce Type: new \nAbstract: We present a reanalysis of 97 observations taken with NICER in 2018 of the ultraluminous X-ray pulsar NGC 300 ULX-1. We use the $\\texttt{SCORPEON}$ model for the NICER background spectrum, and also model the contribution of the nearby contaminant sour",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00003598fb017bcd",
-      "title": "No scattering substructure detected in RadioAstron observations of quasars 0657+172 and 2209+236",
-      "link": "https://arxiv.org/abs/2612.14105",
-      "desc": "arXiv:2612.14105v1 Announce Type: new \nAbstract: Context. Space-Earth very long baseline interferometry (VLBI) observations can resolve the scattering disk and directly detect refractive substructure, often called refractive noise, on the longest baselines. Because this signal can mimic intrinsic sm",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001e3f9860236ed1",
-      "title": "On growing massive black holes in VESTRAL: insights from high-$z$ galaxy formation simulations with a resolved interstellar medium",
-      "link": "https://arxiv.org/abs/2612.14071",
-      "desc": "arXiv:2612.14071v1 Announce Type: new \nAbstract: The existence of rapidly growing supermassive black holes (SMBHs) in the early Universe challenges our understanding of black hole accretion and its interplay with the galactic environment. We present new results from the VESTRAL suite of zoom-in cosm",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00022ba11024a5eb",
-      "title": "On the distances to the Galactic shell-like supernova remnants",
-      "link": "https://arxiv.org/abs/2612.14798",
-      "desc": "arXiv:2612.14798v1 Announce Type: new \nAbstract: Determining distances to Galactic supernova remnants (SNRs) is a highly demanding task, principally because radio astronomy techniques remain the main observational tool for exploring these objects. When an SNR is detected solely in the radio regime, ",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0000a89b80d7c1ac",
-      "title": "Pattern method for testing variability of physical constants",
-      "link": "https://arxiv.org/abs/2612.14548",
-      "desc": "arXiv:2612.14548v1 Announce Type: new \nAbstract: This paper presents a method for comparing identical molecular spectral line patterns that avoids the ambiguity associated with the choice of rest-frame reference frequencies when testing the Standard Model of particle physics through a search for spa",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001494623d43c911",
-      "title": "Polarization Calibration Tensions in Cosmic Birefringence Measurements Using the CMB",
-      "link": "https://arxiv.org/abs/2612.13768",
-      "desc": "arXiv:2612.13768v1 Announce Type: new \nAbstract: Cosmic birefringence has been reported with a statistical significance of $4.8\\sigma$ in a joint ACT and Planck analysis that calibrates Planck with Galactic dust and ACT with an optics model. In this work, instead of using Galactic dust, we transfer ",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001fafbc3dfc3328",
-      "title": "Probing Planets Around Fast Radio Burst Sources through Diffraction",
-      "link": "https://arxiv.org/abs/2612.14589",
-      "desc": "arXiv:2612.14589v1 Announce Type: new \nAbstract: Fast radio bursts (FRBs) are extragalactic coherent radio transients with very small emission sizes, which make them excellent probes of wave-optics phenomena during propagation. In this work, we investigate the diffraction of an FRB signal by an opaq",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001d066c71a23cb5",
-      "title": "Probing the Diffuse Gamma-Ray Background with Neural Posterior Estimation and AEGIS",
-      "link": "https://arxiv.org/abs/2612.14067",
-      "desc": "arXiv:2612.14067v1 Announce Type: new \nAbstract: We present a mock analysis of the diffuse gamma-ray background (DGRB) using neural posterior estimation (NPE), a form of simulation-based inference. The aim is to separate the contribution of unresolved point sources, here dark matter annihilation in ",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001c56fd8d22c60d",
-      "title": "Searches for Neutrino Emission from Galactic X-Ray Binaries with Twelve Years of IceCube Track and Cascade Data",
-      "link": "https://arxiv.org/abs/2612.14052",
-      "desc": "arXiv:2612.14052v1 Announce Type: new \nAbstract: Recently, the IceCube Neutrino Observatory has observed an excess of astrophysical neutrino emission from the Galactic plane. This signal indicates the presence of hadronic cosmic-ray accelerators in the Milky Way. X-ray binaries consist of stellar-ma",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000adafe20d9c0d5",
-      "title": "Storms are Brewing in Orion: Substellar Dipper Candidates in the Orion Nebula Cluster",
-      "link": "https://arxiv.org/abs/2612.13870",
-      "desc": "arXiv:2612.13870v1 Announce Type: new \nAbstract: We report on the results of a search for substellar dippers in the GO 8155 JWST/NIRCam Orion Nebula Cluster observations. Light curves for F250M (and F162M when available) were obtained by fitting a synthetic stPSF model to the time series of JWST ima",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000461e6d44fa0ea",
-      "title": "Synthetic Gaia DR4 Catalogs from Hydrodynamical Simulations",
-      "link": "https://arxiv.org/abs/2612.13932",
-      "desc": "arXiv:2612.13932v1 Announce Type: new \nAbstract: We present a complete pipeline for turning cosmological $N$-body simulations of Milky Way-like galaxies into realistic ${\\it Gaia}$ DR4 mock catalogs. Our pipeline consists of two main components: $\\texttt{GalaxyFlow2.0}$, which uses conditional flow ",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0010cfa2bd888338",
-      "title": "TESS Reveals the Scaling Between Planet Size and Stellar Mass at the Extremes of the Main Sequence",
-      "link": "https://arxiv.org/abs/2612.13843",
-      "desc": "arXiv:2612.13843v1 Announce Type: new \nAbstract: The relation between the sizes of planets and the masses of the stars they orbit provide key constraints on planet formation and evolution. Planets around more massive stars are expected to be more massive because they form in more massive discs, as i",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0005906e53223278",
-      "title": "The EDGE-CALIFA Survey: Linking Stellar Angular Momentum to the Molecular Gas Reservoir",
-      "link": "https://arxiv.org/abs/2612.14192",
-      "desc": "arXiv:2612.14192v1 Announce Type: new \nAbstract: Quiescent galaxies tend to have less molecular gas and less ordered stellar rotation than star-forming disks, yet it remains unclear how stellar angular momentum relates to gas mass, gas distribution, and star-formation efficiency. We measure $\\lambda",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001571df24bcdba0",
-      "title": "The Hot Neptune Initiative (HONEI) V: Three Hot Neptune Systems with Imaged Stellar Companions",
-      "link": "https://arxiv.org/abs/2612.13831",
-      "desc": "arXiv:2612.13831v1 Announce Type: new \nAbstract: Hot Neptune planets occupy a scarce but valuable portion of the exoplanet census. These intrinsically rare planets offer insights into the birth environments of close-in planets, as they are too massive to lose atmospheres to thermal escape, yet not m",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000e086e4ec50c49",
-      "title": "The Milky Way Rotation Curve from Non-Dirichlet General Relativity",
-      "link": "https://arxiv.org/abs/2612.13955",
-      "desc": "arXiv:2612.13955v1 Announce Type: new \nAbstract: We investigate the Milky Way galactic rotation curve within a non-Dirichlet formulation of general relativity (ND-GR) based on the Einstein-Hilbert (EH) action for finite timelike hypersurfaces. We retain the canonical momentum associated with the ind",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00157d43e1af4d28",
-      "title": "The MPIfR-MeerKAT Galactic Plane Survey III. Six pulsar discoveries in the Galactic Centre region at 2.4 GHz",
-      "link": "https://arxiv.org/abs/2612.13947",
-      "desc": "arXiv:2612.13947v1 Announce Type: new \nAbstract: In this paper, we report the discovery of six pulsars from a subset of the Max Planck Institute for Radio Astronomy MeerKAT Galactic plane Survey around the Galactic Centre (GC) at 2.4 GHz. All discoveries are isolated pulsars with spin periods betwee",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0015112569dfd8cf",
-      "title": "The Nova Population in Centaurus A: An Intrinsic Rate from Six New Discoveries with BlackGEM",
-      "link": "https://arxiv.org/abs/2612.14833",
-      "desc": "arXiv:2612.14833v1 Announce Type: new \nAbstract: The rate at which classical novae erupt in a galaxy is a direct tracer of its underlying accreting white dwarf population, encoding information about the host's stellar age, mass, and star formation history. Robust, spectroscopically classified nova r",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0010bde6cec79ad4",
-      "title": "Ultra compact dwarfs as tidal remnants of nucleated dwarf galaxies",
-      "link": "https://arxiv.org/abs/2612.13842",
-      "desc": "arXiv:2612.13842v1 Announce Type: new \nAbstract: The origin of ultra compact dwarfs ( UCDs: $M_*\\sim 10^6-10^8M_\\odot$, $R_h \\sim 10-50$ pc) remains an open question. The two most likely formation scenarios include the tidal evolution of a nucleated dwarf galaxy, and a monolithic scenario dominated ",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0007c1600c96a74e",
-      "title": "Unraveling the Day When Solar Wind Died: Insight From Global MHD Simulations",
-      "link": "https://arxiv.org/abs/2612.14453",
-      "desc": "arXiv:2612.14453v1 Announce Type: new \nAbstract: On 11 May 1999, the solar wind nearly vanished at L1, resulting in exceptionally low in situ plasma densities measured by the WIND and ACE spacecraft at L1. These unusually low densities, i.e., $<$ 1 $cm^{-3}$, persisted for more than a day. Previous ",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000b75fb89b3264b",
-      "title": "vortrace: Fast and Exact Projections through Voronoi Meshes",
-      "link": "https://arxiv.org/abs/2612.14110",
-      "desc": "arXiv:2612.14110v1 Announce Type: new \nAbstract: It is common to use a Voronoi mesh to represent a continuous distribution, for example in astrophysical fluid simulations. This approach has several attractive properties, such as the ability for the mesh to smoothly adapt its resolution and for the m",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0009a3ddd0db8c81",
-      "title": "Fake signs of life from faraway planets",
-      "link": "https://phys.org/news/2026-12-fake-life-faraway-planets.html",
-      "desc": "Only 40 light-years away, the TRAPPIST-1 system is considered prime real estate in the search for alien life. But a new UC Riverside study cautions that atmospheric signals from these Earth-sized planets could be bogus.",
-      "pubDate": "Thu, 10 Dec 2026 10:20:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00081379f93b29aa",
-      "title": "Astronomers discover the first known “disappearing planet”",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-      "desc": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets for",
-      "pubDate": "Thu, 10 Dec 2026 07:52:44 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001ad6fc6fbed809",
-      "title": "A lensed little red dot reveals a black hole wrapped in layers of gas",
-      "link": "https://phys.org/news/2026-12-lensed-red-dot-reveals-black.html",
-      "desc": "Little red dots, or LRDs, are a recently discovered population of tiny, very red objects. They behave unlike any known objects, and hence their nature is highly debated. Many astronomers suspect they are black holes wrapped in a thick cocoon of dense gas. Competing theories involve supermassive star",
-      "pubDate": "Thu, 10 Dec 2026 07:20:03 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00022e3428beba76",
-      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-      "desc": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial l",
-      "pubDate": "Thu, 10 Dec 2026 07:01:33 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0016aef938f58e14",
-      "title": "Massive galaxy groups stifle the flow of star-forming gas to their nearby, isolated neighbors",
-      "link": "https://phys.org/news/2026-12-massive-galaxy-groups-stifle-star.html",
-      "desc": "Galaxies are primarily understood in terms of the massive number of stars that define them. But equally important is their gas. The way the gas moves around inside galaxies and in and out of galaxies determines their star formation, and that movement is anything but straightforward.",
-      "pubDate": "Thu, 10 Dec 2026 06:40:04 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001376e2be7686db",
-      "title": "Atomic clocks in space could detect gravitational waves that current observatories miss",
-      "link": "https://phys.org/news/2026-12-atomic-clocks-space-gravitational-current.html",
-      "desc": "Microwave atomic clocks were once the world's best timekeepers and are still used to define the second to a precision of 1 part in 10 million billion—16 decimal places.",
-      "pubDate": "Thu, 10 Dec 2026 06:00:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001273e009e805bc",
-      "title": "Nearby Galaxies Present New Challenges for Dark Matter",
-      "link": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter",
-      "desc": "Galaxies appear to hold a surprise beneath their visible stars: their inner regions contain less dark matter than some of our most advanced simulations predict. A study of 136 nearby galaxies, involving the Instituto de Astrofísica de Canarias (IAC), reveals a discrepancy that grows more pronounced ",
-      "pubDate": "Wed, 09 Dec 2026 23:28:47 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0016d429709b4606",
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "link": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
-      "desc": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based",
-      "pubDate": "Wed, 09 Dec 2026 23:16:19 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     }
