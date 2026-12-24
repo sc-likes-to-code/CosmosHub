@@ -1,8 +1,100 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T20:51:27.020Z",
+  "generatedAt": "2026-12-24T10:50:19.043Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00014fc9b5aa0016",
+      "title": "The Sky Today on Thursday, December 24: Ganymede and Io race across Jupiter",
+      "link": "https://www.astronomy.com/observing/the-sky-today-thursday-december-24-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 23: December’s Full Cold Super Moon Jupiter’s moons kick off Christmas Eve with a dual transit, accompanied by a dual shadow transit. Make sure you’ve got your telescope trained on Jupiter as the 24th opens in the ",
+      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0002f316a8c30826",
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
+      "desc": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wr",
+      "pubDate": "Thu, 24 Dec 2026 05:05:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001324ea4bd0e66d",
+      "title": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
+      "link": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
+      "desc": "Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found to be deficient in Dark Matter. The finding offers new clues into how these unusual galaxies may have formed.",
+      "pubDate": "Thu, 24 Dec 2026 01:28:18 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000fe14e58b73b32",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
+      "desc": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and ",
+      "pubDate": "Wed, 23 Dec 2026 22:42:08 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001433501fac8daa",
+      "title": "Could Life Have Ever Existed on Venus?",
+      "link": "https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus",
+      "desc": "The three most likely places in the inner solar system for life to have formed are Venus, Earth, and Mars. Of the three, only Earth won the life sweepstakes (that we know of). Mars doesn't appear to have any life right now and the jury's still out on whether it had any in the past. Venus doesn't loo",
+      "pubDate": "Wed, 23 Dec 2026 22:22:50 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "00035da20e00dc65",
       "title": "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
@@ -352,6 +444,25 @@
       }
     },
     {
+      "id": "001f0475bd63f038",
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "desc": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
+      "pubDate": "Wed, 23 Dec 2026 10:00:00 +0100",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "ESA",
+        "key": "esa",
+        "badgeClass": "badge-esa",
+        "cardClass": "esa",
+        "tags": [
+          "ESA",
+          "Europe",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "0002c46df61a79d2",
       "title": "The Sky Today on Wednesday, December 23: December’s Full Cold Super Moon shines",
       "link": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-23-2026",
@@ -385,25 +496,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "001c7026a1334811",
-      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7",
-      "desc": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a ",
-      "pubDate": "Wed, 23 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -9188,96 +9280,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "000d4a8f970114d7",
-      "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
-      "desc": "SpaceX wants to start launching its Starship megarocket more than 10,000 times per year by 2030, a bold cadence that the company says won't interfere with air travel.",
-      "pubDate": "Thu, 10 Dec 2026 21:46:26 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0007f2781d39999d",
-      "title": "On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026",
-      "desc": "On Dec. 10, 1977, the Soviet union launched the first crew to complete a long-duration mission to the Salyut 6 space station. Here's why it mattered.",
-      "pubDate": "Thu, 10 Dec 2026 21:46:02 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001801948a3ab9df",
-      "title": "Tardigrades make the grade on Mars, study says",
-      "link": "https://www.astronomy.com/science/tardigrades-make-the-grade-on-mars-study-says",
-      "desc": "Tardigrades, microscopic animals nicknamed “water bears,” could last more than a thousand years on Mars in their dormant state — as long as they stay buried just beneath the martian surface, according to a new study led by researchers at Penn State. On the Red Planet’s surface, tardigrades would qui",
-      "pubDate": "Thu, 10 Dec 2026 21:31:08 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000e02f884bf94b1",
-      "title": "'Galileo' the Musical: Neil deGrasse Tyson says 'I wept' during emotional telescope scene",
-      "link": "https://www.space.com/entertainment/galileo-the-musical-neil-degrasse-tyson-says-i-wept-during-emotional-telescope-scene",
-      "desc": "Raúl Esparza stars as Galileo in a Broadway musical about the astronomer's discoveries, the cost of truth and a universe revealed through a telescope.",
-      "pubDate": "Thu, 10 Dec 2026 21:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0000f285bb411137",
-      "title": "Mars Has A Lot To Teach Us About Exoplanet Habitability",
-      "link": "https://www.universetoday.com/articles/mars-has-a-lot-to-teach-us-about-exoplanet-habitability",
-      "desc": "When it comes finding habitable exoplanets, we're far more likely to come across marginally habitable worlds than we are worlds like Earth. Our planet has sustained habitable conditions for billions of years, and recovered from habitability-threatening conditions multiple times. Planets like Mars, t",
-      "pubDate": "Thu, 10 Dec 2026 19:25:03 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     }

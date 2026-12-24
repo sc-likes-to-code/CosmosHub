@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-23T20:51:16.323Z",
-  "lastRunId": "run-1798059073429-gjql17",
+  "lastUpdated": "2026-12-24T10:50:08.739Z",
+  "lastRunId": "run-1798109405808-9wvf6j",
   "stats": {
-    "totalStories": 3132,
-    "lastRunAdded": 23
+    "totalStories": 3137,
+    "lastRunAdded": 5
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"d0475b5e0c4ed040b66c43fbf504b425\"",
-    "https://www.universetoday.com/feed": "W/\"6b2c321f-74a4\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"0c4acf6037de18c8fb057d63755403d1\"",
-    "http://arxiv.org/rss/astro-ph": "d377a3d13aec7482d628d0fd948746604a75b9f02bd8dad83d85f47d909592a2",
+    "https://www.nasa.gov/news-release/feed/": "W/\"2f61e583a980be742cc18f13932c06b6\"",
+    "https://www.universetoday.com/feed": "W/\"6b2cf539-73f2\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"d7c1ba6968b0b24db2a61e11a9f7284d\"",
+    "http://arxiv.org/rss/astro-ph": "ba56686dc4a0427ccf3420a3d801e1500c2777943a5615514210c6a69f511b5d",
     "https://spacenews.com/feed/": "W/\"33719476d8ef7c145db0f0c6cc871906\"",
-    "https://www.astronomy.com/feed/": "W/\"b50bf4722bc963fe5145d324bdd66809\"",
+    "https://www.astronomy.com/feed/": "W/\"19ec02be3df9e0adb4ee760a8a7a3dee\"",
     "https://spacepolicyonline.com/feed/": "\"69a72e11d7d0e93aa1f23f9522ca0405\""
   },
   "articles": {
@@ -37599,6 +37599,66 @@
       "archivedDate": "2026-12-23",
       "collection": "evening",
       "archivedAt": "2026-12-23T20:51:16.323Z"
+    },
+    "00014fc9b5aa0016": {
+      "id": "00014fc9b5aa0016",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-thursday-december-24-2026",
+      "title": "The Sky Today on Thursday, December 24: Ganymede and Io race across Jupiter",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 24 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "morning",
+      "archivedAt": "2026-12-24T10:50:08.739Z"
+    },
+    "0002f316a8c30826": {
+      "id": "0002f316a8c30826",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 24 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "morning",
+      "archivedAt": "2026-12-24T10:50:08.739Z"
+    },
+    "001324ea4bd0e66d": {
+      "id": "001324ea4bd0e66d",
+      "canonicalUrl": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
+      "title": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 24 Dec 2026 01:28:18 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "morning",
+      "archivedAt": "2026-12-24T10:50:08.739Z"
+    },
+    "000fe14e58b73b32": {
+      "id": "000fe14e58b73b32",
+      "canonicalUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 23 Dec 2026 22:42:08 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "morning",
+      "archivedAt": "2026-12-24T10:50:08.739Z"
+    },
+    "001433501fac8daa": {
+      "id": "001433501fac8daa",
+      "canonicalUrl": "https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus",
+      "title": "Could Life Have Ever Existed on Venus?",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 23 Dec 2026 22:22:50 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "morning",
+      "archivedAt": "2026-12-24T10:50:08.739Z"
     }
   }
 }
