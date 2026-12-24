@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-24T10:50:08.739Z",
-  "lastRunId": "run-1798109405808-9wvf6j",
+  "lastUpdated": "2026-12-24T20:47:49.485Z",
+  "lastRunId": "run-1798145266649-132r83",
   "stats": {
-    "totalStories": 3137,
-    "lastRunAdded": 5
+    "totalStories": 3153,
+    "lastRunAdded": 16
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"2f61e583a980be742cc18f13932c06b6\"",
-    "https://www.universetoday.com/feed": "W/\"6b2cf539-73f2\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"d7c1ba6968b0b24db2a61e11a9f7284d\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"cb13bb1572238a63b9a84e73b057ff8e\"",
+    "https://www.universetoday.com/feed": "W/\"6b2d81cb-73f2\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"cb13bb1572238a63b9a84e73b057ff8e\"",
     "http://arxiv.org/rss/astro-ph": "ba56686dc4a0427ccf3420a3d801e1500c2777943a5615514210c6a69f511b5d",
-    "https://spacenews.com/feed/": "W/\"33719476d8ef7c145db0f0c6cc871906\"",
-    "https://www.astronomy.com/feed/": "W/\"19ec02be3df9e0adb4ee760a8a7a3dee\"",
+    "https://spacenews.com/feed/": "W/\"dfd2c0db9713a9f998b299c520c6e4e9\"",
+    "https://www.astronomy.com/feed/": "W/\"db990367ec503c3a7000a1ec802e07b8\"",
     "https://spacepolicyonline.com/feed/": "\"69a72e11d7d0e93aa1f23f9522ca0405\""
   },
   "articles": {
@@ -37659,6 +37659,198 @@
       "archivedDate": "2026-12-24",
       "collection": "morning",
       "archivedAt": "2026-12-24T10:50:08.739Z"
+    },
+    "00017c59275067f7": {
+      "id": "00017c59275067f7",
+      "canonicalUrl": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+      "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 24 Dec 2026 19:08:06 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.484Z"
+    },
+    "001b45d06eaccfc6": {
+      "id": "001b45d06eaccfc6",
+      "canonicalUrl": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+      "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 24 Dec 2026 19:00:00 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.484Z"
+    },
+    "0013c4f63b2fca22": {
+      "id": "0013c4f63b2fca22",
+      "canonicalUrl": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
+      "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Research & Science",
+      "pubDate": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.484Z"
+    },
+    "00136fae0b8b1b3d": {
+      "id": "00136fae0b8b1b3d",
+      "canonicalUrl": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue",
+      "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 24 Dec 2026 16:00:00 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "0012b1ec5b60b3f6": {
+      "id": "0012b1ec5b60b3f6",
+      "canonicalUrl": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
+      "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 24 Dec 2026 15:24:19 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "00115c4dc1274e59": {
+      "id": "00115c4dc1274e59",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-24-1968-apollo-8-broadcasts-from-the-moon",
+      "title": "Dec. 24, 1968: Apollo 8 broadcasts from the Moon",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 24 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "00080a66536cee5c": {
+      "id": "00080a66536cee5c",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video",
+      "title": "Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for 'Fraggle Rock: A Holiday Gift' (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 24 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "001573a202e409f7": {
+      "id": "001573a202e409f7",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-24-2026",
+      "title": "On this day in space! Dec. 24, 1978: The Soviet Union's Venera 11 lands on Venus but took no pictures",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 24 Dec 2026 13:21:05 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "0006fde94a65baa3": {
+      "id": "0006fde94a65baa3",
+      "canonicalUrl": "https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable",
+      "title": "6 skywatching highlights that made 2026 unforgettable",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 24 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "00113c56f3ab1005": {
+      "id": "00113c56f3ab1005",
+      "canonicalUrl": "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos",
+      "title": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 24 Dec 2026 11:30:37 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "0019f9efeac295f6": {
+      "id": "0019f9efeac295f6",
+      "canonicalUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "000d561237167c68": {
+      "id": "000d561237167c68",
+      "canonicalUrl": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+      "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 24 Dec 2026 15:20:05 EST",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "001ff0a0a8d39e8f": {
+      "id": "001ff0a0a8d39e8f",
+      "canonicalUrl": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+      "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 24 Dec 2026 12:12:28 EST",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "001831731a704487": {
+      "id": "001831731a704487",
+      "canonicalUrl": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+      "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 24 Dec 2026 10:47:12 EST",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "00114d502b757f7a": {
+      "id": "00114d502b757f7a",
+      "canonicalUrl": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+      "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Thu, 24 Dec 2026 10:40:01 EST",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
+    },
+    "000dc27a4bd93c36": {
+      "id": "000dc27a4bd93c36",
+      "canonicalUrl": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html",
+      "title": "China's delayed uncrewed moon mission scheduled for 2027",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 24 Dec 2026 10:02:33 EST",
+      "archivedDate": "2026-12-24",
+      "collection": "evening",
+      "archivedAt": "2026-12-24T20:47:49.485Z"
     }
   }
 }

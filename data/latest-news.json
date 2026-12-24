@@ -1,8 +1,226 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T10:50:19.043Z",
+  "generatedAt": "2026-12-24T20:47:59.937Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00017c59275067f7",
+      "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+      "link": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+      "desc": "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump.",
+      "pubDate": "Thu, 24 Dec 2026 19:08:06 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001b45d06eaccfc6",
+      "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
+      "link": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+      "desc": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
+      "pubDate": "Thu, 24 Dec 2026 19:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0013c4f63b2fca22",
+      "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
+      "link": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
+      "desc": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
+      "pubDate": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00136fae0b8b1b3d",
+      "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
+      "link": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue",
+      "desc": "Sirius, the brightest star in the night sky, puts on a scintillating show at this time of year. Here's why.",
+      "pubDate": "Thu, 24 Dec 2026 16:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0012b1ec5b60b3f6",
+      "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
+      "link": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
+      "desc": "NASA astronaut Luke Delaney on the International Space Station captured this long exposure shot of the colorful lights from fishing boats and cities across Southeast Asia on Nov. 28, 2026.",
+      "pubDate": "Thu, 24 Dec 2026 15:24:19 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00115c4dc1274e59",
+      "title": "Dec. 24, 1968: Apollo 8 broadcasts from the Moon",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-24-1968-apollo-8-broadcasts-from-the-moon",
+      "desc": "In their historic first crewed mission to the Moon, Apollo 8 crew Frank Borman, Jim Lovell, and Bill Anders made a Christmas Eve broadcast, reading the first 10 verses of the biblical book of Genesis. It was the most-viewed TV program of all time (to that date). In his 2018 interview with Astronomy ",
+      "pubDate": "Thu, 24 Dec 2026 14:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00080a66536cee5c",
+      "title": "Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for 'Fraggle Rock: A Holiday Gift' (video)",
+      "link": "https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video",
+      "desc": "\"From the very beginning, it's always been a show made with the utmost detail and respect and creativity.\"",
+      "pubDate": "Thu, 24 Dec 2026 14:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001573a202e409f7",
+      "title": "On this day in space! Dec. 24, 1978: The Soviet Union's Venera 11 lands on Venus but took no pictures",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-24-2026",
+      "desc": "On Dec. 24, 1978, the Soviet Union's Venera 11 probe landed on Venus. Here's why it mattered.",
+      "pubDate": "Thu, 24 Dec 2026 13:21:05 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0006fde94a65baa3",
+      "title": "6 skywatching highlights that made 2026 unforgettable",
+      "link": "https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable",
+      "desc": "Here are our six favorite skywatching memories of 2026.",
+      "pubDate": "Thu, 24 Dec 2026 13:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00113c56f3ab1005",
+      "title": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
+      "link": "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos",
+      "desc": "See gorgeous photos of the December full moon captured from around the world.",
+      "pubDate": "Thu, 24 Dec 2026 11:30:37 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0019f9efeac295f6",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+      "desc": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+      "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000d561237167c68",
+      "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+      "link": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+      "desc": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive c",
+      "pubDate": "Thu, 24 Dec 2026 15:20:05 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
     {
       "id": "00014fc9b5aa0016",
       "title": "The Sky Today on Thursday, December 24: Ganymede and Io race across Jupiter",
@@ -22,6 +240,63 @@
       }
     },
     {
+      "id": "001ff0a0a8d39e8f",
+      "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+      "link": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+      "desc": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory.",
+      "pubDate": "Thu, 24 Dec 2026 12:12:28 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001831731a704487",
+      "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
+      "link": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+      "desc": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmosphere, blowing it away into space. Astron",
+      "pubDate": "Thu, 24 Dec 2026 10:47:12 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "00114d502b757f7a",
+      "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+      "link": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+      "desc": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment.",
+      "pubDate": "Thu, 24 Dec 2026 10:40:01 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "0002f316a8c30826",
       "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
@@ -37,6 +312,25 @@
           "NASA",
           "Space",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "000dc27a4bd93c36",
+      "title": "China's delayed uncrewed moon mission scheduled for 2027",
+      "link": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html",
+      "desc": "A Chinese uncrewed lunar mission meant to advance efforts to land a crew on the moon is scheduled for next year, Beijing's human spaceflight agency said Thursday, after the original launch was delayed.",
+      "pubDate": "Thu, 24 Dec 2026 10:02:33 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -8974,303 +9268,6 @@
       "link": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
       "desc": "\"As a team, we are trying to make sure that the image we put out to the public is the truest representation of the sky possible.\"",
       "pubDate": "Fri, 11 Dec 2026 11:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00002a5124554584",
-      "title": "Hera's asteroids glimpsed in alignment",
-      "link": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
-      "desc": "Two asteroids seem to become one in these latest images from the European Space Agency's Hera mission for planetary defense. The 151-m-diameter (495-foot-diameter) Dimorphos moonlet appears like a mound on the surface of the 730-m-diameter (2,400-foot-diameter) Didymos asteroid it orbits—but in fact",
-      "pubDate": "Fri, 11 Dec 2026 16:20:04 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001221f6fd995711",
-      "title": "Mars can help us better understand how the Earth's atmosphere functions",
-      "link": "https://phys.org/news/2026-12-mars-earth-atmosphere-functions.html",
-      "desc": "Atmospheric turbulence is the irregular motion of air that forms vortices of varying sizes. By studying these vortices we can learn about the motion of the air and the exchange of heat and energy between the surface and the atmosphere, key processes for understanding the behavior of the Earth's atmo",
-      "pubDate": "Fri, 11 Dec 2026 14:40:09 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001eab2e863d1490",
-      "title": "The Sky This Week from December 11 to 18: The Geminid meteor shower peaks",
-      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-11-to-18-2026",
-      "desc": "Friday, December 11The Moon reaches apogee, the farthest point from Earth in its orbit, at 1:45 A.M. EST. At that time, our satellite will be 252,537 miles (406,419 kilometers) away. This evening, Saturn reaches a stationary point in Cetus at 6 P.M. EST, ending its retrograde motion across the sky. ",
-      "pubDate": "Fri, 11 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0008828353640a52",
-      "title": "The Sky Today on Friday, December 11: Callisto and Io cross paths",
-      "link": "https://www.astronomy.com/observing/the-sky-today-friday-december-11-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 10: Titan stands north of Saturn Home in on Jupiter early this morning around 2 A.M. EST (still late on the 10th in PST only) to prepare for a shadow transit. At that time, the planet is climbing in the east,Contin",
-      "pubDate": "Fri, 11 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001cd0c2f26dd84f",
-      "title": "Why do meteor showers happen at the same time every year?",
-      "link": "https://phys.org/news/2026-12-meteor-showers-year.html",
-      "desc": "If you lie beneath the stars on a clear night, you will eventually see a meteor—a brief flash of light as a grain of dust crashes into Earth's atmosphere. On any night of the year, once your eyes adjust to the darkness, you should see a handful of these \"shooting stars\" per hour.",
-      "pubDate": "Fri, 11 Dec 2026 12:00:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0006c6aa1071d493",
-      "title": "Twin Cyclones, Opposite Spin",
-      "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
-      "desc": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-      "pubDate": "Fri, 11 Dec 2026 05:00:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00108e192e2f212d",
-      "title": "Rock patterns on moon reveal hidden history, scientists find",
-      "link": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
-      "desc": "NASA scientists studied how rocks are distributed across the moon's nearside lava plains to figure out what that pattern could reveal about a region's geologic history. Using estimates of how rocky the surface is, based on surface temperature measurements from NASA's LRO (Lunar Reconnaissance Orbite",
-      "pubDate": "Fri, 11 Dec 2026 09:20:06 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00041c8dab4fc1d2",
-      "title": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts",
-      "link": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
-      "desc": "Intermittent blips detected by X-ray satellites—emanating from the centers of galaxies—have long been a mystery. The puzzle, once thought unexplainable, has likely been solved with advanced numerical simulations.",
-      "pubDate": "Fri, 11 Dec 2026 09:20:04 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "0000f8f2226cb34f",
-      "title": "Sodium and chlorine in Ryugu exist as adsorbed species rather than salt",
-      "link": "https://phys.org/news/2026-12-sodium-chlorine-ryugu-adsorbed-species.html",
-      "desc": "A research group including Professor Keisuke Fukushi of the Institute of Nature and Environmental Technology, Kanazawa University; Takahiro Kawai (a graduate student at the time of the research); and Professor Yoshio Takahashi of the Graduate School of Science, The University of Tokyo, analyzed the ",
-      "pubDate": "Fri, 11 Dec 2026 08:20:06 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001c286175ce6297",
-      "title": "NASA Awards Contract for the Moon Base's Transportation System",
-      "link": "https://www.universetoday.com/articles/nasa-awards-contract-for-the-moon-bases-transportation-system",
-      "desc": "NASA has selected a.i. solutions Inc. to provide the engineering and mission support for the Moon Base Transportation system, a crucial element for building and sustaining the proposed Moon Base.",
-      "pubDate": "Fri, 11 Dec 2026 01:39:54 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0010d6c5ac32c577",
-      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-      "desc": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of",
-      "pubDate": "Fri, 11 Dec 2026 06:19:31 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001205d6b77ff249",
-      "title": "In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start",
-      "link": "https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html",
-      "desc": "University of Warwick astronomers have found the first strong evidence of a white dwarf and a brown dwarf that formed as a pair, confirming a decades-old prediction.",
-      "pubDate": "Fri, 11 Dec 2026 05:00:01 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001a6a63bbf0dce7",
-      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers",
-      "desc": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible con",
-      "pubDate": "Thu, 10 Dec 2026 22:55:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001bf3e1420f4882",
-      "title": "'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer",
-      "link": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer",
-      "desc": "The sequel to the 1987 sci-fi spoof has \"Dune\", \"Avatar\", the \"Star Wars\" sequels, and more in its sights.",
-      "pubDate": "Thu, 10 Dec 2026 22:34:43 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001a7cdfbe0021dc",
-      "title": "The Asteroids That Brought Water to Earth Created Their Own Carbon, Says Yale Study",
-      "link": "https://www.universetoday.com/articles/the-asteroids-that-brought-water-to-earth-created-their-own-carbon-says-yale-study",
-      "desc": "A meteorite that landed in a Moroccan desert two years ago has revealed new insights into how water and carbon (elements crucial to the emergence of life) changed over time inside the asteroids that may have brought them to Earth.",
-      "pubDate": "Thu, 10 Dec 2026 22:28:16 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0004d972bc3392d6",
-      "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
-      "link": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
-      "desc": "Astronomers have discovered that a distant galaxy \"died\" long before its time, ceasing star birth while abundant building blocks for growth remained.",
-      "pubDate": "Thu, 10 Dec 2026 22:00:00 +0000",
       "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Space.com",
