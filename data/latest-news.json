@@ -1,8 +1,134 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T10:59:11.566Z",
+  "generatedAt": "2026-12-25T20:45:31.616Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001b5d642058b49f",
+      "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
+      "link": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+      "desc": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
+      "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001cc1bf1a66c05b",
+      "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+      "link": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+      "desc": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
+      "pubDate": "Fri, 25 Dec 2026 16:57:39 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000a00b58007cb4b",
+      "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
+      "desc": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
+      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001e871da1f033a1",
+      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
+      "link": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger",
+      "desc": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
+      "pubDate": "Fri, 25 Dec 2026 15:56:46 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0014f2d66fdccc6d",
+      "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
+      "link": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
+      "desc": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
+      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0013404fbf0cb160",
+      "title": "Dec. 25, 1642: The birth of Isaac Newton",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-25-1642-the-birth-of-isaac-newton",
+      "desc": "Born Dec. 25, 1642, Isaac Newton is likely best known for his conception of the theory of gravity. But there were many more layers to him: In June 1665, with the plague burning through England, Newton left school at the  University of Cambridge and returned to his family farm at Woolsthorpe Manor in",
+      "pubDate": "Fri, 25 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0013da66b0d894fd",
+      "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
+      "link": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
+      "desc": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
+      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "0017962c51b74f48",
       "title": "The Sky Today on Friday, December 25: The Three Kings rise",
@@ -72,6 +198,43 @@
         "tags": [
           "NASA",
           "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0002e6022ce432de",
+      "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+      "link": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+      "desc": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at ex",
+      "pubDate": "Fri, 25 Dec 2026 09:30:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "000f2c222fa3371c",
+      "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+      "desc": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
+      "pubDate": "Fri, 25 Dec 2026 08:46:57 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
           "Science"
         ]
       }
@@ -314,9 +477,9 @@
     },
     {
       "id": "001ff0a0a8d39e8f",
-      "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+      "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
       "link": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
-      "desc": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory.",
+      "desc": "Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory.",
       "pubDate": "Thu, 24 Dec 2026 12:12:28 EST",
       "category": "Missions & Exploration",
       "source": {
@@ -3074,24 +3237,6 @@
           "NASA",
           "Space",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "001ea3ef681a57eb",
-      "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
-      "link": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
-      "desc": "A Hubble Space Telescope image of the supernova 2023ONO inside of the galaxy ESO 480-G11.",
-      "pubDate": "Mon, 21 Dec 2026 15:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     },
@@ -9131,151 +9276,6 @@
           "NASA",
           "Space",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "0006ac27446f3641",
-      "title": "Rocket Rotations",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-rotations",
-      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Rocket Rotations Controlling the Attitude Since we live in a three-dimensional world, it is necessary to control the attitude or orientation of a flying rocket in all three dimensions. In flight, any rocket will rotate about its center of gravity, a point which is the",
-      "pubDate": "Fri, 11 Dec 2026 14:54:46 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001eea9968d2867b",
-      "title": "Hello Earth, Goodbye Earth. The Europa Clipper's Parting Shots of Our Planet",
-      "link": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet",
-      "desc": "The Europa Clipper has completed its gravity-assist maneuvers and is now on its way to the Jovian system to study the icy ocean moon Europa. It captured images of Earth during its last flyby a few days ago. It was an opportunity for the spacecraft to test its instruments.",
-      "pubDate": "Fri, 11 Dec 2026 14:29:30 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001fa997b5d7460e",
-      "title": "SpaceX launches mysterious US spy satellite to orbit from California (video)",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
-      "desc": "SpaceX sent a classified mission for the U.S. National Reconnaissance Office to orbit today (Dec. 11), continuing a string of national security launches for the company.",
-      "pubDate": "Fri, 11 Dec 2026 14:21:20 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00105ff70b0a436e",
-      "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
-      "desc": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into n",
-      "pubDate": "Fri, 11 Dec 2026 19:41:38 EST",
-      "category": "Research & Science",
-      "source": {
-        "name": "ScienceDaily Space",
-        "key": "sciencedaily",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00076c2a65f75201",
-      "title": "Every space and sci-fi game at The Game Awards 2026",
-      "link": "https://www.space.com/entertainment/space-games/every-space-and-sci-fi-game-at-the-game-awards-2026",
-      "desc": "Another year and another batch of good-looking space and sci-fi games worth keeping tabs on after gaming's biggest night.",
-      "pubDate": "Fri, 11 Dec 2026 14:00:22 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00026254e4469104",
-      "title": "Dec. 11, 2006: Discovery docks with the ISS",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-11-2006-discovery-docks-with-the-iss",
-      "desc": "When the seven astronauts of the STS-116 mission lifted off in Space Shuttle Discovery on Dec. 9, 2006, they were setting off on what NASA would call “one of the most complex missions ever to the International Space Station.” The crew docked with the ISS on Dec. 11, 2006, and began an extensive rewi",
-      "pubDate": "Fri, 11 Dec 2026 14:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000e3c1946e1a092",
-      "title": "How to watch 'Dune' Part One and Two online — stream the Denis Villeneuve sci-fi films from anywhere",
-      "link": "https://www.space.com/entertainment/space-movies-shows/how-to-watch-dune-part-one-and-two-online-stream-the-denis-villeneuve-sci-fi-films-from-anywhere",
-      "desc": "How to watch \"Dune\" 1 and 2, Denis Villeneuve's adaptations of the Frank Herbert sci-fi epic, released in 2021 and 2024 and starring Timothee Chalamet as Paul Atreides.",
-      "pubDate": "Fri, 11 Dec 2026 14:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00157b9ebdd12c0c",
-      "title": "Wow! Japanese space-junk probe gets within 50 feet of discarded rocket body (video)",
-      "link": "https://www.space.com/space-exploration/satellites/wow-japanese-space-junk-probe-gets-within-50-feet-of-discarded-rocket-body-video",
-      "desc": "Astroscale just released stunning new imagery of the close approach its ADRAS-J probe made to a defunct rocket body in 2024, as a salute to the recently deceased spacecraft.",
-      "pubDate": "Fri, 11 Dec 2026 13:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     }

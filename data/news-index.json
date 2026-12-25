@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-25T10:59:03.736Z",
-  "lastRunId": "run-1798196341369-3cqxer",
+  "lastUpdated": "2026-12-25T20:45:23.735Z",
+  "lastRunId": "run-1798231521370-1wadrh",
   "stats": {
-    "totalStories": 3157,
-    "lastRunAdded": 4
+    "totalStories": 3167,
+    "lastRunAdded": 10
   },
   "etags": {
     "https://www.nasa.gov/news-release/feed/": "W/\"b8d1065040be4bd7f4cfd4c3f5e0e290\"",
-    "https://www.universetoday.com/feed": "W/\"6b2e46a3-73f2\"",
+    "https://www.universetoday.com/feed": "W/\"6b2ed340-73f2\"",
     "https://blogs.nasa.gov/stationreport/feed/": "W/\"b8d1065040be4bd7f4cfd4c3f5e0e290\"",
     "http://arxiv.org/rss/astro-ph": "f71c9f6fdbbf58db105b2ffa5e166d0fd3ad31a9686abe889c2c16a23d2d1010",
     "https://spacenews.com/feed/": "W/\"dfd2c0db9713a9f998b299c520c6e4e9\"",
-    "https://www.astronomy.com/feed/": "W/\"9cfc4e89be4e8689dd0c247994a2eb5b\"",
+    "https://www.astronomy.com/feed/": "W/\"7f610250d8c86613d2d7018846ae8b78\"",
     "https://spacepolicyonline.com/feed/": "\"f3da2c8f5349a5cb2eebe599feb6175e\""
   },
   "articles": {
@@ -37899,6 +37899,126 @@
       "archivedDate": "2026-12-25",
       "collection": "morning",
       "archivedAt": "2026-12-25T10:59:03.736Z"
+    },
+    "001b5d642058b49f": {
+      "id": "001b5d642058b49f",
+      "canonicalUrl": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+      "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000",
+      "archivedDate": "2026-12-25",
+      "collection": "evening",
+      "archivedAt": "2026-12-25T20:45:23.735Z"
+    },
+    "001cc1bf1a66c05b": {
+      "id": "001cc1bf1a66c05b",
+      "canonicalUrl": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+      "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 25 Dec 2026 16:57:39 +0000",
+      "archivedDate": "2026-12-25",
+      "collection": "evening",
+      "archivedAt": "2026-12-25T20:45:23.735Z"
+    },
+    "000a00b58007cb4b": {
+      "id": "000a00b58007cb4b",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
+      "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
+      "archivedDate": "2026-12-25",
+      "collection": "evening",
+      "archivedAt": "2026-12-25T20:45:23.735Z"
+    },
+    "001e871da1f033a1": {
+      "id": "001e871da1f033a1",
+      "canonicalUrl": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger",
+      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 25 Dec 2026 15:56:46 +0000",
+      "archivedDate": "2026-12-25",
+      "collection": "evening",
+      "archivedAt": "2026-12-25T20:45:23.735Z"
+    },
+    "0014f2d66fdccc6d": {
+      "id": "0014f2d66fdccc6d",
+      "canonicalUrl": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
+      "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 25 Dec 2026 15:53:27 +0000",
+      "archivedDate": "2026-12-25",
+      "collection": "evening",
+      "archivedAt": "2026-12-25T20:45:23.735Z"
+    },
+    "0013404fbf0cb160": {
+      "id": "0013404fbf0cb160",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-25-1642-the-birth-of-isaac-newton",
+      "title": "Dec. 25, 1642: The birth of Isaac Newton",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 25 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-25",
+      "collection": "evening",
+      "archivedAt": "2026-12-25T20:45:23.735Z"
+    },
+    "0013da66b0d894fd": {
+      "id": "0013da66b0d894fd",
+      "canonicalUrl": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
+      "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-25",
+      "collection": "evening",
+      "archivedAt": "2026-12-25T20:45:23.735Z"
+    },
+    "0002e6022ce432de": {
+      "id": "0002e6022ce432de",
+      "canonicalUrl": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+      "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 25 Dec 2026 09:30:01 EST",
+      "archivedDate": "2026-12-25",
+      "collection": "evening",
+      "archivedAt": "2026-12-25T20:45:23.735Z"
+    },
+    "000f2c222fa3371c": {
+      "id": "000f2c222fa3371c",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+      "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 25 Dec 2026 08:46:57 EST",
+      "archivedDate": "2026-12-25",
+      "collection": "evening",
+      "archivedAt": "2026-12-25T20:45:23.735Z"
+    },
+    "000cc9d1d1e5b72e": {
+      "id": "000cc9d1d1e5b72e",
+      "canonicalUrl": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
+      "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 23 Dec 2026 13:30:01 EST",
+      "archivedDate": "2026-12-25",
+      "collection": "evening",
+      "archivedAt": "2026-12-25T20:45:23.735Z"
     }
   }
 }
