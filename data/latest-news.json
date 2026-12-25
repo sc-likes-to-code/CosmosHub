@@ -1,8 +1,81 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T20:47:59.937Z",
+  "generatedAt": "2026-12-25T10:59:11.566Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0017962c51b74f48",
+      "title": "The Sky Today on Friday, December 25: The Three Kings rise",
+      "link": "https://www.astronomy.com/observing/the-sky-today-friday-december-25-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 24: Ganymede and Io race across Jupiter This Christmas, step outside in the evening to catch the Three Kings — one of many names for the three bright, easy-to-find stars of Orion’s Belt, which cinches the waist of ",
+      "pubDate": "Fri, 25 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000282577ab069d3",
+      "title": "Tree topper",
+      "link": "https://www.astronomy.com/picture-of-the-day/photo/tree-topper",
+      "desc": "Mark Killion from Paris, Illinois The Christmas Tree Cluster (NGC 2264) is a group of young stars about 2,350 light-years away in Monoceros the Unicorn, with the dark Cone Nebula at the tree’s top and the Fox Fur Nebula beside the bright star at its base, S Monocerotis. The imager constructed a synt",
+      "pubDate": "Fri, 25 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0007908e83c8c40d",
+      "title": "The Sky This Week from December 25 to January 1: Christmastime brings long, dark nights",
+      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-25-2026-to-january-1-2027",
+      "desc": "Friday, December 25Some 45° high in the southeastern sky late this evening is the festive Christmas Tree Cluster in Monoceros: a bright grouping of stars within NGC 2264, which also contains the Cone Nebula. Part of a larger star-forming region, this group of young suns is arrayed in a distinctive t",
+      "pubDate": "Fri, 25 Dec 2026 06:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000bc0d43bd5a6f6",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel",
+      "desc": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+      "pubDate": "Fri, 25 Dec 2026 05:05:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "00017c59275067f7",
       "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
@@ -293,25 +366,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "0002f316a8c30826",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
-      "desc": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wr",
-      "pubDate": "Thu, 24 Dec 2026 05:05:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     },
@@ -9214,61 +9268,6 @@
       "desc": "Astroscale just released stunning new imagery of the close approach its ADRAS-J probe made to a defunct rocket body in 2024, as a salute to the recently deceased spacecraft.",
       "pubDate": "Fri, 11 Dec 2026 13:00:00 +0000",
       "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000dc46e828b81a3",
-      "title": "From Frost to Fire: Catching the December 2026 Geminid Meteors",
-      "link": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors",
-      "desc": "Get ready to catch one of the year’s annual meteor showers at its best. Over the past few years, the December Geminids have overtaken the August Perseids as the top annual meteor shower to watch. 2026 shouldn’t disappoint, as the waxing crescent Moon won’t spoil the show. The 2026 Geminids peak on M",
-      "pubDate": "Fri, 11 Dec 2026 12:20:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0008fdfe396f862b",
-      "title": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet",
-      "link": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
-      "desc": "Earth is a spacecraft instrument technician's dream. We understand our planet's properties so well that there's no better place to test and calibrate spacecraft instruments. Many spacecraft take advantage of this fact, and NASA's Europa Clipper is the most recent mission to do so on its recent flyby",
-      "pubDate": "Fri, 11 Dec 2026 16:40:02 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "000c32d2a674b8fb",
-      "title": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made",
-      "link": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
-      "desc": "\"As a team, we are trying to make sure that the image we put out to the public is the truest representation of the sky possible.\"",
-      "pubDate": "Fri, 11 Dec 2026 11:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Space.com",
         "key": "spacedotcom",
