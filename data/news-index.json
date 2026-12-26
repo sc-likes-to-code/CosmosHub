@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-26T10:30:34.415Z",
-  "lastRunId": "run-1798281031741-9ezjsf",
+  "lastUpdated": "2026-12-26T19:33:07.850Z",
+  "lastRunId": "run-1798313585735-yy2oqx",
   "stats": {
-    "totalStories": 3169,
-    "lastRunAdded": 2
+    "totalStories": 3175,
+    "lastRunAdded": 6
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"08c66d9ec469c555c7cc29ac756064a1\"",
-    "https://www.universetoday.com/feed": "W/\"6b2f8a11-73f2\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"08c66d9ec469c555c7cc29ac756064a1\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"9ef8a4be48815266fc3ec155c6968fad\"",
+    "https://www.universetoday.com/feed": "W/\"6b3008a9-713a\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"9ef8a4be48815266fc3ec155c6968fad\"",
     "http://arxiv.org/rss/astro-ph": "6793ae8f7a3b2be4f3772dedfc51d746087bc0061efc8ef72f267369c184f01c",
     "https://spacenews.com/feed/": "W/\"dfd2c0db9713a9f998b299c520c6e4e9\"",
-    "https://www.astronomy.com/feed/": "W/\"bfbbf0b39123539271881df188252d8c\"",
-    "https://spacepolicyonline.com/feed/": "\"f3da2c8f5349a5cb2eebe599feb6175e\""
+    "https://www.astronomy.com/feed/": "W/\"7d2f6c8c69d2615e01960f1b80d3da50\"",
+    "https://spacepolicyonline.com/feed/": "\"75c2f23ec238fd287ae096d673b0ab75\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -38043,6 +38043,78 @@
       "archivedDate": "2026-12-26",
       "collection": "morning",
       "archivedAt": "2026-12-26T10:30:34.415Z"
+    },
+    "0017f0236a747df3": {
+      "id": "0017f0236a747df3",
+      "canonicalUrl": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
+      "title": "The Rise of Sociology: Lessons for Lunar Living and Hibernation Research",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 26 Dec 2026 18:09:37 +0000",
+      "archivedDate": "2026-12-26",
+      "collection": "evening",
+      "archivedAt": "2026-12-26T19:33:07.850Z"
+    },
+    "000e2333de154b96": {
+      "id": "000e2333de154b96",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
+      "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Sat, 26 Dec 2026 16:26:51 +0000",
+      "archivedDate": "2026-12-26",
+      "collection": "evening",
+      "archivedAt": "2026-12-26T19:33:07.850Z"
+    },
+    "000ae7a9d1f27828": {
+      "id": "000ae7a9d1f27828",
+      "canonicalUrl": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
+      "title": "January full moon 2027: When, where and how to see the Wolf Moon",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Sat, 26 Dec 2026 16:00:00 +0000",
+      "archivedDate": "2026-12-26",
+      "collection": "evening",
+      "archivedAt": "2026-12-26T19:33:07.850Z"
+    },
+    "001a876edf8bcb77": {
+      "id": "001a876edf8bcb77",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-26-1995-comet-c-1955-y1-is-discovered",
+      "title": "Dec. 26, 1995: Comet C/1955 Y1 is discovered",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 26 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-26",
+      "collection": "evening",
+      "archivedAt": "2026-12-26T19:33:07.850Z"
+    },
+    "0013678c8b797cce": {
+      "id": "0013678c8b797cce",
+      "canonicalUrl": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+      "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Sat, 26 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-26",
+      "collection": "evening",
+      "archivedAt": "2026-12-26T19:33:07.850Z"
+    },
+    "000ecfd275f34242": {
+      "id": "000ecfd275f34242",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+      "title": "James Webb spots a monster black hole from the dawn of time",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 26 Dec 2026 05:08:27 EST",
+      "archivedDate": "2026-12-26",
+      "collection": "evening",
+      "archivedAt": "2026-12-26T19:33:07.850Z"
     }
   }
 }
