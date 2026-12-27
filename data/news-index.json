@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-27T10:39:10.635Z",
-  "lastRunId": "run-1798367948177-n1in78",
+  "lastUpdated": "2026-12-27T19:56:44.785Z",
+  "lastRunId": "run-1798401402972-98fxh7",
   "stats": {
-    "totalStories": 3180,
-    "lastRunAdded": 5
+    "totalStories": 3186,
+    "lastRunAdded": 6
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"5e5c11dc950ff5385359666af03f2e55\"",
-    "https://www.universetoday.com/feed": "W/\"6b30e9b2-6d51\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"5e5c11dc950ff5385359666af03f2e55\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"56629810c180a2fd2f21af37ff5fa37e\"",
+    "https://www.universetoday.com/feed": "W/\"6b316838-6c93\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"3f4c6ba37540c03d107e88bb35ad1f67\"",
     "http://arxiv.org/rss/astro-ph": "d08e8f0ca1f58645aa909f1e5bb83e056fabe04953d20de93c900513631c4be2",
-    "https://spacenews.com/feed/": "W/\"d9b2c9bce306ea51e0c92c9de77dea15\"",
-    "https://www.astronomy.com/feed/": "W/\"e46983499e27edd5549d7d9c20465508\"",
+    "https://spacenews.com/feed/": "W/\"bdf5b9bc1ff2af577c302fcfb9ff1094\"",
+    "https://www.astronomy.com/feed/": "W/\"8576486178f633de2ef267f53d9e16a2\"",
     "https://spacepolicyonline.com/feed/": "\"75c2f23ec238fd287ae096d673b0ab75\""
   },
   "articles": {
@@ -38175,6 +38175,78 @@
       "archivedDate": "2026-12-27",
       "collection": "morning",
       "archivedAt": "2026-12-27T10:39:10.635Z"
+    },
+    "0015367353c6da9a": {
+      "id": "0015367353c6da9a",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Research & Science",
+      "pubDate": "Sun, 27 Dec 2026 16:30:24 +0000",
+      "archivedDate": "2026-12-27",
+      "collection": "evening",
+      "archivedAt": "2026-12-27T19:56:44.785Z"
+    },
+    "001c5995e0c3b620": {
+      "id": "001c5995e0c3b620",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-27-1571-the-birth-of-johannes-kepler",
+      "title": "Dec. 27, 1571: The birth of Johannes Kepler",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 27 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-27",
+      "collection": "evening",
+      "archivedAt": "2026-12-27T19:56:44.785Z"
+    },
+    "0006465a152b102f": {
+      "id": "0006465a152b102f",
+      "canonicalUrl": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
+      "title": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Missions & Exploration",
+      "pubDate": "Sun, 27 Dec 2026 13:11:16 +0000",
+      "archivedDate": "2026-12-27",
+      "collection": "evening",
+      "archivedAt": "2026-12-27T19:56:44.785Z"
+    },
+    "001af98584915593": {
+      "id": "001af98584915593",
+      "canonicalUrl": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+      "title": "Our 6 favorite astrophotos of 2026, captured by you",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Sun, 27 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-27",
+      "collection": "evening",
+      "archivedAt": "2026-12-27T19:56:44.785Z"
+    },
+    "000daed4e098aa13": {
+      "id": "000daed4e098aa13",
+      "canonicalUrl": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+      "title": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Sun, 27 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-27",
+      "collection": "evening",
+      "archivedAt": "2026-12-27T19:56:44.785Z"
+    },
+    "00104644c606c1ca": {
+      "id": "00104644c606c1ca",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+      "title": "The Moon may be hiding 100 million years of exploding stars",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Sun, 27 Dec 2026 10:12:28 EST",
+      "archivedDate": "2026-12-27",
+      "collection": "evening",
+      "archivedAt": "2026-12-27T19:56:44.785Z"
     }
   }
 }
