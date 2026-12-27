@@ -1,8 +1,81 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T19:33:13.619Z",
+  "generatedAt": "2026-12-27T10:39:18.699Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0001767fec0015c5",
+      "title": "The Sky Today on Sunday, December 27: Split 40 Eridani",
+      "link": "https://www.astronomy.com/observing/the-sky-today-sunday-december-27-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 26: Titan skims north of Saturn Within the waters of Eridanus the River lies Keid, also cataloged as 40 Eridani, a multiple-star system that’s easy to find and a fun challenge to split in the evening sky. By 8 P.M.",
+      "pubDate": "Sun, 27 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00183d66553aa7b9",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall",
+      "desc": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
+      "pubDate": "Sun, 27 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001d825f818367cc",
+      "title": "Anatomy of a Mission Concept I: Venus Phantom",
+      "link": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom",
+      "desc": "Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of our place in the cosmos. In this series, we aim to highlight recent mission concepts that might be several years, or even decades, from becoming a realit",
+      "pubDate": "Sun, 27 Dec 2026 04:52:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00022fd29a4d5c2a",
+      "title": "A Crucial Building Block for Life Just Turned Up in Titan’s Clouds",
+      "link": "https://www.universetoday.com/articles/a-crucial-building-block-for-life-just-turned-up-in-titans-clouds",
+      "desc": "There are occasional times when reporting on astrobiology when we get to write about chemical names that are exceptionally hard to pronounce. Today is one of those days, as a team of researchers led by Alexander Thelen of Caltech and NASA’s Goddard Space Flight Center published a recent article in T",
+      "pubDate": "Sat, 26 Dec 2026 22:58:36 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0017f0236a747df3",
       "title": "The Rise of Sociology: Lessons for Lunar Living and Hibernation Research",
@@ -94,6 +167,25 @@
       }
     },
     {
+      "id": "001c799674956e1e",
+      "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
+      "link": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
+      "desc": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
+      "pubDate": "Sat, 26 Dec 2026 15:52:03 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
       "id": "0001a1fb529543d3",
       "title": "The Sky Today on Saturday, December 26: Titan skims north of Saturn",
       "link": "https://www.astronomy.com/observing/the-sky-today-saturday-december-26-2026",
@@ -107,25 +199,6 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001becb56565d40b",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet",
-      "desc": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
-      "pubDate": "Sat, 26 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }
@@ -598,25 +671,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "001ff0a0a8d39e8f",
-      "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
-      "link": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
-      "desc": "Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory.",
-      "pubDate": "Thu, 24 Dec 2026 12:12:28 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     },
@@ -9217,60 +9271,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "000c697d70451dab",
-      "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
-      "link": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
-      "desc": "After unexpectedly going quiet last month, NASA's intrepid Voyager 1 probe has phoned home from interstellar space.",
-      "pubDate": "Fri, 11 Dec 2026 15:33:42 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00095dfd856f7595",
-      "title": "Europa Clipper probe looks back at Earth on its way to Jupiter system | Space photo of the day for Dec. 11, 2026",
-      "link": "https://www.space.com/astronomy/earth/europa-clipper-probe-looks-back-at-earth-on-its-way-to-jupiter-system-space-photo-of-the-day-for-dec-11-2026",
-      "desc": "NASA's Europa Clipper mission captured these images of Earth during its gravity assist maneuver on Dec. 3, 2026.",
-      "pubDate": "Fri, 11 Dec 2026 15:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000c35f0e808c0db",
-      "title": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review",
-      "link": "https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review",
-      "desc": "The Rossetta 3D Galaxy Star Projector trades laser stars and static images for spinning planets, colliding asteroids and swirling trips through space",
-      "pubDate": "Fri, 11 Dec 2026 15:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     }
