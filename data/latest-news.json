@@ -1,8 +1,191 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T19:56:52.287Z",
+  "generatedAt": "2026-12-28T12:12:44.582Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0016481b0b8eae28",
+      "title": "2026: The year of the James Webb Space Telescope's Little Red Dots",
+      "link": "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots",
+      "desc": "Research and news surrounding the James Webb Space Telescope's Little Red Dots came in thick and fast over the last 12 months.",
+      "pubDate": "Mon, 28 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000c9aa57ed99fec",
+      "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+      "link": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "desc": "NASA is rolling out its Artemis III  Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a  fueling test.",
+      "pubDate": "Mon, 28 Dec 2026 11:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00117817ab711e62",
+      "title": "A hollowed-out Soul",
+      "link": "https://www.astronomy.com/picture-of-the-day/photo/a-hollowed-out-soul",
+      "desc": "Ron Brecher from Guelph, Ontario, Canada The Soul Nebula (IC 1848) is a star-forming cloud about 6,500 light-years away in Cassiopeia, where radiation and winds from young, massive stars have carved large cavities and sculpted dramatic pillars of gas and dust. This image was processed in the Hubble ",
+      "pubDate": "Mon, 28 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001d49272eb05f6c",
+      "title": "The Sky Today on Monday, December 28: The Moon mingles with Mars and Jupiter",
+      "link": "https://www.astronomy.com/observing/the-sky-today-monday-december-28-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 27: Split 40 Eridani After rising late Sunday evening, by 4 A.M. local time on this morning, the Moon stands high in the south, dominating southern Leo. It sits close to the Red Planet, Mars, having passed gas gian",
+      "pubDate": "Mon, 28 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00105e837feddec0",
+      "title": "How to read the February 2027 digital issue of Astronomy magazine",
+      "link": "https://www.astronomy.com/observing/how-to-read-the-february-digital-issue-of-astronomy-magazine",
+      "desc": "The February 2027 issue of Astronomy is our second digital-only issue, with all the content you expect in formats for all devices — now available as a seamless, single-page experience. The issue is now live for all subscribers. Here’s how to read it. February 2027 Digital Issue → The digital magazin",
+      "pubDate": "Mon, 28 Dec 2026 05:50:16 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000d45f73637a5ba",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba",
+      "desc": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+      "pubDate": "Mon, 28 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00063497ed0aa100",
+      "title": "Counting Down to 2027: Four",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four",
+      "desc": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+      "pubDate": "Mon, 28 Dec 2026 05:01:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0018a7f893b987bb",
+      "title": "Alien Rings Could Be Brighter Than Their Own Planets",
+      "link": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets",
+      "desc": "NASA’s Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, specifically searching for exoplanet biosignatures, is providing researchers with a plethora of scientific opportunities. This includes using HWO to identify exomoons ",
+      "pubDate": "Mon, 28 Dec 2026 03:17:08 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001e12b977e60ef4",
+      "title": "ISS astronauts partially repair cooling system during second spacewalk",
+      "link": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html",
+      "desc": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, NASA said.",
+      "pubDate": "Mon, 28 Dec 2026 05:50:10 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "001dd7e22cd5adeb",
+      "title": "Young Star System PDS 70 Mirrors Our Early Solar System",
+      "link": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
+      "desc": "Our solar system features a somewhat uniform architecture of smaller, rocky (terrestrial) planets orbiting close to our Sun and larger, gas giant planets orbiting farther out. However, this architecture was almost instantly challenged when the first confirmed exoplanet orbiting a Sun-like star, 51 P",
+      "pubDate": "Sun, 27 Dec 2026 22:49:33 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0015367353c6da9a",
       "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
@@ -18,6 +201,25 @@
         "tags": [
           "Space",
           "News"
+        ]
+      }
+    },
+    {
+      "id": "000fafc8cc0b8dfc",
+      "title": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
+      "link": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027",
+      "desc": "Here is SpacePolicy Online.com’s list of space policy events for the week plus a day of December 27, 2026-January 3, 2027 and any insight we can offer about them. The […]",
+      "pubDate": "Sun, 27 Dec 2026 16:17:55 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
         ]
       }
     },
@@ -107,25 +309,6 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00183d66553aa7b9",
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall",
-      "desc": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-      "pubDate": "Sun, 27 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }
@@ -271,25 +454,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "001c799674956e1e",
-      "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
-      "link": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
-      "desc": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
-      "pubDate": "Sat, 26 Dec 2026 15:52:03 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     },
@@ -779,6 +943,25 @@
         "tags": [
           "Astronomy",
           "Science"
+        ]
+      }
+    },
+    {
+      "id": "001ff0a0a8d39e8f",
+      "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
+      "link": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+      "desc": "Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory.",
+      "pubDate": "Thu, 24 Dec 2026 12:12:28 EST",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
         ]
       }
     },
@@ -3677,24 +3860,6 @@
       }
     },
     {
-      "id": "000af26cb8f8a0ea",
-      "title": "The Sky Today on Monday, December 21: Welcome winter",
-      "link": "https://www.astronomy.com/observing/the-sky-today-monday-december-21-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 20: Iapetus at its best Saturn’s moon Iapetus reaches western elongation today, standing nearly 9’ west-southwest of its parent planet. The winter solstice occurs this afternoon at 3:50 P.M. EST, bringing the North",
-      "pubDate": "Mon, 21 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "00104fae160d9083",
       "title": "New radio survey reveals distant parts of the universe never seen before",
       "link": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html",
@@ -3859,25 +4024,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "001a632cf92ccca4",
-      "title": "What’s Happening in Space Policy December 20-31, 2026",
-      "link": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026",
-      "desc": "Here is SpacePolicyOnline.com’s list of space policy events for the rest of the year, December 20-31, 2026, and any insight we can offer about them. The House is scheduled to […]",
-      "pubDate": "Sun, 20 Dec 2026 16:29:04 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "SpacePolicyOnline",
-        "key": "spacepolicyonline",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Policy",
-          "Law",
-          "Industry"
         ]
       }
     },
@@ -9118,154 +9264,6 @@
           "Industry",
           "Policy",
           "Launches"
-        ]
-      }
-    },
-    {
-      "id": "0003322f9d5afd0a",
-      "title": "Organization Release: DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
-      "link": "https://noirlab.edu/public/news/noirlab2631",
-      "desc": "NSF–DOE Vera C. Rubin Observatory was officially inaugurated today at its mountaintop site in Chile, celebrating a major milestone for the international effort behind the observatory and its decade-long survey of the southern sky. The celebration of recent successes includes the discovery of almost ",
-      "pubDate": "Fri, 11 Dec 2026 14:56:33 -0700",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "NOIRLab News",
-        "key": "noirlab",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Observatories",
-          "Astronomy",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001f324494de8cec",
-      "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
-      "link": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
-      "desc": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
-      "pubDate": "Fri, 11 Dec 2026 21:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0004140f231c461d",
-      "title": "Historical Wind Tunnel Gallery",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
-      "desc": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright ",
-      "pubDate": "Fri, 11 Dec 2026 19:22:28 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000c5053c43008e2",
-      "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
-      "link": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
-      "desc": "Happy Hanukkah!",
-      "pubDate": "Fri, 11 Dec 2026 19:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0001bd7fda929f70",
-      "title": "Watch the Geminid meteor shower online with these free livestreams",
-      "link": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
-      "desc": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
-      "pubDate": "Fri, 11 Dec 2026 18:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000c68bd58042cf6",
-      "title": "The Roman's Detailed View of a Changing Galaxy",
-      "link": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
-      "desc": "NASA's Nancy Grace Roman Space Telescope is living up to expectations. It was planned as a 'wide, fast, and deep' observatory that would require only few hours to gather detailed images that other telescopes would need months of observation time to capture. One of its first images, of the merging Fo",
-      "pubDate": "Fri, 11 Dec 2026 17:09:18 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000ba0e6b96bfa3e",
-      "title": "Basic Object Motion",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion",
-      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its ",
-      "pubDate": "Fri, 11 Dec 2026 17:05:34 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0011db19f1f01329",
-      "title": "Free Fall without Air Resistance",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance",
-      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the obje",
-      "pubDate": "Fri, 11 Dec 2026 17:04:40 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
         ]
       }
     }

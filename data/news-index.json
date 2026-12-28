@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-27T19:56:44.785Z",
-  "lastRunId": "run-1798401402972-98fxh7",
+  "lastUpdated": "2026-12-28T12:12:34.018Z",
+  "lastRunId": "run-1798459951116-j6emkk",
   "stats": {
-    "totalStories": 3186,
-    "lastRunAdded": 6
+    "totalStories": 3197,
+    "lastRunAdded": 11
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"56629810c180a2fd2f21af37ff5fa37e\"",
-    "https://www.universetoday.com/feed": "W/\"6b316838-6c93\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"3f4c6ba37540c03d107e88bb35ad1f67\"",
-    "http://arxiv.org/rss/astro-ph": "d08e8f0ca1f58645aa909f1e5bb83e056fabe04953d20de93c900513631c4be2",
-    "https://spacenews.com/feed/": "W/\"bdf5b9bc1ff2af577c302fcfb9ff1094\"",
-    "https://www.astronomy.com/feed/": "W/\"8576486178f633de2ef267f53d9e16a2\"",
-    "https://spacepolicyonline.com/feed/": "\"75c2f23ec238fd287ae096d673b0ab75\""
+    "https://www.nasa.gov/news-release/feed/": "W/\"8f0ccf6b96a4541017818ccf60c9ea30\"",
+    "https://www.universetoday.com/feed": "W/\"6b324941-6c8d\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"8f0ccf6b96a4541017818ccf60c9ea30\"",
+    "http://arxiv.org/rss/astro-ph": "d2ee62d97f9006befa0a8b5440b81b79d7e8302829eb1db9b284d082635b3663",
+    "https://spacenews.com/feed/": "W/\"d117a5a0dfab7ebdd827d8775cd642c9\"",
+    "https://www.astronomy.com/feed/": "W/\"758aa1ee55584201d269fcd9e6a03a10\"",
+    "https://spacepolicyonline.com/feed/": "\"d01ea88e1ac28b9cf538a5b013450d3d\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -38247,6 +38247,138 @@
       "archivedDate": "2026-12-27",
       "collection": "evening",
       "archivedAt": "2026-12-27T19:56:44.785Z"
+    },
+    "0016481b0b8eae28": {
+      "id": "0016481b0b8eae28",
+      "canonicalUrl": "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots",
+      "title": "2026: The year of the James Webb Space Telescope's Little Red Dots",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-28",
+      "collection": "morning",
+      "archivedAt": "2026-12-28T12:12:34.017Z"
+    },
+    "000c9aa57ed99fec": {
+      "id": "000c9aa57ed99fec",
+      "canonicalUrl": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 28 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-28",
+      "collection": "morning",
+      "archivedAt": "2026-12-28T12:12:34.017Z"
+    },
+    "00117817ab711e62": {
+      "id": "00117817ab711e62",
+      "canonicalUrl": "https://www.astronomy.com/picture-of-the-day/photo/a-hollowed-out-soul",
+      "title": "A hollowed-out Soul",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-28",
+      "collection": "morning",
+      "archivedAt": "2026-12-28T12:12:34.017Z"
+    },
+    "001d49272eb05f6c": {
+      "id": "001d49272eb05f6c",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-monday-december-28-2026",
+      "title": "The Sky Today on Monday, December 28: The Moon mingles with Mars and Jupiter",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-28",
+      "collection": "morning",
+      "archivedAt": "2026-12-28T12:12:34.018Z"
+    },
+    "00105e837feddec0": {
+      "id": "00105e837feddec0",
+      "canonicalUrl": "https://www.astronomy.com/observing/how-to-read-the-february-digital-issue-of-astronomy-magazine",
+      "title": "How to read the February 2027 digital issue of Astronomy magazine",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 05:50:16 +0000",
+      "archivedDate": "2026-12-28",
+      "collection": "morning",
+      "archivedAt": "2026-12-28T12:12:34.018Z"
+    },
+    "000d45f73637a5ba": {
+      "id": "000d45f73637a5ba",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Mon, 28 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-28",
+      "collection": "morning",
+      "archivedAt": "2026-12-28T12:12:34.018Z"
+    },
+    "00063497ed0aa100": {
+      "id": "00063497ed0aa100",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four",
+      "title": "Counting Down to 2027: Four",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Mon, 28 Dec 2026 05:01:00 +0000",
+      "archivedDate": "2026-12-28",
+      "collection": "morning",
+      "archivedAt": "2026-12-28T12:12:34.018Z"
+    },
+    "0018a7f893b987bb": {
+      "id": "0018a7f893b987bb",
+      "canonicalUrl": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets",
+      "title": "Alien Rings Could Be Brighter Than Their Own Planets",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 28 Dec 2026 03:17:08 +0000",
+      "archivedDate": "2026-12-28",
+      "collection": "morning",
+      "archivedAt": "2026-12-28T12:12:34.018Z"
+    },
+    "001e12b977e60ef4": {
+      "id": "001e12b977e60ef4",
+      "canonicalUrl": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html",
+      "title": "ISS astronauts partially repair cooling system during second spacewalk",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 28 Dec 2026 05:50:10 EST",
+      "archivedDate": "2026-12-28",
+      "collection": "morning",
+      "archivedAt": "2026-12-28T12:12:34.018Z"
+    },
+    "001dd7e22cd5adeb": {
+      "id": "001dd7e22cd5adeb",
+      "canonicalUrl": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
+      "title": "Young Star System PDS 70 Mirrors Our Early Solar System",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sun, 27 Dec 2026 22:49:33 +0000",
+      "archivedDate": "2026-12-28",
+      "collection": "morning",
+      "archivedAt": "2026-12-28T12:12:34.018Z"
+    },
+    "000fafc8cc0b8dfc": {
+      "id": "000fafc8cc0b8dfc",
+      "canonicalUrl": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027",
+      "title": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
+      "source": "SpacePolicyOnline",
+      "sourceKey": "spacepolicyonline",
+      "category": "Space Industry & Policy",
+      "pubDate": "Sun, 27 Dec 2026 16:17:55 +0000",
+      "archivedDate": "2026-12-28",
+      "collection": "morning",
+      "archivedAt": "2026-12-28T12:12:34.018Z"
     }
   }
 }
