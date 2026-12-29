@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-28T12:12:34.018Z",
-  "lastRunId": "run-1798459951116-j6emkk",
+  "lastUpdated": "2026-12-29T00:16:25.496Z",
+  "lastRunId": "run-1798503382900-3dvzfy",
   "stats": {
-    "totalStories": 3197,
-    "lastRunAdded": 11
+    "totalStories": 3213,
+    "lastRunAdded": 16
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"8f0ccf6b96a4541017818ccf60c9ea30\"",
-    "https://www.universetoday.com/feed": "W/\"6b324941-6c8d\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"8f0ccf6b96a4541017818ccf60c9ea30\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"a332c718177c842f8d0766a94e21e75b\"",
+    "https://www.universetoday.com/feed": "W/\"6b32f629-6b99\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"a332c718177c842f8d0766a94e21e75b\"",
     "http://arxiv.org/rss/astro-ph": "d2ee62d97f9006befa0a8b5440b81b79d7e8302829eb1db9b284d082635b3663",
-    "https://spacenews.com/feed/": "W/\"d117a5a0dfab7ebdd827d8775cd642c9\"",
-    "https://www.astronomy.com/feed/": "W/\"758aa1ee55584201d269fcd9e6a03a10\"",
+    "https://spacenews.com/feed/": "W/\"33b5f856aba84f09630287ee0fd1f7e9\"",
+    "https://www.astronomy.com/feed/": "W/\"e327f25363684ac307b4d95863679ce0\"",
     "https://spacepolicyonline.com/feed/": "\"d01ea88e1ac28b9cf538a5b013450d3d\""
   },
   "articles": {
@@ -38379,6 +38379,198 @@
       "archivedDate": "2026-12-28",
       "collection": "morning",
       "archivedAt": "2026-12-28T12:12:34.018Z"
+    },
+    "001ffafb18d855d6": {
+      "id": "001ffafb18d855d6",
+      "canonicalUrl": "https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development",
+      "title": "The STASH Hibernation Experiment Enters Phase II Development",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 23:29:56 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "000f592eefb466dc": {
+      "id": "000f592eefb466dc",
+      "canonicalUrl": "https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development",
+      "title": "NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 23:28:33 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "0014641071a7692c": {
+      "id": "0014641071a7692c",
+      "canonicalUrl": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 28 Dec 2026 20:58:44 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "000221baf704c029": {
+      "id": "000221baf704c029",
+      "canonicalUrl": "https://www.astronomy.com/whats-launching-this-week/vega-c-opens-launch-week-after-starship-double-catch",
+      "title": "Vega C opens launch week after Starship double catch",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 17:10:29 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "000ef826d2671feb": {
+      "id": "000ef826d2671feb",
+      "canonicalUrl": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Space Industry & Policy",
+      "pubDate": "Mon, 28 Dec 2026 15:25:51 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "0019c4b9ca9175ea": {
+      "id": "0019c4b9ca9175ea",
+      "canonicalUrl": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 15:13:01 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "00167584b08ea256": {
+      "id": "00167584b08ea256",
+      "canonicalUrl": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
+      "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Mon, 28 Dec 2026 14:22:49 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "0012232e86b18a7d": {
+      "id": "0012232e86b18a7d",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-28-1882-the-birth-of-arthur-eddington",
+      "title": "Dec. 28, 1882: The birth of Arthur Eddington",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "0013d57288f89284": {
+      "id": "0013d57288f89284",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary",
+      "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Mon, 28 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "001c9f6c2083bd4c": {
+      "id": "001c9f6c2083bd4c",
+      "canonicalUrl": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
+      "title": "AI agents helped researchers beat human competitors in top cosmology contest",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "001e9850b0caa5b5": {
+      "id": "001e9850b0caa5b5",
+      "canonicalUrl": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+      "title": "The Double Cluster in Perseus isn't a true binary after all",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Mon, 28 Dec 2026 17:40:01 EST",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "0014bfa69786d1e7": {
+      "id": "0014bfa69786d1e7",
+      "canonicalUrl": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
+      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Mon, 28 Dec 2026 15:40:01 EST",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "000ae44bd46e7875": {
+      "id": "000ae44bd46e7875",
+      "canonicalUrl": "https://phys.org/news/2026-12-reveals-masses-stars-hd.html",
+      "title": "New study reveals masses of both stars in HD 70510",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Mon, 28 Dec 2026 14:40:01 EST",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "000321151fd6f16c": {
+      "id": "000321151fd6f16c",
+      "canonicalUrl": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+      "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 13:00:06 EST",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "0000ff01f83fa6d6": {
+      "id": "0000ff01f83fa6d6",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Mon, 28 Dec 2026 11:53:48 EST",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "000e8863c770c31e": {
+      "id": "000e8863c770c31e",
+      "canonicalUrl": "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html",
+      "title": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Mon, 28 Dec 2026 09:32:59 EST",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T00:16:25.496Z"
     }
   }
 }
