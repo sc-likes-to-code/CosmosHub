@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-29T11:30:32.770Z",
-  "lastRunId": "run-1798543829877-dhxdbi",
+  "lastUpdated": "2026-12-29T21:53:46.862Z",
+  "lastRunId": "run-1798581224381-jbts3e",
   "stats": {
-    "totalStories": 3223,
-    "lastRunAdded": 10
+    "totalStories": 3240,
+    "lastRunAdded": 17
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"7dc377efdd5301dc069fb26b87d8d316\"",
-    "https://www.universetoday.com/feed": "W/\"6b338cac-6fc4\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"7dc377efdd5301dc069fb26b87d8d316\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"50b4c2e5c3c912010ea21c4ff26252a0\"",
+    "https://www.universetoday.com/feed": "W/\"6b342b28-7389\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"47606f997c54368d4dc0afb8d0bbd902\"",
     "http://arxiv.org/rss/astro-ph": "aebd60e122843351cd37171c365fc7b2e2e2189681d4248682806c35155ebf18",
-    "https://spacenews.com/feed/": "W/\"d08a0ed67c8909c111d57891f7863b5f\"",
-    "https://www.astronomy.com/feed/": "W/\"f9190d373ae9cd6bcf0804accb091c0e\"",
+    "https://spacenews.com/feed/": "W/\"2715434b3d27926ddda7d3477fc04f55\"",
+    "https://www.astronomy.com/feed/": "W/\"c0906834591a617d536696ab6e8a2cb9\"",
     "https://spacepolicyonline.com/feed/": "\"bc329a77e23000fa35c0db2376cc87e4\""
   },
   "articles": {
@@ -38691,6 +38691,210 @@
       "archivedDate": "2026-12-29",
       "collection": "morning",
       "archivedAt": "2026-12-29T11:30:32.770Z"
+    },
+    "000a5cf217084374": {
+      "id": "000a5cf217084374",
+      "canonicalUrl": "https://www.universetoday.com/articles/gravity-shapes-seafloor-volcanoes-on-ocean-worlds",
+      "title": "Gravity Shapes Seafloor Volcanoes on Ocean Worlds",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 21:46:38 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "0015520bf82ebb61": {
+      "id": "0015520bf82ebb61",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Space Industry & Policy",
+      "pubDate": "Tue, 29 Dec 2026 21:05:59 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "0002c707f5addba4": {
+      "id": "0002c707f5addba4",
+      "canonicalUrl": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+      "title": "JWST Spies More of the Earliest Stars in the Universe",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 20:38:59 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "001e06c50e9bf497": {
+      "id": "001e06c50e9bf497",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
+      "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Tue, 29 Dec 2026 20:11:35 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "001802512d31f4f8": {
+      "id": "001802512d31f4f8",
+      "canonicalUrl": "https://www.jpl.nasa.gov/news/nasa-builds-skyfall-missions-heat-shield",
+      "title": "NASA Builds SkyFall Mission’s Heat Shield",
+      "source": "NASA JPL",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 29 Dec 2026 10:20:00 -0800",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "001b91aad5aed1cf": {
+      "id": "001b91aad5aed1cf",
+      "canonicalUrl": "https://www.astronomy.com/science/gemini-south-spots-a-nearby-supernova-in-ngc-1433",
+      "title": "Gemini South spots a nearby supernova in NGC 1433",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 15:50:03 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "000a1bd147f92752": {
+      "id": "000a1bd147f92752",
+      "canonicalUrl": "https://www.astronomy.com/observing/sky-guide-2027",
+      "title": "Download your free guide to the night sky in 2027",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 15:31:52 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "000ec58f47c4b17f": {
+      "id": "000ec58f47c4b17f",
+      "canonicalUrl": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 15:23:02 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "00054516b2452b17": {
+      "id": "00054516b2452b17",
+      "canonicalUrl": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
+      "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 29 Dec 2026 14:47:07 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "000aebbca7aca7e5": {
+      "id": "000aebbca7aca7e5",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-29-1888-the-andromeda-galaxy-is-photographed",
+      "title": "Dec. 29, 1888: The Andromeda Galaxy is photographed",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "0003b4db2c8ff615": {
+      "id": "0003b4db2c8ff615",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more",
+      "title": "The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "000065d641e52f85": {
+      "id": "000065d641e52f85",
+      "canonicalUrl": "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
+      "title": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 13:39:01 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "0011417384196b70": {
+      "id": "0011417384196b70",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
+      "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Space Industry & Policy",
+      "pubDate": "Tue, 29 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "001d5044af12fa44": {
+      "id": "001d5044af12fa44",
+      "canonicalUrl": "https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html",
+      "title": "Why E.T. might use galactic stellar beacons to attract attention",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Tue, 29 Dec 2026 15:00:02 EST",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "0000a8194d509579": {
+      "id": "0000a8194d509579",
+      "canonicalUrl": "https://www.astronomy.com/picture-of-the-day/photo/pinwheel-of-the-south",
+      "title": "Pinwheel of the south",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "000ea99858faf93f": {
+      "id": "000ea99858faf93f",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+      "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 29 Dec 2026 10:52:13 EST",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "0002e4174d49f6a2": {
+      "id": "0002e4174d49f6a2",
+      "canonicalUrl": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
+      "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Space Industry & Policy",
+      "pubDate": "Tue, 29 Dec 2026 10:00:06 EST",
+      "archivedDate": "2026-12-29",
+      "collection": "evening",
+      "archivedAt": "2026-12-29T21:53:46.862Z"
     }
   }
 }
