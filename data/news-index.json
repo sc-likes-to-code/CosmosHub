@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-29T00:16:25.496Z",
-  "lastRunId": "run-1798503382900-3dvzfy",
+  "lastUpdated": "2026-12-29T11:30:32.770Z",
+  "lastRunId": "run-1798543829877-dhxdbi",
   "stats": {
-    "totalStories": 3213,
-    "lastRunAdded": 16
+    "totalStories": 3223,
+    "lastRunAdded": 10
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"a332c718177c842f8d0766a94e21e75b\"",
-    "https://www.universetoday.com/feed": "W/\"6b32f629-6b99\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"a332c718177c842f8d0766a94e21e75b\"",
-    "http://arxiv.org/rss/astro-ph": "d2ee62d97f9006befa0a8b5440b81b79d7e8302829eb1db9b284d082635b3663",
-    "https://spacenews.com/feed/": "W/\"33b5f856aba84f09630287ee0fd1f7e9\"",
-    "https://www.astronomy.com/feed/": "W/\"e327f25363684ac307b4d95863679ce0\"",
-    "https://spacepolicyonline.com/feed/": "\"d01ea88e1ac28b9cf538a5b013450d3d\""
+    "https://www.nasa.gov/news-release/feed/": "W/\"7dc377efdd5301dc069fb26b87d8d316\"",
+    "https://www.universetoday.com/feed": "W/\"6b338cac-6fc4\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"7dc377efdd5301dc069fb26b87d8d316\"",
+    "http://arxiv.org/rss/astro-ph": "aebd60e122843351cd37171c365fc7b2e2e2189681d4248682806c35155ebf18",
+    "https://spacenews.com/feed/": "W/\"d08a0ed67c8909c111d57891f7863b5f\"",
+    "https://www.astronomy.com/feed/": "W/\"f9190d373ae9cd6bcf0804accb091c0e\"",
+    "https://spacepolicyonline.com/feed/": "\"bc329a77e23000fa35c0db2376cc87e4\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -38571,6 +38571,126 @@
       "archivedDate": "2026-12-29",
       "collection": "evening",
       "archivedAt": "2026-12-29T00:16:25.496Z"
+    },
+    "001beffb21e1be17": {
+      "id": "001beffb21e1be17",
+      "canonicalUrl": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+      "title": "The top 10 astronomical discoveries of 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "morning",
+      "archivedAt": "2026-12-29T11:30:32.770Z"
+    },
+    "0006a258e451f718": {
+      "id": "0006a258e451f718",
+      "canonicalUrl": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+      "title": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "morning",
+      "archivedAt": "2026-12-29T11:30:32.770Z"
+    },
+    "001c0ee7c6bb557c": {
+      "id": "001c0ee7c6bb557c",
+      "canonicalUrl": "https://www.universetoday.com/articles/why-et-might-use-galactic-stellar-beacons-to-attract-attention",
+      "title": "Why E.T. Might Use Galactic Stellar Beacons To Attract Attention",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 10:09:41 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "morning",
+      "archivedAt": "2026-12-29T11:30:32.770Z"
+    },
+    "0005a2c2690200b2": {
+      "id": "0005a2c2690200b2",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-29-2026",
+      "title": "The Sky Today on Tuesday, December 29: Cruise to open cluster NGC 1662",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "morning",
+      "archivedAt": "2026-12-29T11:30:32.770Z"
+    },
+    "00160dac01ee8d23": {
+      "id": "00160dac01ee8d23",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Tue, 29 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "morning",
+      "archivedAt": "2026-12-29T11:30:32.770Z"
+    },
+    "0018a543d95241c8": {
+      "id": "0018a543d95241c8",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three",
+      "title": "Counting Down to 2027: Three",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Tue, 29 Dec 2026 05:00:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "morning",
+      "archivedAt": "2026-12-29T11:30:32.770Z"
+    },
+    "000c9c6e7bb025d0": {
+      "id": "000c9c6e7bb025d0",
+      "canonicalUrl": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
+      "title": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 04:28:29 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "morning",
+      "archivedAt": "2026-12-29T11:30:32.770Z"
+    },
+    "00138d002f5c34f8": {
+      "id": "00138d002f5c34f8",
+      "canonicalUrl": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability",
+      "title": "How White Dwarf Magnetism Could Power Alien Habitability",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 02:55:43 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "morning",
+      "archivedAt": "2026-12-29T11:30:32.770Z"
+    },
+    "001c7040ce2646e1": {
+      "id": "001c7040ce2646e1",
+      "canonicalUrl": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
+      "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Tue, 29 Dec 2026 01:59:00 +0000",
+      "archivedDate": "2026-12-29",
+      "collection": "morning",
+      "archivedAt": "2026-12-29T11:30:32.770Z"
+    },
+    "0003ef3448d5f17c": {
+      "id": "0003ef3448d5f17c",
+      "canonicalUrl": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
+      "title": "SpaceX catches Starship booster, setting stage for a rocket milestone",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Space Industry & Policy",
+      "pubDate": "Tue, 22 Dec 2026 16:20:01 EST",
+      "archivedDate": "2026-12-29",
+      "collection": "morning",
+      "archivedAt": "2026-12-29T11:30:32.770Z"
     }
   }
 }

@@ -1,8 +1,172 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T00:16:35.862Z",
+  "generatedAt": "2026-12-29T11:30:41.511Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001beffb21e1be17",
+      "title": "The top 10 astronomical discoveries of 2026",
+      "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+      "desc": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
+      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0006a258e451f718",
+      "title": "Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today",
+      "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+      "desc": "Two astronauts will perform the third in a series of three spacewalks to replace a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001c0ee7c6bb557c",
+      "title": "Why E.T. Might Use Galactic Stellar Beacons To Attract Attention",
+      "link": "https://www.universetoday.com/articles/why-et-might-use-galactic-stellar-beacons-to-attract-attention",
+      "desc": "When searching for extraterrestrial intelligence, a civilization that felt particularly isolated might simply use a stellar beacon as a last-ditch effort to attract as much attention as possible.  Or so says the author of a new independent paper.",
+      "pubDate": "Tue, 29 Dec 2026 10:09:41 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0005a2c2690200b2",
+      "title": "The Sky Today on Tuesday, December 29: Cruise to open cluster NGC 1662",
+      "link": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-29-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 28: The Moon mingles with Mars and Jupiter Wait for the figure of Orion to rise this evening, then gaze toward the curve of his bow (sometimes also drawn as his shield) near his western border. Just west of the nor",
+      "pubDate": "Tue, 29 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00160dac01ee8d23",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus",
+      "desc": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation ",
+      "pubDate": "Tue, 29 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0018a543d95241c8",
+      "title": "Counting Down to 2027: Three",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three",
+      "desc": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "pubDate": "Tue, 29 Dec 2026 05:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000c9c6e7bb025d0",
+      "title": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
+      "link": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
+      "desc": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we’ve been able to detect them around other stars. A new paper by lead author Aislyn Bell at Johns Hopkins ",
+      "pubDate": "Tue, 29 Dec 2026 04:28:29 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00138d002f5c34f8",
+      "title": "How White Dwarf Magnetism Could Power Alien Habitability",
+      "link": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability",
+      "desc": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet orbiting within a star’s habitable zone, that region where temperatures are just right for liquid water to exist, was sufficient for life to emerge. How",
+      "pubDate": "Tue, 29 Dec 2026 02:55:43 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001c7040ce2646e1",
+      "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
+      "link": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
+      "desc": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it with the naked eye, we see a glowing cloud of gas and dust, generally greenish-gray. Zero in on it with a telescope, and ",
+      "pubDate": "Tue, 29 Dec 2026 01:59:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "001ffafb18d855d6",
       "title": "The STASH Hibernation Experiment Enters Phase II Development",
@@ -384,44 +548,6 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000d45f73637a5ba",
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba",
-      "desc": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
-      "pubDate": "Mon, 28 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00063497ed0aa100",
-      "title": "Counting Down to 2027: Four",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four",
-      "desc": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
-      "pubDate": "Mon, 28 Dec 2026 05:01:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }
@@ -9140,134 +9266,6 @@
           "NASA",
           "Space",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "000062bde22dbf8c",
-      "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026",
-      "desc": "On Dec. 13, 2012, a Chinese spacecraft flew by the asteroid Toutatis. Here's why it mattered.",
-      "pubDate": "Sun, 13 Dec 2026 15:32:31 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001b2efe917f14ec",
-      "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
-      "link": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
-      "desc": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
-      "pubDate": "Sun, 13 Dec 2026 15:00:00 +0000",
-      "category": "Space Industry & Policy",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001d0608347ca9a9",
-      "title": "Dec. 13, 2012: Chang’e 2 flies by Toutatis",
-      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-13-2012-change-2-flies-by-toutatis",
-      "desc": "After the successful completion of its Moon mission, China’s Chang’e 2 probe departed lunar orbit on June 9, 2011, and began its trip to asteroid 4179 Toutatis. After a brief layover at the Sun-Earth L2 Lagranian point, Chang’e 2 executed its flyby of the asteroid on Dec. 13, 2012. The flyby itself ",
-      "pubDate": "Sun, 13 Dec 2026 14:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0011b50c3fe8aee8",
-      "title": "Could a Spacecraft Surf Its Own Gravitational Waves?",
-      "link": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
-      "desc": "The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That’s the case for rocket fuel, xenon, or even light itself in the case of a “photon rocket” that pushes itself by shining a laser beam as its engine. But there’s another potential method a rea",
-      "pubDate": "Sun, 13 Dec 2026 13:23:41 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Universe Today",
-        "key": "universe",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0001416f47dd8179",
-      "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
-      "link": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
-      "desc": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
-      "pubDate": "Sun, 13 Dec 2026 13:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "001b0ab8b10150fc",
-      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
-      "link": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
-      "desc": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in orbit around our Milky Way galaxy. Roman",
-      "pubDate": "Sun, 13 Dec 2026 17:00:04 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00061761ed6457f8",
-      "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
-      "link": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
-      "desc": "Newly released images from NASA's Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
-      "pubDate": "Sun, 13 Dec 2026 17:00:01 EST",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
         ]
       }
     }
