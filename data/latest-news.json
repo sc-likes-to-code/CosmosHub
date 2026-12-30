@@ -1,8 +1,119 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T21:53:56.492Z",
+  "generatedAt": "2026-12-30T11:08:31.960Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000a7906da68e2a1",
+      "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
+      "link": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
+      "desc": "The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026",
+      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000d1f190e20853f",
+      "title": "The Sky Today on Wednesday, December 30: View the Last Quarter Moon",
+      "link": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-30-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 29: Cruise to open cluster NGC 1662 Last Quarter Moon occurs at 1:59 P.M. EST, with the Moon now in Virgo. Although it requires getting up early, the Last Quarter Moon offers a unique view of our satellite as the S",
+      "pubDate": "Wed, 30 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00197a52787568ca",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year",
+      "desc": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+      "pubDate": "Wed, 30 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001bd41035960ab3",
+      "title": "Counting Down to 2027: Two",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
+      "desc": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "pubDate": "Wed, 30 Dec 2026 05:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001f8c632e4979d0",
+      "title": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
+      "link": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+      "desc": "Studying protoplanets, also called planetary embryos or “baby” planets, is essential for understanding how the Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display similar charact",
+      "pubDate": "Wed, 30 Dec 2026 03:13:58 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001d6dfafa8d403a",
+      "title": "ISS Cooling Loop B Back in Operation",
+      "link": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation",
+      "desc": "After a third spacewalk today, external Cooling Loop B is fully back in operation at the International Space Station. NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk completed […]",
+      "pubDate": "Tue, 29 Dec 2026 23:04:41 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
     {
       "id": "000a5cf217084374",
       "title": "Gravity Shapes Seafloor Volcanoes on Ocean Worlds",
@@ -386,44 +497,6 @@
       }
     },
     {
-      "id": "00160dac01ee8d23",
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus",
-      "desc": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation ",
-      "pubDate": "Tue, 29 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0018a543d95241c8",
-      "title": "Counting Down to 2027: Three",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three",
-      "desc": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-      "pubDate": "Tue, 29 Dec 2026 05:00:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "0002e4174d49f6a2",
       "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
       "link": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
@@ -677,24 +750,6 @@
           "Physics",
           "Space",
           "Research"
-        ]
-      }
-    },
-    {
-      "id": "0016481b0b8eae28",
-      "title": "2026: The year of the James Webb Space Telescope's Little Red Dots",
-      "link": "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots",
-      "desc": "Research and news surrounding the James Webb Space Telescope's Little Red Dots came in thick and fast over the last 12 months.",
-      "pubDate": "Mon, 28 Dec 2026 11:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     },
@@ -2101,24 +2156,6 @@
         "tags": [
           "ESA",
           "Europe",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0002c46df61a79d2",
-      "title": "The Sky Today on Wednesday, December 23: December’s Full Cold Super Moon shines",
-      "link": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-23-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 22: Venus stands north of Zubenelgenubi Full Moon occurs at 8:28 P.M. EST this evening. The December Full Moon is also known as the Cold Moon, and this particular Full Moon is also a Super Moon, which happens when ",
-      "pubDate": "Wed, 23 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
           "Science"
         ]
       }
@@ -9214,44 +9251,6 @@
       "title": "The Mass Distributions and Metallicity Dependence of Sub-Neptunes and Super-Earths",
       "link": "https://arxiv.org/abs/2612.18249",
       "desc": "arXiv:2612.18249v1 Announce Type: new \nAbstract: The origin of the radius valley separating rocky super-Earths from lower-density sub-Neptunes remains a central question in planet formation. It is still unclear whether planets on either side of the radius valley exhibit distinct mass distributions a",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00153429b2218f90",
-      "title": "The non-thermal pressure profile of the Perseus cluster",
-      "link": "https://arxiv.org/abs/2612.18097",
-      "desc": "arXiv:2612.18097v1 Announce Type: new \nAbstract: We predict the non-thermal pressure (NTP) within the Perseus cluster, driven by gravitational processes such as mergers and accretion, and AGN feedback due to jet outbursts and bubble heating. We compare our predictions to the recent XRISM observation",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0019438dc7d7e092",
-      "title": "The Real-Bogus Machine Learning Model for the Vera C. Rubin Observatory",
-      "link": "https://arxiv.org/abs/2612.17547",
-      "desc": "arXiv:2612.17547v1 Announce Type: new \nAbstract: We present the machine learning reliability (Real/Bogus) model for the Vera C. Rubin Observatory. The model is a Convolutional Neural Network (CNN) that is applied to all image difference detections in the Rubin data. The model is trained as a binary ",
       "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {

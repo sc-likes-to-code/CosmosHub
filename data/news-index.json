@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-29T21:53:46.862Z",
-  "lastRunId": "run-1798581224381-jbts3e",
+  "lastUpdated": "2026-12-30T11:08:21.438Z",
+  "lastRunId": "run-1798628898646-vnw3mu",
   "stats": {
-    "totalStories": 3240,
-    "lastRunAdded": 17
+    "totalStories": 3246,
+    "lastRunAdded": 6
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"50b4c2e5c3c912010ea21c4ff26252a0\"",
-    "https://www.universetoday.com/feed": "W/\"6b342b28-7389\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"47606f997c54368d4dc0afb8d0bbd902\"",
-    "http://arxiv.org/rss/astro-ph": "aebd60e122843351cd37171c365fc7b2e2e2189681d4248682806c35155ebf18",
-    "https://spacenews.com/feed/": "W/\"2715434b3d27926ddda7d3477fc04f55\"",
-    "https://www.astronomy.com/feed/": "W/\"c0906834591a617d536696ab6e8a2cb9\"",
-    "https://spacepolicyonline.com/feed/": "\"bc329a77e23000fa35c0db2376cc87e4\""
+    "https://www.nasa.gov/news-release/feed/": "W/\"cf04a5f3f12f26b7d9f23da10c0ca33c\"",
+    "https://www.universetoday.com/feed": "W/\"6b34de63-73dd\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"cf04a5f3f12f26b7d9f23da10c0ca33c\"",
+    "http://arxiv.org/rss/astro-ph": "3539a76debc0f8da32c85ea3d943fabfb17e0316b7985535108b3a26cb9b7db9",
+    "https://spacenews.com/feed/": "W/\"c272d5a56741458cdae50606672f36dc\"",
+    "https://www.astronomy.com/feed/": "W/\"199977224a4e12948bacb80e7d04b381\"",
+    "https://spacepolicyonline.com/feed/": "\"180bebadb18dcd9f610ef80dc3a46339\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -38895,6 +38895,78 @@
       "archivedDate": "2026-12-29",
       "collection": "evening",
       "archivedAt": "2026-12-29T21:53:46.862Z"
+    },
+    "000a7906da68e2a1": {
+      "id": "000a7906da68e2a1",
+      "canonicalUrl": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
+      "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "morning",
+      "archivedAt": "2026-12-30T11:08:21.438Z"
+    },
+    "000d1f190e20853f": {
+      "id": "000d1f190e20853f",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-30-2026",
+      "title": "The Sky Today on Wednesday, December 30: View the Last Quarter Moon",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 30 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "morning",
+      "archivedAt": "2026-12-30T11:08:21.438Z"
+    },
+    "00197a52787568ca": {
+      "id": "00197a52787568ca",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Wed, 30 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "morning",
+      "archivedAt": "2026-12-30T11:08:21.438Z"
+    },
+    "001bd41035960ab3": {
+      "id": "001bd41035960ab3",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
+      "title": "Counting Down to 2027: Two",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Wed, 30 Dec 2026 05:00:00 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "morning",
+      "archivedAt": "2026-12-30T11:08:21.438Z"
+    },
+    "001f8c632e4979d0": {
+      "id": "001f8c632e4979d0",
+      "canonicalUrl": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+      "title": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 30 Dec 2026 03:13:58 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "morning",
+      "archivedAt": "2026-12-30T11:08:21.438Z"
+    },
+    "001d6dfafa8d403a": {
+      "id": "001d6dfafa8d403a",
+      "canonicalUrl": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation",
+      "title": "ISS Cooling Loop B Back in Operation",
+      "source": "SpacePolicyOnline",
+      "sourceKey": "spacepolicyonline",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 29 Dec 2026 23:04:41 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "morning",
+      "archivedAt": "2026-12-30T11:08:21.438Z"
     }
   }
 }
