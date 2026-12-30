@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-30T11:08:21.438Z",
-  "lastRunId": "run-1798628898646-vnw3mu",
+  "lastUpdated": "2026-12-30T23:17:49.419Z",
+  "lastRunId": "run-1798672666414-xw5uzy",
   "stats": {
-    "totalStories": 3246,
-    "lastRunAdded": 6
+    "totalStories": 3265,
+    "lastRunAdded": 19
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"cf04a5f3f12f26b7d9f23da10c0ca33c\"",
-    "https://www.universetoday.com/feed": "W/\"6b34de63-73dd\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"cf04a5f3f12f26b7d9f23da10c0ca33c\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"104752dc735ecaca6c1d4e5bf36d8c0a\"",
+    "https://www.universetoday.com/feed": "W/\"6b358710-744c\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"104752dc735ecaca6c1d4e5bf36d8c0a\"",
     "http://arxiv.org/rss/astro-ph": "3539a76debc0f8da32c85ea3d943fabfb17e0316b7985535108b3a26cb9b7db9",
-    "https://spacenews.com/feed/": "W/\"c272d5a56741458cdae50606672f36dc\"",
-    "https://www.astronomy.com/feed/": "W/\"199977224a4e12948bacb80e7d04b381\"",
-    "https://spacepolicyonline.com/feed/": "\"180bebadb18dcd9f610ef80dc3a46339\""
+    "https://spacenews.com/feed/": "W/\"b038c332856a53ff45d0bdcf0947bfbf\"",
+    "https://www.astronomy.com/feed/": "W/\"726fe7f7d796a2c4f0dcd3da96e2c9af\"",
+    "https://spacepolicyonline.com/feed/": "\"e1b76de9414e1a75894c3d8357bd9862\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -38967,6 +38967,234 @@
       "archivedDate": "2026-12-30",
       "collection": "morning",
       "archivedAt": "2026-12-30T11:08:21.438Z"
+    },
+    "000a742047b91c58": {
+      "id": "000a742047b91c58",
+      "canonicalUrl": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Space Industry & Policy",
+      "pubDate": "Wed, 30 Dec 2026 20:20:27 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "0016437cc4668048": {
+      "id": "0016437cc4668048",
+      "canonicalUrl": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 30 Dec 2026 19:21:39 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "0001da132127c465": {
+      "id": "0001da132127c465",
+      "canonicalUrl": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Space Industry & Policy",
+      "pubDate": "Wed, 30 Dec 2026 19:07:59 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "0002768be33876de": {
+      "id": "0002768be33876de",
+      "canonicalUrl": "https://www.universetoday.com/articles/hubble-manages-to-take-an-indirect-peek-inside-haumea",
+      "title": "Hubble Manages to take an Indirect Peek inside Haumea",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 30 Dec 2026 19:00:00 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "0003a9f2a019f440": {
+      "id": "0003a9f2a019f440",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026",
+      "title": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Wed, 30 Dec 2026 16:44:32 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "0000a42ef7afe6ae": {
+      "id": "0000a42ef7afe6ae",
+      "canonicalUrl": "https://www.nasa.gov/image-article/snowy-chicago",
+      "title": "Snowy Chicago",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 30 Dec 2026 16:33:12 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "001107ee8123c885": {
+      "id": "001107ee8123c885",
+      "canonicalUrl": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026",
+      "title": "Home of human spaceflight... from space  | Space photo of the day for Dec. 30, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 30 Dec 2026 16:12:32 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "000c8ae653c7223e": {
+      "id": "000c8ae653c7223e",
+      "canonicalUrl": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
+      "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 30 Dec 2026 16:00:00 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "00011d2132f67e9a": {
+      "id": "00011d2132f67e9a",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-30-2000-cassini-flies-past-jupiter",
+      "title": "Dec. 30, 2000: Cassini flies past Jupiter",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 30 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "00155a2f8db26f30": {
+      "id": "00155a2f8db26f30",
+      "canonicalUrl": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video",
+      "title": "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Wed, 30 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "00084de627cc7c10": {
+      "id": "00084de627cc7c10",
+      "canonicalUrl": "https://www.universetoday.com/articles/nasa-wants-to-swap-out-astronauts-cellular-batteries-to-survive-mars",
+      "title": "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 30 Dec 2026 13:32:35 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "00030ec8dd153157": {
+      "id": "00030ec8dd153157",
+      "canonicalUrl": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-of-2026-halo-star-trek-star-wars-and-more",
+      "title": "Best space and sci-fi games of 2026: Halo, Star Trek, Star Wars and more",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "0003582e5b0aa48d": {
+      "id": "0003582e5b0aa48d",
+      "canonicalUrl": "https://www.astronomy.com/picture-of-the-day/photo/budding-stars",
+      "title": "Budding stars",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 30 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "0002491661ac8acc": {
+      "id": "0002491661ac8acc",
+      "canonicalUrl": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+      "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Wed, 30 Dec 2026 12:00:01 EST",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "000ce0f73e97cedc": {
+      "id": "000ce0f73e97cedc",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Wed, 30 Dec 2026 10:49:22 EST",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "00101d3b7137abcf": {
+      "id": "00101d3b7137abcf",
+      "canonicalUrl": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
+      "title": "Giant radio bubbles offer clues to the origin of odd radio circles",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 30 Dec 2026 09:30:02 EST",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "001a3a69b6d13f41": {
+      "id": "001a3a69b6d13f41",
+      "canonicalUrl": "https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html",
+      "title": "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Wed, 30 Dec 2026 08:40:02 EST",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "0002220d781b47f3": {
+      "id": "0002220d781b47f3",
+      "canonicalUrl": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
+      "title": "How life could survive Mars' harsh conditions",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Research & Science",
+      "pubDate": "Wed, 30 Dec 2026 07:00:08 EST",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "001c61c7acd551b9": {
+      "id": "001c61c7acd551b9",
+      "canonicalUrl": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
+      "title": "Astronauts successfully replace cooling pump on ISS: NASA",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Wed, 30 Dec 2026 06:40:04 EST",
+      "archivedDate": "2026-12-30",
+      "collection": "evening",
+      "archivedAt": "2026-12-30T23:17:49.419Z"
     }
   }
 }
