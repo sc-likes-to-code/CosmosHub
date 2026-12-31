@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-30T23:17:49.419Z",
-  "lastRunId": "run-1798672666414-xw5uzy",
+  "lastUpdated": "2026-12-31T11:27:34.855Z",
+  "lastRunId": "run-1798716452280-o9p8f3",
   "stats": {
-    "totalStories": 3265,
-    "lastRunAdded": 19
+    "totalStories": 3271,
+    "lastRunAdded": 6
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"104752dc735ecaca6c1d4e5bf36d8c0a\"",
-    "https://www.universetoday.com/feed": "W/\"6b358710-744c\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"104752dc735ecaca6c1d4e5bf36d8c0a\"",
-    "http://arxiv.org/rss/astro-ph": "3539a76debc0f8da32c85ea3d943fabfb17e0316b7985535108b3a26cb9b7db9",
+    "https://www.nasa.gov/news-release/feed/": "W/\"0e4ac1868b096881aabe2988b3571125\"",
+    "https://www.universetoday.com/feed": "W/\"6b362fc2-7577\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"0e4ac1868b096881aabe2988b3571125\"",
+    "http://arxiv.org/rss/astro-ph": "e3a8b517dd936dd7312520da452eb6663fab7df41f066816fe3d293ebef5c905",
     "https://spacenews.com/feed/": "W/\"b038c332856a53ff45d0bdcf0947bfbf\"",
-    "https://www.astronomy.com/feed/": "W/\"726fe7f7d796a2c4f0dcd3da96e2c9af\"",
-    "https://spacepolicyonline.com/feed/": "\"e1b76de9414e1a75894c3d8357bd9862\""
+    "https://www.astronomy.com/feed/": "W/\"d47da07e4363459a3c90d823934d1f78\"",
+    "https://spacepolicyonline.com/feed/": "\"b7631877fae85e8ed141fc6f1c6a6aaa\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -39195,6 +39195,78 @@
       "archivedDate": "2026-12-30",
       "collection": "evening",
       "archivedAt": "2026-12-30T23:17:49.419Z"
+    },
+    "0014faf82b677582": {
+      "id": "0014faf82b677582",
+      "canonicalUrl": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
+      "title": "Travel through cosmic time with the best astronomy images of 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "morning",
+      "archivedAt": "2026-12-31T11:27:34.855Z"
+    },
+    "0001e6f054c7eef3": {
+      "id": "0001e6f054c7eef3",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-thursday-december-31-2026",
+      "title": "The Sky Today on Thursday, December 31: Find distant Uranus",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 31 Dec 2026 09:00:00 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "morning",
+      "archivedAt": "2026-12-31T11:27:34.855Z"
+    },
+    "001f31c258b2b900": {
+      "id": "001f31c258b2b900",
+      "canonicalUrl": "https://www.universetoday.com/articles/a-puzzling-luminous-red-nova-remnant-is-dimming-once-again",
+      "title": "A Puzzling Luminous Red Nova Remnant Is Dimming Once Again",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 31 Dec 2026 08:44:00 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "morning",
+      "archivedAt": "2026-12-31T11:27:34.855Z"
+    },
+    "0011a5992e7ae576": {
+      "id": "0011a5992e7ae576",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Thu, 31 Dec 2026 05:05:00 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "morning",
+      "archivedAt": "2026-12-31T11:27:34.855Z"
+    },
+    "0003d759ac975c39": {
+      "id": "0003d759ac975c39",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
+      "title": "Counting Down to 2027: One",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Thu, 31 Dec 2026 05:00:00 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "morning",
+      "archivedAt": "2026-12-31T11:27:34.855Z"
+    },
+    "0008f07a74739211": {
+      "id": "0008f07a74739211",
+      "canonicalUrl": "https://www.universetoday.com/articles/uv-light-turns-titans-icy-clouds-into-organic-factories",
+      "title": "UV Light Turns Titan's Icy Clouds into Organic Factories",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 31 Dec 2026 02:36:23 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "morning",
+      "archivedAt": "2026-12-31T11:27:34.855Z"
     }
   }
 }

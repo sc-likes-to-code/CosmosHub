@@ -1,8 +1,118 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T23:18:00.019Z",
+  "generatedAt": "2026-12-31T11:27:44.624Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0014faf82b677582",
+      "title": "Travel through cosmic time with the best astronomy images of 2026",
+      "link": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
+      "desc": "Let's take a cosmic walk down memory lane.",
+      "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0001e6f054c7eef3",
+      "title": "The Sky Today on Thursday, December 31: Find distant Uranus",
+      "link": "https://www.astronomy.com/observing/the-sky-today-thursday-december-31-2026",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 30: View the Last Quarter Moon The Pleiades (M45) is an easy-to-spot open cluster in the constellation Taurus. It already stands some 60° high in the east by 7 P.M. local time. An excellent target for binoculars or",
+      "pubDate": "Thu, 31 Dec 2026 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001f31c258b2b900",
+      "title": "A Puzzling Luminous Red Nova Remnant Is Dimming Once Again",
+      "link": "https://www.universetoday.com/articles/a-puzzling-luminous-red-nova-remnant-is-dimming-once-again",
+      "desc": "V838 Mon is the product of two stars coalescing into one unstable star, known as a luminous red nova. Such events are rare in our galaxy. But this red nova star's recent, continual dimming presents astronomers with an even greater stellar puzzle.",
+      "pubDate": "Thu, 31 Dec 2026 08:44:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0011a5992e7ae576",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
+      "desc": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wr",
+      "pubDate": "Thu, 31 Dec 2026 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0003d759ac975c39",
+      "title": "Counting Down to 2027: One",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
+      "desc": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "pubDate": "Thu, 31 Dec 2026 05:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0008f07a74739211",
+      "title": "UV Light Turns Titan's Icy Clouds into Organic Factories",
+      "link": "https://www.universetoday.com/articles/uv-light-turns-titans-icy-clouds-into-organic-factories",
+      "desc": "Saturn’s moon, Titan, is almost an enigma, as it’s a moon, but it has a dense atmosphere. Not only that, but its atmosphere is event denser than Earth’s. While other solar system moons like Io, Triton, and Callisto have gas envelopes that can be considered “atmospheres”, Titan’s atmosphere still rei",
+      "pubDate": "Thu, 31 Dec 2026 02:36:23 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "000a742047b91c58",
       "title": "2026 NASA Engineering & Safety Center Honor Awards",
@@ -328,44 +438,6 @@
         "cardClass": "spacedotcom",
         "tags": [
           "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00197a52787568ca",
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year",
-      "desc": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
-      "pubDate": "Wed, 30 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001bd41035960ab3",
-      "title": "Counting Down to 2027: Two",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
-      "desc": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
-      "pubDate": "Wed, 30 Dec 2026 05:00:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }
@@ -6717,24 +6789,6 @@
       }
     },
     {
-      "id": "00059c4bd2eff694",
-      "title": "The Sky Today on Thursday, December 17: The Charioteer’s brightest cluster",
-      "link": "https://www.astronomy.com/observing/the-sky-today-thursday-december-17-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 16: Gas giant moons on display In the east this evening, the large constellation Auriga is anchored by its bright luminary Capella, shining at magnitude 0.1 high above the horizon around 9 P.M. local time. Open clu",
-      "pubDate": "Thu, 17 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
       "id": "0012a14819b6f53d",
       "title": "Hera closes in on worldlet in motion",
       "link": "https://phys.org/news/2026-12-hera-worldlet-motion.html",
@@ -9185,63 +9239,6 @@
       "title": "Frequency Averaging of the Opacity of Expanding Supernova Envelopes",
       "link": "https://arxiv.org/abs/2612.17742",
       "desc": "arXiv:2612.17742v1 Announce Type: new \nAbstract: We consider the frequency averaging of the radiative transfer equation in the comoving frame for freely and homologously expanding supernova envelopes. We show that the standard averaging over a frequency interval does not allow the Doppler term with ",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000b067338a26476",
-      "title": "Improved Constraints on the Central Intermediate-Mass Black Hole in Omega Centauri via an Expanded High-Velocity Stellar Sample",
-      "link": "https://arxiv.org/abs/2612.17784",
-      "desc": "arXiv:2612.17784v1 Announce Type: new \nAbstract: The massive star cluster Omega Centauri is a candidate for hosting an intermediate-mass black hole (IMBH). Previous proper-motion measurements revealed seven fast stars in the cluster centre, whose motions can be explained by an IMBH. We use JWST/NIRS",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000f13807e55041c",
-      "title": "It's only a paper MOND: Flat megaparsec-scale rotation curves as an artifact of photometric isolation",
-      "link": "https://arxiv.org/abs/2612.18036",
-      "desc": "arXiv:2612.18036v1 Announce Type: new \nAbstract: Flat rotation curves of galaxies at kpc scale have been interpreted as evidence for dark matter. An alternative phenomenology, Modified Newtonian Dynamics (MOND), predicts that the flatness extends to the Mpc scale, whose observational detection is cl",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0013181a3e5b3b98",
-      "title": "Large-scale metal enrichment by reionization-era dwarf galaxies in the VESTRAL simulation",
-      "link": "https://arxiv.org/abs/2612.17543",
-      "desc": "arXiv:2612.17543v1 Announce Type: new \nAbstract: Feedback-driven galactic outflows from early galaxies are thought to enrich the intergalactic medium (IGM) at high redshift. We study the spatial extent and efficiency of metal enrichment by low-mass reionization-era galaxies on large scales, i.e. sig",
       "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
