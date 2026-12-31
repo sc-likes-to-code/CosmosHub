@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-31T11:27:34.855Z",
-  "lastRunId": "run-1798716452280-o9p8f3",
+  "lastUpdated": "2026-12-31T21:29:38.144Z",
+  "lastRunId": "run-1798752576408-pdk9i9",
   "stats": {
-    "totalStories": 3271,
-    "lastRunAdded": 6
+    "totalStories": 3284,
+    "lastRunAdded": 13
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"0e4ac1868b096881aabe2988b3571125\"",
-    "https://www.universetoday.com/feed": "W/\"6b362fc2-7577\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"0e4ac1868b096881aabe2988b3571125\"",
+    "https://www.nasa.gov/news-release/feed/": "W/\"60ace041b7b14a55dd115d738b39db2e\"",
+    "https://www.universetoday.com/feed": "W/\"6b36bc66-778b\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"adb6017c47e3b306b3e568ca0c936e54\"",
     "http://arxiv.org/rss/astro-ph": "e3a8b517dd936dd7312520da452eb6663fab7df41f066816fe3d293ebef5c905",
-    "https://spacenews.com/feed/": "W/\"b038c332856a53ff45d0bdcf0947bfbf\"",
-    "https://www.astronomy.com/feed/": "W/\"d47da07e4363459a3c90d823934d1f78\"",
+    "https://spacenews.com/feed/": "W/\"ce86fa1fab92a9111e325cba58d7ca53\"",
+    "https://www.astronomy.com/feed/": "W/\"e8a33396df43d0945dabe97dd61d1a6a\"",
     "https://spacepolicyonline.com/feed/": "\"b7631877fae85e8ed141fc6f1c6a6aaa\""
   },
   "articles": {
@@ -39267,6 +39267,162 @@
       "archivedDate": "2026-12-31",
       "collection": "morning",
       "archivedAt": "2026-12-31T11:27:34.855Z"
+    },
+    "001302361a7665e8": {
+      "id": "001302361a7665e8",
+      "canonicalUrl": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Thu, 31 Dec 2026 17:00:05 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "000003fa70817da6": {
+      "id": "000003fa70817da6",
+      "canonicalUrl": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+      "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "00031d4f2c43db69": {
+      "id": "00031d4f2c43db69",
+      "canonicalUrl": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
+      "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 31 Dec 2026 15:52:16 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "0004d4358ce57e6d": {
+      "id": "0004d4358ce57e6d",
+      "canonicalUrl": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 31 Dec 2026 15:38:20 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "00180ae51e76829f": {
+      "id": "00180ae51e76829f",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+      "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 31 Dec 2026 15:07:30 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "000fe2109fc8093b": {
+      "id": "000fe2109fc8093b",
+      "canonicalUrl": "https://www.astronomy.com/science/dark-matter-more-than-meets-the-eye",
+      "title": "Dark matter: More than meets the eye",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "0005c3b8a6cb8463": {
+      "id": "0005c3b8a6cb8463",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-31-1864-the-birth-of-robert-aitken",
+      "title": "Dec. 31, 1864: The birth of Robert Aitken",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "00075235f7c63ff1": {
+      "id": "00075235f7c63ff1",
+      "canonicalUrl": "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year",
+      "title": "The Quadrantid Meteors, Earth at Perihelion and Venus at Dawn Kick Off the New Year",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 31 Dec 2026 13:59:54 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "001658a44fbdbef5": {
+      "id": "001658a44fbdbef5",
+      "canonicalUrl": "https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century",
+      "title": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Thu, 31 Dec 2026 13:00:00 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "0010ff6a77ee90d7": {
+      "id": "0010ff6a77ee90d7",
+      "canonicalUrl": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
+      "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 31 Dec 2026 12:35:38 +0000",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "001f2ebc54b75ab5": {
+      "id": "001f2ebc54b75ab5",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+      "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 31 Dec 2026 10:38:52 EST",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "000b0a60a7832fc8": {
+      "id": "000b0a60a7832fc8",
+      "canonicalUrl": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+      "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 31 Dec 2026 07:20:01 EST",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "0007e9e313984ec7": {
+      "id": "0007e9e313984ec7",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
+      "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Thu, 31 Dec 2026 02:19:32 EST",
+      "archivedDate": "2026-12-31",
+      "collection": "evening",
+      "archivedAt": "2026-12-31T21:29:38.144Z"
     }
   }
 }

@@ -1,8 +1,190 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T11:27:44.624Z",
+  "generatedAt": "2026-12-31T21:29:45.658Z",
   "count": 500,
   "articles": [
+    {
+      "id": "001302361a7665e8",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+      "desc": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors o",
+      "pubDate": "Thu, 31 Dec 2026 17:00:05 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000003fa70817da6",
+      "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+      "link": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+      "desc": "NASA's OSIRIS-APEX studied Earth as if it were a distant exoplanet, using sunlight glinting off the oceans to help scientists search for habitable worlds.",
+      "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "00031d4f2c43db69",
+      "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
+      "link": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
+      "desc": "NASA's employees and their families came out to celebrate the Artemis team’s accomplishments in 2026 on Tuesday, Dec. 29 at the Kennedy Space Center Launch Complex 39B in Florida.",
+      "pubDate": "Thu, 31 Dec 2026 15:52:16 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0004d4358ce57e6d",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out",
+      "desc": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin ",
+      "pubDate": "Thu, 31 Dec 2026 15:38:20 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00180ae51e76829f",
+      "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+      "desc": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
+      "pubDate": "Thu, 31 Dec 2026 15:07:30 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000fe2109fc8093b",
+      "title": "Dark matter: More than meets the eye",
+      "link": "https://www.astronomy.com/science/dark-matter-more-than-meets-the-eye",
+      "desc": "Walking back from Caltech’s computer center, I felt uneasy. The universe wasn’t behaving as advertised, and I had believed the advertisements. It was the early 1970s, and I was an astronomy graduate student. Dave Rogstad (my thesis advisor) and I were using a pair of radio telescopes to map out the ",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0005c3b8a6cb8463",
+      "title": "Dec. 31, 1864: The birth of Robert Aitken",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-31-1864-the-birth-of-robert-aitken",
+      "desc": "Born Dec. 31, 1864, in California, Robert Aitken was frequently ill as a child, with severe ear infections that eventually led to progressive deafness. Despite his education being delayed by his health until he was nine and his plans to become a preacher, Aitken graduated with a B.A. in mathematics ",
+      "pubDate": "Thu, 31 Dec 2026 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00075235f7c63ff1",
+      "title": "The Quadrantid Meteors, Earth at Perihelion and Venus at Dawn Kick Off the New Year",
+      "link": "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year",
+      "desc": "You almost couldn’t ask for a better start for skywatching in 2027. The very first weekend of the year kicks off with multiple astronomical events, including Venus at its finest, Earth at perihelion, and a peak for the Quadrantid meteor shower. All of this occurs very near the first New Moon of the ",
+      "pubDate": "Thu, 31 Dec 2026 13:59:54 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001658a44fbdbef5",
+      "title": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
+      "link": "https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century",
+      "desc": "Two solar eclipses, a brilliant Mars and Jupiter, two supermoons and meteor showers under dark skies will make 2027 an exceptional year for skywatchers. Here are the dates you need to know.",
+      "pubDate": "Thu, 31 Dec 2026 13:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0010ff6a77ee90d7",
+      "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
+      "link": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
+      "desc": "Venus’s surface is notoriously hostile, even to robots. Crushing pressure equivalent to a kilometer underwater on Earth combines with temperatures hot enough to melt lead. But if you read enough about the planet you’ll start to realize the middle part of its atmosphere isn’t really so bad. It’s the ",
+      "pubDate": "Thu, 31 Dec 2026 12:35:38 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "0014faf82b677582",
       "title": "Travel through cosmic time with the best astronomy images of 2026",
@@ -58,6 +240,24 @@
       }
     },
     {
+      "id": "001f2ebc54b75ab5",
+      "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+      "desc": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers to reconstruct the star’s final moments centuries after its d",
+      "pubDate": "Thu, 31 Dec 2026 10:38:52 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
+          "Science"
+        ]
+      }
+    },
+    {
       "id": "0011a5992e7ae576",
       "title": "APOD: 2026 December 31 – A Year of Launches",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
@@ -100,7 +300,7 @@
       "title": "UV Light Turns Titan's Icy Clouds into Organic Factories",
       "link": "https://www.universetoday.com/articles/uv-light-turns-titans-icy-clouds-into-organic-factories",
       "desc": "Saturn’s moon, Titan, is almost an enigma, as it’s a moon, but it has a dense atmosphere. Not only that, but its atmosphere is event denser than Earth’s. While other solar system moons like Io, Triton, and Callisto have gas envelopes that can be considered “atmospheres”, Titan’s atmosphere still rei",
-      "pubDate": "Thu, 31 Dec 2026 02:36:23 +0000",
+      "pubDate": "Thu, 31 Dec 2026 02:36:00 +0000",
       "category": "Astronomy & Astrophysics",
       "source": {
         "name": "Universe Today",
@@ -109,6 +309,43 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000b0a60a7832fc8",
+      "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+      "link": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+      "desc": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its",
+      "pubDate": "Thu, 31 Dec 2026 07:20:01 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Phys.org Space",
+        "key": "physorg",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Physics",
+          "Space",
+          "Research"
+        ]
+      }
+    },
+    {
+      "id": "0007e9e313984ec7",
+      "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
+      "desc": "Powerful ultraviolet radiation from young stars may explain why the James Webb Space Telescope has discovered so many unexpectedly bright galaxies in the early universe. The radiation generates explosive winds that sweep away obscuring gas and dust, revealing stars that would otherwise be hidden fro",
+      "pubDate": "Thu, 31 Dec 2026 02:19:32 EST",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
           "Science"
         ]
       }
@@ -222,24 +459,6 @@
           "NASA",
           "Space",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "001107ee8123c885",
-      "title": "Home of human spaceflight... from space  | Space photo of the day for Dec. 30, 2026",
-      "link": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026",
-      "desc": "Houston, Texas, home of the U.S. human spaceflight program and Mission Control, is seen in a photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.",
-      "pubDate": "Wed, 30 Dec 2026 16:12:32 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     },
@@ -1705,24 +1924,6 @@
       }
     },
     {
-      "id": "000a00b58007cb4b",
-      "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
-      "desc": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
-      "pubDate": "Fri, 25 Dec 2026 16:02:17 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
       "id": "001e871da1f033a1",
       "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
       "link": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger",
@@ -1946,6 +2147,24 @@
       "desc": "Sirius, the brightest star in the night sky, puts on a scintillating show at this time of year. Here's why.",
       "pubDate": "Thu, 24 Dec 2026 16:00:00 +0000",
       "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0012b1ec5b60b3f6",
+      "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
+      "link": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
+      "desc": "NASA astronaut Luke Delaney on the International Space Station captured this long exposure shot of the colorful lights from fishing boats and cities across Southeast Asia on Nov. 28, 2026.",
+      "pubDate": "Thu, 24 Dec 2026 15:24:19 +0000",
+      "category": "Missions & Exploration",
       "source": {
         "name": "Space.com",
         "key": "spacedotcom",
@@ -2286,6 +2505,24 @@
           "NASA",
           "JPL",
           "Missions"
+        ]
+      }
+    },
+    {
+      "id": "000b2fb0d7b0c4e2",
+      "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
+      "link": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
+      "desc": "NASA’s X-59 quiet supersonic research aircraft took to the air for the 50th time on Dec. 15, 2026, lifting off  from NASA’s Armstrong Flight Research Center in Edwards, California.",
+      "pubDate": "Wed, 23 Dec 2026 16:25:26 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
         ]
       }
     },
@@ -8992,253 +9229,6 @@
       "title": "An Imaging Benchmark for Gaia DR4 Recovery of Close Stellar Companions",
       "link": "https://arxiv.org/abs/2612.17811",
       "desc": "arXiv:2612.17811v1 Announce Type: new \nAbstract: High-resolution imaging has long been the standard method for finding close stellar companions, but each new Gaia data release resolves pairs at smaller separations. We measure how often the Gaia DR4 main catalog lists a close companion as a separate ",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0019f510f1dd0efe",
-      "title": "Assessing the Robustness of Polluted White Dwarf Analyses I: A new look at SDSS J0738+1835 and GD 424",
-      "link": "https://arxiv.org/abs/2612.17662",
-      "desc": "arXiv:2612.17662v1 Announce Type: new \nAbstract: We present revised atmospheric parameters and elemental abundances for two highly polluted helium-dominated white dwarfs, GD 424 and SDSS J0738+1835, using new observations to assess the robustness of previous analyses. For SDSS J0738+1835, previously",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00060ab89c16c49a",
-      "title": "Bayesian evidence and constraints on fermionic dark matter in ultramassive faint blue white dwarfs",
-      "link": "https://arxiv.org/abs/2612.17622",
-      "desc": "arXiv:2612.17622v1 Announce Type: new \nAbstract: Faint blue white dwarfs (FBWDs) include ultramassive and unusually compact objects. Because an admixed dark matter (DM) component makes a white dwarf more compact and raises its surface gravity at fixed mass, we test whether six FBWDs are compatible w",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00077c5a6df79875",
-      "title": "CO and [CI] ladders in $z\\sim 1.5$ star-forming galaxies: Molecular gas excitation and its connection to star formation activity",
-      "link": "https://arxiv.org/abs/2612.17548",
-      "desc": "arXiv:2612.17548v1 Announce Type: new \nAbstract: Understanding molecular gas excitation is essential for constraining the physical conditions of the ISM and their connection to star formation. We present ALMA+VLA observations of CO transitions spanning J=1-7 and [CI] lines in 20 galaxies on and abov",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000f16dbbbf7935e",
-      "title": "Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure",
-      "link": "https://arxiv.org/abs/2612.17819",
-      "desc": "arXiv:2612.17819v1 Announce Type: new \nAbstract: Many dark matter (DM) theories allow for non-gravitational interactions between DM particles. Such self-interacting dark matter (SIDM) models are a compelling alternative to collisionless, cold dark matter (CDM). SIDM models are typically characterize",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000a4546b906f8f9",
-      "title": "Deep H$\\alpha$ imaging of Stephan's Quintet: Extended Diffuse Ionized Gas in the Compact Galaxy Group",
-      "link": "https://arxiv.org/abs/2612.17874",
-      "desc": "arXiv:2612.17874v1 Announce Type: new \nAbstract: We present deep Subaru/Suprime-Cam H$\\alpha$+[NII], $B$-band, and $R_{\\rm C}$-band imaging of Stephan's Quintet (HCG~92), providing a wide-field view of the warm ionized gas associated with the compact galaxy group. The observations reveal that the we",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00046c654dcf21da",
-      "title": "Detecting Clouds with Night-Sky-Brightness Photometers",
-      "link": "https://arxiv.org/abs/2612.17608",
-      "desc": "arXiv:2612.17608v1 Announce Type: new \nAbstract: Ground-based night-sky-brightness photometers are widely used to monitor light pollution, and the same time series can be used to flag cloud cover. We evaluate a sliding-window $\\chi^2$ statistic, the summed squared residuals of the readings in a movi",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001614b5bdc9c857",
-      "title": "Do K-Dwarfs Really Stop Spinning Down? Insights from Zeeman Doppler Imaging of Hyades Stars",
-      "link": "https://arxiv.org/abs/2612.17537",
-      "desc": "arXiv:2612.17537v1 Announce Type: new \nAbstract: Cool stars lose angular momentum over their lifetimes through magnetized winds, producing a tight relationship between rotation period and age. At intermediate ages (0.6-3 Gyr), however, K-dwarfs in open clusters show an apparent stalling in this spin",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00093001a2a60e69",
-      "title": "Dynamical outflow for the origin of X-ray time delay in tidal disruption events",
-      "link": "https://arxiv.org/abs/2612.17967",
-      "desc": "arXiv:2612.17967v1 Announce Type: new \nAbstract: X-ray time delay (compared with the optical emission) is commonly observed in tidal disruption events (TDEs). Two main models, i.e., delayed accretion following debris circularization and the reprocessing of X-rays by an optically thick outflow have b",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0017dbe032907c61",
-      "title": "Equal- and unequal-mass subpopulations of binary black holes with distinct spins",
-      "link": "https://arxiv.org/abs/2612.18144",
-      "desc": "arXiv:2612.18144v1 Announce Type: new \nAbstract: The astrophysical processes leading to binary black-hole mergers imprint features in the underlying joint distribution of source properties that are measurable with gravitational waves, such as masses and spins. Uncovering these features requires flex",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00199b1fbcd6e2cd",
-      "title": "Exploring relativistic plasma astrophysics with the particle-in-cell code Zeltron++",
-      "link": "https://arxiv.org/abs/2612.17550",
-      "desc": "arXiv:2612.17550v1 Announce Type: new \nAbstract: Particle-in-cell simulations have become a central tool in studying relativistic plasmas from first principles across a wide range of high-energy astrophysical phenomena. The advent of exascale computing opens new avenues for exploring the parameter s",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001747e59ae0917f",
-      "title": "Exploring the precision limits of activity tracer measurements in spectra from the Habitable Zone Planet Finder",
-      "link": "https://arxiv.org/abs/2612.17626",
-      "desc": "arXiv:2612.17626v1 Announce Type: new \nAbstract: A rigorous understanding of instrumental limitations is necessary to accurately interpret low-level astrophysical signals in spectra obtained with stabilized, high-resolution radial velocity spectrograph systems. In particular, uncontrolled changes of",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001d759d9f8a5c5d",
-      "title": "First detection of the pure rotational spectrum of CH$_3^+$ from JWST/MIRI observations of HH 168",
-      "link": "https://arxiv.org/abs/2612.17528",
-      "desc": "arXiv:2612.17528v1 Announce Type: new \nAbstract: We report the first detection of the pure rotational spectrum of the methyl cation, CH$_3^+$, in JWST/MIRI observations of the Herbig-Haro object HH 168. CH$_3^+$ is planar and has no permanent dipole moment, but centrifugal distortion gives the rotat",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "00045031062b8e99",
-      "title": "Frequency Averaging of the Opacity of Expanding Supernova Envelopes",
-      "link": "https://arxiv.org/abs/2612.17742",
-      "desc": "arXiv:2612.17742v1 Announce Type: new \nAbstract: We consider the frequency averaging of the radiative transfer equation in the comoving frame for freely and homologously expanding supernova envelopes. We show that the standard averaging over a frequency interval does not allow the Doppler term with ",
       "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {
