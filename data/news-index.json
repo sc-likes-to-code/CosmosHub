@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2027-01-01T11:42:00.894Z",
-  "lastRunId": "run-1798803718448-juz9o8",
+  "lastUpdated": "2027-01-01T21:46:48.937Z",
+  "lastRunId": "run-1798840006435-lzfkjc",
   "stats": {
-    "totalStories": 3294,
+    "totalStories": 3304,
     "lastRunAdded": 10
   },
   "etags": {
     "https://www.nasa.gov/news-release/feed/": "W/\"10812bbb90be5d552ed05996e777694e\"",
-    "https://www.universetoday.com/feed": "W/\"6b3731ec-2970a\"",
+    "https://www.universetoday.com/feed": "W/\"6b3818ff-29cd0\"",
     "https://blogs.nasa.gov/stationreport/feed/": "W/\"10812bbb90be5d552ed05996e777694e\"",
     "http://arxiv.org/rss/astro-ph": "ef9ea2673ab0fd0c03b7765c2ec48eeecdda3ea8dadcb2f2d16dadf60b2c244b",
-    "https://spacenews.com/feed/": "W/\"079e3e5841f0fb6bf3558964bdc3c08e\"",
-    "https://www.astronomy.com/feed/": "W/\"862de1bee83c0cf175f28e93e3be8ead\"",
+    "https://spacenews.com/feed/": "W/\"7d8bf45b6638b4093d10f07018847ebd\"",
+    "https://www.astronomy.com/feed/": "W/\"57b2b061d36ad0e9eb47aaac875196d3\"",
     "https://spacepolicyonline.com/feed/": "\"5acbb608e97afb422720ffc51633a91f\""
   },
   "articles": {
@@ -39543,6 +39543,126 @@
       "archivedDate": "2027-01-01",
       "collection": "morning",
       "archivedAt": "2027-01-01T11:42:00.894Z"
+    },
+    "00113c7088dd8af8": {
+      "id": "00113c7088dd8af8",
+      "canonicalUrl": "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
+      "title": "A Hot Active Star is Sucking the Gas Away from its Planet",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 01 Jan 2027 21:17:52 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "evening",
+      "archivedAt": "2027-01-01T21:46:48.937Z"
+    },
+    "001813663a02946f": {
+      "id": "001813663a02946f",
+      "canonicalUrl": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+      "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 01 Jan 2027 16:33:36 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "evening",
+      "archivedAt": "2027-01-01T21:46:48.937Z"
+    },
+    "000b68da248e9cea": {
+      "id": "000b68da248e9cea",
+      "canonicalUrl": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+      "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 01 Jan 2027 16:07:40 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "evening",
+      "archivedAt": "2027-01-01T21:46:48.937Z"
+    },
+    "0002b38e9b9fc5c0": {
+      "id": "0002b38e9b9fc5c0",
+      "canonicalUrl": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 01 Jan 2027 16:00:00 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "evening",
+      "archivedAt": "2027-01-01T21:46:48.937Z"
+    },
+    "001a918012bc73f3": {
+      "id": "001a918012bc73f3",
+      "canonicalUrl": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+      "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 01 Jan 2027 16:00:00 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "evening",
+      "archivedAt": "2027-01-01T21:46:48.937Z"
+    },
+    "0015fc947ac3f436": {
+      "id": "0015fc947ac3f436",
+      "canonicalUrl": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
+      "title": "Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 01 Jan 2027 15:49:15 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "evening",
+      "archivedAt": "2027-01-01T21:46:48.937Z"
+    },
+    "000a67574626b00e": {
+      "id": "000a67574626b00e",
+      "canonicalUrl": "https://www.astronomy.com/today-in-the-history-of-astronomy/jan-1-2019-new-horizons-flies-by-arrokoth",
+      "title": "Jan. 1, 2019: New Horizons flies by Arrokoth",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 01 Jan 2027 14:00:00 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "evening",
+      "archivedAt": "2027-01-01T21:46:48.937Z"
+    },
+    "000c62c70c2768e6": {
+      "id": "000c62c70c2768e6",
+      "canonicalUrl": "https://www.space.com/stargazing/full-moon-names-for-2027-when-to-see-them-and-how-they-got-their-names",
+      "title": "Full Moon names for 2027 — When to see them and how they got their names",
+      "source": "Space.com",
+      "sourceKey": "spacedotcom",
+      "category": "Other Space Transmissions",
+      "pubDate": "Fri, 01 Jan 2027 13:00:00 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "evening",
+      "archivedAt": "2027-01-01T21:46:48.937Z"
+    },
+    "00058b7317c17888": {
+      "id": "00058b7317c17888",
+      "canonicalUrl": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+      "title": "CERN may have just uncovered the hidden structure of empty space",
+      "source": "ScienceDaily Space",
+      "sourceKey": "sciencedaily",
+      "category": "Research & Science",
+      "pubDate": "Fri, 01 Jan 2027 08:46:05 EST",
+      "archivedDate": "2027-01-01",
+      "collection": "evening",
+      "archivedAt": "2027-01-01T21:46:48.937Z"
+    },
+    "0012f65a5183c33e": {
+      "id": "0012f65a5183c33e",
+      "canonicalUrl": "https://phys.org/news/2026-12-alien-brighter-planets.html",
+      "title": "Alien rings could be brighter than their own planets",
+      "source": "Phys.org Space",
+      "sourceKey": "physorg",
+      "category": "Missions & Exploration",
+      "pubDate": "Tue, 29 Dec 2026 08:00:06 EST",
+      "archivedDate": "2027-01-01",
+      "collection": "evening",
+      "archivedAt": "2027-01-01T21:46:48.937Z"
     }
   }
 }

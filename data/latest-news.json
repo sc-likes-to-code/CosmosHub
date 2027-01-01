@@ -1,8 +1,170 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T11:42:07.197Z",
+  "generatedAt": "2027-01-01T21:46:58.963Z",
   "count": 500,
   "articles": [
+    {
+      "id": "00113c7088dd8af8",
+      "title": "A Hot Active Star is Sucking the Gas Away from its Planet",
+      "link": "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
+      "desc": "Life can be tough for a newborn planet circling close to an active young star. Stellar winds can blow the planet's atmosphere into space, leaving behind a forlorn-looking surface. Radiation can bake the landscape, as well. Now, astronomers have spotted a young Neptune-sized planet that's having its ",
+      "pubDate": "Fri, 01 Jan 2027 21:17:52 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001513ee8a4aa279",
+      "title": "2027 Full Moon calendar: When to see the Full Moon and phases",
+      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
+      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
+      "pubDate": "Fri, 01 Jan 2027 16:55:51 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001813663a02946f",
+      "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+      "desc": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. Here's why it mattered.",
+      "pubDate": "Fri, 01 Jan 2027 16:33:36 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "000b68da248e9cea",
+      "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
+      "link": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+      "desc": "Amid the shining night lights from cities across Europe, astronauts on the International Space Station could see the sparkle of fireworks in celebration of the New Year.",
+      "pubDate": "Fri, 01 Jan 2027 16:07:40 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0002b38e9b9fc5c0",
+      "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+      "link": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "desc": "From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight.",
+      "pubDate": "Fri, 01 Jan 2027 16:00:00 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "001a918012bc73f3",
+      "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+      "link": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+      "desc": "From a dazzling Venus in the morning sky to Mars and Jupiter brightening ahead of opposition, January is a rewarding month for planet watchers.",
+      "pubDate": "Fri, 01 Jan 2027 16:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
+    {
+      "id": "0015fc947ac3f436",
+      "title": "Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It",
+      "link": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
+      "desc": "It’s become a recurring theme in recent years: scientists find something that might indicate that there’s life on another planet. The media goes crazy, other scientists start arguing about the claims in public, then the press cycle moves on, the excitement fades away, and most people are unclear abo",
+      "pubDate": "Fri, 01 Jan 2027 15:49:15 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000a67574626b00e",
+      "title": "Jan. 1, 2019: New Horizons flies by Arrokoth",
+      "link": "https://www.astronomy.com/today-in-the-history-of-astronomy/jan-1-2019-new-horizons-flies-by-arrokoth",
+      "desc": "At 12:33 A.M. EST on Jan. 1, 2019 New Horizons made its closest approach to 2014 MU69, now named Arrokoth (though at the time, it had been nicknamed Ultima Thule). It was the most pristine distant world ever explored — albeit remotely — by humans. The craft zipped by the Kuiper Belt object (KBO) atC",
+      "pubDate": "Fri, 01 Jan 2027 14:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000c62c70c2768e6",
+      "title": "Full Moon names for 2027 — When to see them and how they got their names",
+      "link": "https://www.space.com/stargazing/full-moon-names-for-2027-when-to-see-them-and-how-they-got-their-names",
+      "desc": "From the Wolf Moon to the Cold Moon, discover the origins of each full moon's name and when to see them in 2027.",
+      "pubDate": "Fri, 01 Jan 2027 13:00:00 +0000",
+      "category": "Other Space Transmissions",
+      "source": {
+        "name": "Space.com",
+        "key": "spacedotcom",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Space",
+          "News"
+        ]
+      }
+    },
     {
       "id": "000d0521afd16f36",
       "title": "The Sky Today on Friday, January 1: Io races Europa’s shadow",
@@ -91,6 +253,24 @@
         "tags": [
           "NASA",
           "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00058b7317c17888",
+      "title": "CERN may have just uncovered the hidden structure of empty space",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+      "desc": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions",
+      "pubDate": "Fri, 01 Jan 2027 08:46:05 EST",
+      "category": "Research & Science",
+      "source": {
+        "name": "ScienceDaily Space",
+        "key": "sciencedaily",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Research",
           "Science"
         ]
       }
@@ -623,24 +803,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "001513ee8a4aa279",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "link": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types",
-      "desc": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Earth, the angle of sunlight hitting the lunar surface and bein",
-      "pubDate": "Wed, 30 Dec 2026 14:13:30 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
         ]
       }
     },
@@ -1950,24 +2112,6 @@
       "desc": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.",
       "pubDate": "Sat, 26 Dec 2026 16:26:51 +0000",
       "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "000ae7a9d1f27828",
-      "title": "January full moon 2027: When, where and how to see the Wolf Moon",
-      "link": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
-      "desc": "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
-      "pubDate": "Sat, 26 Dec 2026 16:00:00 +0000",
-      "category": "Other Space Transmissions",
       "source": {
         "name": "Space.com",
         "key": "spacedotcom",
@@ -9086,154 +9230,6 @@
         "tags": [
           "Space",
           "News"
-        ]
-      }
-    },
-    {
-      "id": "0019eb50dedc322d",
-      "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
-      "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos",
-      "desc": "See the best photos of the 2026 Geminid meteor shower.",
-      "pubDate": "Mon, 14 Dec 2026 11:03:32 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0006ed891359ffc5",
-      "title": "NASA maps previously unknown structures at the most distant edges of our solar system",
-      "link": "https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
-      "desc": "The boundary between the sun's influence and interstellar space creates all kinds of fascinating phenomena that have been detected by NASA's new IMAP mission.",
-      "pubDate": "Mon, 14 Dec 2026 11:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "0007f2981cc4cd29",
-      "title": "Dimorphos asteroid casts shade on its Didymos parent",
-      "link": "https://phys.org/news/2026-12-dimorphos-asteroid-didymos-parent.html",
-      "desc": "With its wide crater from a spacecraft impact clearly visible, the Dimorphos moonlet casts shade on its parent asteroid, Didymos, as it orbits in this animated sequence of images from the European Space Agency's Hera mission for planetary defense.",
-      "pubDate": "Mon, 14 Dec 2026 14:40:13 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "00070a890f73b8a2",
-      "title": "Leonids over Etna",
-      "link": "https://www.astronomy.com/picture-of-the-day/photo/leonids-over-etna",
-      "desc": "Massimo Tamajo from Syracuse, Sicily, Italy Meteors from the Leonid meteor shower streak above Mount Etna in this composite of three frames shot from Linguaglossa, Sicily, on the shower’s peak night of Nov. 17–18, 2026. The Leonids are debris shed by Comet 55P/Tempel-Tuttle. At left, a lenticular cl",
-      "pubDate": "Mon, 14 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "000132b68dc3510c",
-      "title": "The Sky Today on Monday, December 14: Catch the year’s best meteor shower",
-      "link": "https://www.astronomy.com/observing/the-sky-today-monday-december-14-2026",
-      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 13: Jupiter stands still This morning marks the peak of the annual Geminid meteor shower, one of the best of the year. The hourly rate when the radiant is highest overhead can reach up to 100 meteors per hour, thou",
-      "pubDate": "Mon, 14 Dec 2026 09:00:00 +0000",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "Astronomy Magazine",
-        "key": "astronomymagazine",
-        "badgeClass": "badge-universe",
-        "cardClass": "universe",
-        "tags": [
-          "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "001509ad5351a8a0",
-      "title": "Bennu sample reveals life's phosphorus chemistry, answering a question pursued for nearly 30 years",
-      "link": "https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
-      "desc": "In the years since NASA's OSIRIS-REx mission, led by the University of Arizona, delivered a sample of the asteroid Bennu to Earth, hundreds of scientists from across the world have identified a suite of organic molecules.",
-      "pubDate": "Mon, 14 Dec 2026 13:20:01 EST",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Phys.org Space",
-        "key": "physorg",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Physics",
-          "Space",
-          "Research"
-        ]
-      }
-    },
-    {
-      "id": "001aa7c71f5074b4",
-      "title": "Record Heat in California’s Coastal Waters",
-      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
-      "desc": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-      "pubDate": "Mon, 14 Dec 2026 05:01:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "00142394fe85cb44",
-      "title": "A High-Fidelity Radar Signal Simulator for LEO Space Surveillance",
-      "link": "https://arxiv.org/abs/2612.18306",
-      "desc": "arXiv:2612.18306v1 Announce Type: new \nAbstract: We present a high-fidelity radar signal simulator that generates synthetic Low Earth Orbit (LEO) object echoes at the antenna level for injection into real-time radar processing pipelines. Given a target's orbital elements, the simulator propagates it",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
         ]
       }
     }
