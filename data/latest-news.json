@@ -1,8 +1,192 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T21:29:45.658Z",
+  "generatedAt": "2027-01-01T11:42:07.197Z",
   "count": 500,
   "articles": [
+    {
+      "id": "000d0521afd16f36",
+      "title": "The Sky Today on Friday, January 1: Io races Europa’s shadow",
+      "link": "https://www.astronomy.com/observing/the-sky-today-friday-january-1-2027",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  December 31: Find distant Uranus Rising around 8:20 P.M. local time and gaining altitude as the hours tick by, Jupiter is now 3.8° northwest of Regulus in Leo. Its Galilean moons are starting off the new year with a double ",
+      "pubDate": "Fri, 01 Jan 2027 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00177b63c806a61c",
+      "title": "January 2027: What’s in the sky this month?",
+      "link": "https://www.astronomy.com/observing/sky-this-month-january-2027",
+      "desc": "Mars is gaining size quickly and rises well before midnight, visible along with Jupiter in Leo. These late-night attractions are preceded by Mercury, Saturn, and Neptune. Viewing Mercury is a twilight-only hobby. Saturn is best in the early evening, and binoculars will show Neptune standing nearby. ",
+      "pubDate": "Fri, 01 Jan 2027 06:01:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "00023dca6a99d815",
+      "title": "The Sky This Week from January 1 to 8: The Quadrantid meteor shower peaks",
+      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-january-1-to-8-2027",
+      "desc": "Friday, January 1Mercury reaches superior conjunction at noon EST, rendering the planet invisible for now. Mars is growing larger in the eyepiece as it approaches its best early this year. The Red Planet currently rises around 9:30 P.M. local time in Leo and shines at magnitude –0.1; you’ll find it ",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0019ecedfb79b6b7",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+      "desc": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
+      "pubDate": "Fri, 01 Jan 2027 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000d80901c5e77ad",
+      "title": "2027 and Still Counting",
+      "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+      "desc": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "pubDate": "Fri, 01 Jan 2027 05:00:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0018acbbc68d1a25",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "link": "https://www.nasa.gov/news-release/nasa",
+      "desc": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space t",
+      "pubDate": "Fri, 01 Jan 2027 03:02:03 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0016e813a1c92465",
+      "title": "Voyager 1 Sends Science Data Again After 33-Day Blackout",
+      "link": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+      "desc": "NASA’s Voyager 1 spacecraft has helped scientists and the space-faring public gain exciting new insights into Jupiter, Saturn, and its many moons before its trajectory took it on an exit path out of the solar system while its sister spacecraft, Voyager 2, continued onward to Uranus and Neptune. Even",
+      "pubDate": "Fri, 01 Jan 2027 02:09:22 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "000969f148660bbf",
+      "title": "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
+      "link": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
+      "desc": "Arriving on Mars in August 2012, NASA’s Curiosity rover has spent more than 14 years exploring the impact basin and dry lakebed, Gale Crater, while providing scientists with new and exciting insights into Mars’ ancient and watery past. This includes finding evidence that flowing rivers fed lakes bil",
+      "pubDate": "Fri, 01 Jan 2027 00:14:58 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0005014dde2f1888",
+      "title": "NASA's MAGGIE Mission Enters Phase II Development",
+      "link": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+      "desc": "The Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft, has entered 2026 NAIC Phase II development.",
+      "pubDate": "Thu, 31 Dec 2026 22:00:34 +0000",
+      "category": "Missions & Exploration",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0011cfeb6119ca2f",
+      "title": "Trump Signs 2026 NASA Authorization Into Law",
+      "link": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law",
+      "desc": "President Trump has signed the 2026 NASA Authorization Act into law, the first reauthorization for NASA since 2022. Among its many provisions, the bill strongly supports NASA’s human spaceflight plans […]",
+      "pubDate": "Thu, 31 Dec 2026 20:21:11 +0000",
+      "category": "Space Industry & Policy",
+      "source": {
+        "name": "SpacePolicyOnline",
+        "key": "spacepolicyonline",
+        "badgeClass": "badge-spacedotcom",
+        "cardClass": "spacedotcom",
+        "tags": [
+          "Policy",
+          "Law",
+          "Industry"
+        ]
+      }
+    },
     {
       "id": "001302361a7665e8",
       "title": "What’s Up: January 2027 Skywatching Tips from NASA",
@@ -253,44 +437,6 @@
         "cardClass": "spacedotcom",
         "tags": [
           "Research",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0011a5992e7ae576",
-      "title": "APOD: 2026 December 31 – A Year of Launches",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
-      "desc": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wr",
-      "pubDate": "Thu, 31 Dec 2026 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0003d759ac975c39",
-      "title": "Counting Down to 2027: One",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
-      "desc": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
-      "pubDate": "Thu, 31 Dec 2026 05:00:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }
@@ -9077,158 +9223,6 @@
       "title": "A High-Fidelity Radar Signal Simulator for LEO Space Surveillance",
       "link": "https://arxiv.org/abs/2612.18306",
       "desc": "arXiv:2612.18306v1 Announce Type: new \nAbstract: We present a high-fidelity radar signal simulator that generates synthetic Low Earth Orbit (LEO) object echoes at the antenna level for injection into real-time radar processing pipelines. Given a target's orbital elements, the simulator propagates it",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000f6841fe61edf3",
-      "title": "A Modern Approach to Studying Solar Plasmas: Integrating CMOS Detectors with Bragg Crystal Spectrometers",
-      "link": "https://arxiv.org/abs/2612.18384",
-      "desc": "arXiv:2612.18384v1 Announce Type: new \nAbstract: Bragg crystal spectrometers have played a crucial role in the study of solar X-ray emissions, providing insights into highly ionized elements in solar flares. This paper presents the development and testing of the BRAXIS (BRAgg Crystal X-ray Instrumen",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001097ce63ecf7ac",
-      "title": "A Multi-Component Calibration Framework for the Long-Term Stability of MAROON-X",
-      "link": "https://arxiv.org/abs/2612.17708",
-      "desc": "arXiv:2612.17708v1 Announce Type: new \nAbstract: The detection of Earth analogues with the radial velocity technique requires pushing wavelength calibration to new levels of stability. In principle, Laser Frequency Combs (LFCs) provide a stable and accurate source of wavelength calibration and there",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0019d5ed6d84eeb6",
-      "title": "A Performance-Portable, GPU-Accelerated Release of the GIZMO Code for Multi-Physics Astrophysical Simulations",
-      "link": "https://arxiv.org/abs/2612.17558",
-      "desc": "arXiv:2612.17558v1 Announce Type: new \nAbstract: We present a major new GIZMO code release, rewritten in C++ for performance-portability across CPU+GPU exascale architectures preserving GIZMO's flexibility in numerics+physics. The code is parallelized at all levels using KOKKOS to dispatch to differ",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000b0226ac41578c",
-      "title": "A Post-common envelope Brown Dwarf survivor can explain the Lithium Pollution in the White Dwarf J2317+1830",
-      "link": "https://arxiv.org/abs/2612.17803",
-      "desc": "arXiv:2612.17803v1 Announce Type: new \nAbstract: White Dwarf J231726.74+183052.75 (WD J2317+1830) is the most massive of seven polluted WDs with lithium (Li) in their atmospheres and the only one with infrared (IR) excess. Previous works propose that WD J2317+1830 accreted very Li-rich continental c",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "0008916bdb211069",
-      "title": "A Prograde and Aligned Orbit for the Disintegrating sub-Martian Exoplanet BD+05 4868 Ab",
-      "link": "https://arxiv.org/abs/2612.17747",
-      "desc": "arXiv:2612.17747v1 Announce Type: new \nAbstract: The smallest detectable exoplanets are disintegrating planets: rocky worlds less massive than Mars orbiting so close to their stars that they shed comet-like tails of dust that obscure large fractions of the stellar surface. However, these worlds are ",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "001803168f445a6b",
-      "title": "A Stochastic Framework for the Void Size Function",
-      "link": "https://arxiv.org/abs/2612.18086",
-      "desc": "arXiv:2612.18086v1 Announce Type: new \nAbstract: [abridged] We develop a stochastic framework for the abundance and large-scale clustering of cosmic voids. The void peak height, measuring the linear void-density threshold in units of the rms matter fluctuations on the corresponding Lagrangian scale,",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000eec20113aa37b",
-      "title": "Accretion-column structure and surface thermal emission in 1A 0535+262 near the critical luminosity: A Bayesian NuSTAR analysis with the Becker-Wolff model",
-      "link": "https://arxiv.org/abs/2612.17824",
-      "desc": "arXiv:2612.17824v1 Announce Type: new \nAbstract: We fit the accretion-column model of Becker & Wolff (2022, BW22) to a NuSTAR observation of the Be/X-ray pulsar 1A 0535+262 during the decay of its 2020 giant outburst, at $L(3-79\\,{\\rm keV}) \\simeq 5.6 \\times 10^{37}$ erg s$^{-1}$, close to the criti",
-      "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
-      "category": "Astronomy & Astrophysics",
-      "source": {
-        "name": "ArXiv Astronomy",
-        "key": "arxiv",
-        "badgeClass": "badge-esa",
-        "cardClass": "esa",
-        "tags": [
-          "Astronomy",
-          "Research",
-          "Papers"
-        ]
-      }
-    },
-    {
-      "id": "000747adc3e0a588",
-      "title": "An Imaging Benchmark for Gaia DR4 Recovery of Close Stellar Companions",
-      "link": "https://arxiv.org/abs/2612.17811",
-      "desc": "arXiv:2612.17811v1 Announce Type: new \nAbstract: High-resolution imaging has long been the standard method for finding close stellar companions, but each new Gaia data release resolves pairs at smaller separations. We measure how often the Gaia DR4 main catalog lists a close companion as a separate ",
       "pubDate": "Mon, 14 Dec 2026 00:00:00 -0500",
       "category": "Astronomy & Astrophysics",
       "source": {

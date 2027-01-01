@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-31T21:29:38.144Z",
-  "lastRunId": "run-1798752576408-pdk9i9",
+  "lastUpdated": "2027-01-01T11:42:00.894Z",
+  "lastRunId": "run-1798803718448-juz9o8",
   "stats": {
-    "totalStories": 3284,
-    "lastRunAdded": 13
+    "totalStories": 3294,
+    "lastRunAdded": 10
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"60ace041b7b14a55dd115d738b39db2e\"",
-    "https://www.universetoday.com/feed": "W/\"6b36bc66-778b\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"adb6017c47e3b306b3e568ca0c936e54\"",
-    "http://arxiv.org/rss/astro-ph": "e3a8b517dd936dd7312520da452eb6663fab7df41f066816fe3d293ebef5c905",
-    "https://spacenews.com/feed/": "W/\"ce86fa1fab92a9111e325cba58d7ca53\"",
-    "https://www.astronomy.com/feed/": "W/\"e8a33396df43d0945dabe97dd61d1a6a\"",
-    "https://spacepolicyonline.com/feed/": "\"b7631877fae85e8ed141fc6f1c6a6aaa\""
+    "https://www.nasa.gov/news-release/feed/": "W/\"10812bbb90be5d552ed05996e777694e\"",
+    "https://www.universetoday.com/feed": "W/\"6b3731ec-2970a\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"10812bbb90be5d552ed05996e777694e\"",
+    "http://arxiv.org/rss/astro-ph": "ef9ea2673ab0fd0c03b7765c2ec48eeecdda3ea8dadcb2f2d16dadf60b2c244b",
+    "https://spacenews.com/feed/": "W/\"079e3e5841f0fb6bf3558964bdc3c08e\"",
+    "https://www.astronomy.com/feed/": "W/\"862de1bee83c0cf175f28e93e3be8ead\"",
+    "https://spacepolicyonline.com/feed/": "\"5acbb608e97afb422720ffc51633a91f\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -39423,6 +39423,126 @@
       "archivedDate": "2026-12-31",
       "collection": "evening",
       "archivedAt": "2026-12-31T21:29:38.144Z"
+    },
+    "000d0521afd16f36": {
+      "id": "000d0521afd16f36",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-friday-january-1-2027",
+      "title": "The Sky Today on Friday, January 1: Io races Europa’s shadow",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 01 Jan 2027 09:00:00 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "morning",
+      "archivedAt": "2027-01-01T11:42:00.894Z"
+    },
+    "00177b63c806a61c": {
+      "id": "00177b63c806a61c",
+      "canonicalUrl": "https://www.astronomy.com/observing/sky-this-month-january-2027",
+      "title": "January 2027: What’s in the sky this month?",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 01 Jan 2027 06:01:00 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "morning",
+      "archivedAt": "2027-01-01T11:42:00.894Z"
+    },
+    "00023dca6a99d815": {
+      "id": "00023dca6a99d815",
+      "canonicalUrl": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-january-1-to-8-2027",
+      "title": "The Sky This Week from January 1 to 8: The Quadrantid meteor shower peaks",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "morning",
+      "archivedAt": "2027-01-01T11:42:00.894Z"
+    },
+    "0019ecedfb79b6b7": {
+      "id": "0019ecedfb79b6b7",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 01 Jan 2027 05:05:00 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "morning",
+      "archivedAt": "2027-01-01T11:42:00.894Z"
+    },
+    "000d80901c5e77ad": {
+      "id": "000d80901c5e77ad",
+      "canonicalUrl": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+      "title": "2027 and Still Counting",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 01 Jan 2027 05:00:00 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "morning",
+      "archivedAt": "2027-01-01T11:42:00.894Z"
+    },
+    "0018acbbc68d1a25": {
+      "id": "0018acbbc68d1a25",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Fri, 01 Jan 2027 03:02:03 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "morning",
+      "archivedAt": "2027-01-01T11:42:00.894Z"
+    },
+    "0016e813a1c92465": {
+      "id": "0016e813a1c92465",
+      "canonicalUrl": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+      "title": "Voyager 1 Sends Science Data Again After 33-Day Blackout",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 01 Jan 2027 02:09:22 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "morning",
+      "archivedAt": "2027-01-01T11:42:00.894Z"
+    },
+    "000969f148660bbf": {
+      "id": "000969f148660bbf",
+      "canonicalUrl": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
+      "title": "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Missions & Exploration",
+      "pubDate": "Fri, 01 Jan 2027 00:14:58 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "morning",
+      "archivedAt": "2027-01-01T11:42:00.894Z"
+    },
+    "0005014dde2f1888": {
+      "id": "0005014dde2f1888",
+      "canonicalUrl": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+      "title": "NASA's MAGGIE Mission Enters Phase II Development",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Missions & Exploration",
+      "pubDate": "Thu, 31 Dec 2026 22:00:34 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "morning",
+      "archivedAt": "2027-01-01T11:42:00.894Z"
+    },
+    "0011cfeb6119ca2f": {
+      "id": "0011cfeb6119ca2f",
+      "canonicalUrl": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law",
+      "title": "Trump Signs 2026 NASA Authorization Into Law",
+      "source": "SpacePolicyOnline",
+      "sourceKey": "spacepolicyonline",
+      "category": "Space Industry & Policy",
+      "pubDate": "Thu, 31 Dec 2026 20:21:11 +0000",
+      "archivedDate": "2027-01-01",
+      "collection": "morning",
+      "archivedAt": "2027-01-01T11:42:00.894Z"
     }
   }
 }
