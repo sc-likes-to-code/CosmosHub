@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastUpdated": "2027-01-01T21:46:48.937Z",
-  "lastRunId": "run-1798840006435-lzfkjc",
+  "lastUpdated": "2027-01-02T10:44:16.488Z",
+  "lastRunId": "run-1798886654004-6o9hx2",
   "stats": {
-    "totalStories": 3304,
-    "lastRunAdded": 10
+    "totalStories": 3307,
+    "lastRunAdded": 3
   },
   "etags": {
-    "https://www.nasa.gov/news-release/feed/": "W/\"10812bbb90be5d552ed05996e777694e\"",
-    "https://www.universetoday.com/feed": "W/\"6b3818ff-29cd0\"",
-    "https://blogs.nasa.gov/stationreport/feed/": "W/\"10812bbb90be5d552ed05996e777694e\"",
-    "http://arxiv.org/rss/astro-ph": "ef9ea2673ab0fd0c03b7765c2ec48eeecdda3ea8dadcb2f2d16dadf60b2c244b",
+    "https://www.nasa.gov/news-release/feed/": "W/\"5def8b76f6d564d2b31b7e8dbc427de8\"",
+    "https://www.universetoday.com/feed": "W/\"6b386913-28f5d\"",
+    "https://blogs.nasa.gov/stationreport/feed/": "W/\"5def8b76f6d564d2b31b7e8dbc427de8\"",
+    "http://arxiv.org/rss/astro-ph": "a9011ce0cda8c972107ee79a796c3953d144d53ba47fe10172bc86c92b8ac4c0",
     "https://spacenews.com/feed/": "W/\"7d8bf45b6638b4093d10f07018847ebd\"",
-    "https://www.astronomy.com/feed/": "W/\"57b2b061d36ad0e9eb47aaac875196d3\"",
-    "https://spacepolicyonline.com/feed/": "\"5acbb608e97afb422720ffc51633a91f\""
+    "https://www.astronomy.com/feed/": "W/\"666597661100542ffb644f8293efd94d\"",
+    "https://spacepolicyonline.com/feed/": "\"0caa92ea955a1bea1747949fa1b8886d\""
   },
   "articles": {
     "001513ee8a4aa279": {
@@ -39663,6 +39663,42 @@
       "archivedDate": "2027-01-01",
       "collection": "evening",
       "archivedAt": "2027-01-01T21:46:48.937Z"
+    },
+    "0000fad26d61bede": {
+      "id": "0000fad26d61bede",
+      "canonicalUrl": "https://www.astronomy.com/observing/the-sky-today-saturday-january-2-2027",
+      "title": "The Sky Today on Saturday, January 2: Catch the Jumping Star",
+      "source": "Astronomy Magazine",
+      "sourceKey": "astronomymagazine",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Sat, 02 Jan 2027 09:00:00 +0000",
+      "archivedDate": "2027-01-02",
+      "collection": "morning",
+      "archivedAt": "2027-01-02T10:44:16.488Z"
+    },
+    "0012a700ab0a7f68": {
+      "id": "0012a700ab0a7f68",
+      "canonicalUrl": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space",
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "source": "NASA",
+      "sourceKey": "nasa",
+      "category": "Research & Science",
+      "pubDate": "Sat, 02 Jan 2027 05:05:00 +0000",
+      "archivedDate": "2027-01-02",
+      "collection": "morning",
+      "archivedAt": "2027-01-02T10:44:16.488Z"
+    },
+    "001fcafc3ef35c8d": {
+      "id": "001fcafc3ef35c8d",
+      "canonicalUrl": "https://www.universetoday.com/articles/5-survival-strategies-for-life-on-mars",
+      "title": "5 Survival Strategies for Life on Mars",
+      "source": "Universe Today",
+      "sourceKey": "universe",
+      "category": "Astronomy & Astrophysics",
+      "pubDate": "Fri, 01 Jan 2027 21:37:00 +0000",
+      "archivedDate": "2027-01-02",
+      "collection": "morning",
+      "archivedAt": "2027-01-02T10:44:16.488Z"
     }
   }
 }

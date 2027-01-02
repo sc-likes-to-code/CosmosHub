@@ -1,8 +1,63 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T21:46:58.963Z",
+  "generatedAt": "2027-01-02T10:44:23.834Z",
   "count": 500,
   "articles": [
+    {
+      "id": "0000fad26d61bede",
+      "title": "The Sky Today on Saturday, January 2: Catch the Jumping Star",
+      "link": "https://www.astronomy.com/observing/the-sky-today-saturday-january-2-2027",
+      "desc": "Looking for a sky event this week? Check out our full Sky This Week column.  January 1: Io races Europa’s shadow Rising around 8 P.M. and nearly 20° high by 10:30 P.M. local time, the star Tau (τ) Canis Majoris lies southeast (to the lower left) of bright Sirius, the nose of Canis Major the Big Dog,",
+      "pubDate": "Sat, 02 Jan 2027 09:00:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Astronomy Magazine",
+        "key": "astronomymagazine",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "0012a700ab0a7f68",
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space",
+      "desc": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+      "pubDate": "Sat, 02 Jan 2027 05:05:00 +0000",
+      "category": "Research & Science",
+      "source": {
+        "name": "NASA",
+        "key": "nasa",
+        "badgeClass": "badge-nasa",
+        "cardClass": "nasa",
+        "tags": [
+          "NASA",
+          "Space",
+          "Science"
+        ]
+      }
+    },
+    {
+      "id": "001fcafc3ef35c8d",
+      "title": "5 Survival Strategies for Life on Mars",
+      "link": "https://www.universetoday.com/articles/5-survival-strategies-for-life-on-mars",
+      "desc": "Astrobiologists have laid out five adaptation strategies that life forms could use to survive under the harsh conditions on Mars — and have even described a hypothetical microbe capable of combining several of those strategies.",
+      "pubDate": "Fri, 01 Jan 2027 21:37:00 +0000",
+      "category": "Astronomy & Astrophysics",
+      "source": {
+        "name": "Universe Today",
+        "key": "universe",
+        "badgeClass": "badge-universe",
+        "cardClass": "universe",
+        "tags": [
+          "Astronomy",
+          "Science"
+        ]
+      }
+    },
     {
       "id": "00113c7088dd8af8",
       "title": "A Hot Active Star is Sucking the Gas Away from its Planet",
@@ -215,25 +270,6 @@
         "cardClass": "universe",
         "tags": [
           "Astronomy",
-          "Science"
-        ]
-      }
-    },
-    {
-      "id": "0019ecedfb79b6b7",
-      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
-      "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
-      "desc": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
-      "pubDate": "Fri, 01 Jan 2027 05:05:00 +0000",
-      "category": "Research & Science",
-      "source": {
-        "name": "NASA",
-        "key": "nasa",
-        "badgeClass": "badge-nasa",
-        "cardClass": "nasa",
-        "tags": [
-          "NASA",
-          "Space",
           "Science"
         ]
       }
@@ -9194,42 +9230,6 @@
         "tags": [
           "Astronomy",
           "Science"
-        ]
-      }
-    },
-    {
-      "id": "00061da82c68d2a1",
-      "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
-      "link": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
-      "desc": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
-      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000",
-      "category": "Missions & Exploration",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
-        ]
-      }
-    },
-    {
-      "id": "00047841553483b5",
-      "title": "What causes the mysterious flashes of light seen in the moon's Aristarchus crater?",
-      "link": "https://www.space.com/astronomy/moon/what-causes-the-mysterious-flashes-of-light-seen-in-the-moons-aristarchus-crater",
-      "desc": "For centuries, observers have seen unusual brightness or flashes within the heart of the moon's Aristarchus crater. What might be the cause?",
-      "pubDate": "Mon, 14 Dec 2026 13:00:00 +0000",
-      "category": "Other Space Transmissions",
-      "source": {
-        "name": "Space.com",
-        "key": "spacedotcom",
-        "badgeClass": "badge-spacedotcom",
-        "cardClass": "spacedotcom",
-        "tags": [
-          "Space",
-          "News"
         ]
       }
     }
